@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Cube Works</title>
+<meta name="description" content="How a Rubik's cube really works: pieces, why some positions are impossible, setup moves and commutators, and how to solve any part of the cube without memorizing algorithms.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a class="on" aria-current="page" href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>How the cube works</h1>
+<p class="lead">Algorithms are shortcuts. Underneath, a handful of ideas explain all of them: what the pieces are, what turning can and can't do, and two tricks (setup moves and commutators) that let you move any three pieces and leave everything else alone. Learn these and you can solve the cube, or invent your own algorithms, without memorizing anything.</p>
+<div class="toc"><a href="#pieces">The pieces</a><a href="#count">How many positions</a><a href="#laws">Three laws</a><a href="#undo">Undoing</a><a href="#order">Repeating</a><a href="#setup">Setup moves</a><a href="#commutators">Commutators</a><a href="#tools">Toolbox</a><a href="#intuitive">Solving without algorithms</a><a href="#ll">A last layer by hand</a><a href="#tips">Tips</a></div>
+
+<h2 id="pieces">The pieces</h2>
+<div class="step">
+  <div>
+    <p>A cube looks like 54 stickers, but it's really <b>26 pieces</b>, and pieces are what you solve:</p>
+    <ul>
+      <li><b>6 centers</b> (1 sticker each). They never move relative to each other: they're bolted to the core. White is always opposite yellow, green opposite blue, red opposite orange. <b>The centers decide where every color goes.</b></li>
+      <li><b>12 edges</b> (2 stickers). The white-red edge belongs between the white and red centers, and nowhere else.</li>
+      <li><b>8 corners</b> (3 stickers). The white-red-green corner belongs where those three faces meet.</li>
+    </ul>
+    <p>Edges stay edges and corners stay corners: no turn can put a corner where an edge goes. Each piece has a <b>place</b> and a <b>way it faces</b>. An edge can sit in its place two ways (right or flipped), a corner three ways (right or twisted either way).</p>
+    <div class="btn-row">
+      <button class="btn ghost" type="button" data-pieces="full">All</button>
+      <button class="btn ghost" type="button" data-pieces="centers">Centers</button>
+      <button class="btn ghost" type="button" data-pieces="edges">Edges</button>
+      <button class="btn ghost" type="button" data-pieces="corners">Corners</button>
+    </div>
+  </div>
+  <div class="player-col"><div id="pieces-cube"></div></div>
+</div>
+<div class="note"><p>Thinking in pieces is the first big step. "I need a yellow sticker here" is hard; "the yellow-blue-red corner goes here, and it has to be turned so yellow faces up" is a plan.</p></div>
+
+<h2 id="count">How many positions?</h2>
+<p>Count the ways to arrange the pieces:</p>
+<div class="table-wrap"><table>
+  <tr><th>Part</th><th>Ways</th><th>Why</th></tr>
+  <tr><td>Corner places</td><td>8! = 40,320</td><td>8 corners in 8 spots</td></tr>
+  <tr><td>Corner twists</td><td>3<sup>7</sup> = 2,187</td><td>3 ways each, but the last corner's twist is decided by the other seven</td></tr>
+  <tr><td>Edge places</td><td>12! = 479,001,600</td><td>12 edges in 12 spots</td></tr>
+  <tr><td>Edge flips</td><td>2<sup>11</sup> = 2,048</td><td>2 ways each, the last one is decided by the others</td></tr>
+  <tr><td>Swaps</td><td>÷ 2</td><td>corners and edges can't be swapped on their own (see below)</td></tr>
+</table></div>
+<p>Multiply it out: <b>43,252,003,274,489,856,000</b> positions (43 quintillion). If you took the cube apart and put the pieces back at random, you'd get 12 times as many arrangements, and only 1 in 12 of them could be solved.</p>
+<p>Yet every one of those positions can be solved in <b>20 moves or fewer</b>. That was proven in 2010 with a lot of computer time, and the number 20 is nicknamed "God's number". The <a href="patterns.html">superflip</a> is one of the positions that needs all 20.</p>
+
+<h2 id="laws">The three laws</h2>
+<p>Turning a face can never do these three things. They're why some last-layer cases exist and others don't, and why a cube that was taken apart and reassembled wrong can't be solved.</p>
+<div class="grid">
+  <div class="card">
+    <div class="kicker">Law 1</div>
+    <h3>You can't twist one corner</h3>
+    <p>Count each corner's twist (none, a third of a turn, two thirds). The total is always a whole number of turns. So twisted corners come in groups: two twisted opposite ways, or three twisted the same way.</p>
+    <p><a data-impossible="twist" href="paint.html">See one twisted corner in Paint →</a></p>
+  </div>
+  <div class="card">
+    <div class="kicker">Law 2</div>
+    <h3>You can't flip one edge</h3>
+    <p>The number of flipped edges is always even: 0, 2, 4… That's why the yellow cross step only ever shows a dot, a line or an L, never a single yellow edge missing.</p>
+    <p><a data-impossible="flip" href="paint.html">See one flipped edge in Paint →</a></p>
+  </div>
+  <div class="card">
+    <div class="kicker">Law 3</div>
+    <h3>You can't swap just two pieces</h3>
+    <p>A quarter turn moves 4 corners in a loop and 4 edges in a loop at the same time. So swaps always happen to corners and edges together. Two corners can trade places only if two edges trade too. That's exactly what a T perm does.</p>
+    <p><a data-impossible="swap" href="paint.html">See two swapped edges in Paint →</a></p>
+  </div>
+</div>
+<div class="note"><p>On bigger cubes (4×4 and up) the inner pieces don't follow these laws the same way, which is where the famous "parity" algorithms come from.</p></div>
+
+<h2 id="undo">Undoing: every move has an opposite</h2>
+<p><code>R</code> is undone by <code>R'</code>. A sequence is undone by doing the opposite moves <b>in reverse order</b>, like taking off shoes and socks: the last thing you did is the first thing you undo.</p>
+<p><code>R U R' U'</code> is undone by <code>U R U' R'</code>. Press ▶ and watch the cube come back:</p>
+<div style="text-align:center"><div data-cube data-solved data-steps='[["Do","R U R&apos; U&apos;"],["Undo","U R U&apos; R&apos;"]]' data-size="200"></div></div>
+<p>That's also how every case on these pages is set up: to show the case an algorithm solves, the player does the algorithm backwards on a solved cube. You can do the same in <a href="paint.html">Paint</a> (<b>Set up its case</b>).</p>
+
+<h2 id="order">Repeating: everything comes back</h2>
+<p>Do any sequence over and over and the cube eventually returns to solved. The number of repeats is the sequence's <b>order</b>:</p>
+<div class="table-wrap"><table>
+  <tr><th>Sequence</th><th>Repeats to get back</th></tr>
+  <tr><td><code>R</code></td><td>4</td></tr>
+  <tr><td><code>R2</code></td><td>2</td></tr>
+  <tr><td><code>R U R' U'</code> (sexy move), <code>R' F R F'</code> (sledgehammer), Sune</td><td>6</td></tr>
+  <tr><td><code>R2 U2</code></td><td>6</td></tr>
+  <tr><td><code>U R2 U' R2</code></td><td>15</td></tr>
+  <tr><td><code>R U2</code></td><td>30</td></tr>
+  <tr><td><code>R U'</code></td><td>63</td></tr>
+  <tr><td><code>R U</code></td><td>105</td></tr>
+</table></div>
+<p>The beginner method uses this: <code>R' D' R D</code> has order 6, so doing it 2 or 4 times twists a corner and messes up the bottom, and once the total reaches a multiple of 6 the bottom is back. Try your own on the <a href="patterns.html#own">patterns page</a>.</p>
+
+<h2 id="setup">Setup moves (conjugates): A B A′</h2>
+<p>You know an algorithm B that does something useful, but the pieces aren't where B expects them. So:</p>
+<ol>
+  <li><b>A</b>: setup moves that bring the pieces to where B works,</li>
+  <li><b>B</b>: the algorithm,</li>
+  <li><b>A′</b>: undo the setup moves.</li>
+</ol>
+<p>Everything A disturbed gets put back by A′. The only lasting change is B's effect, moved to wherever A pointed it. This one idea turns one algorithm into dozens.</p>
+<div class="grid wide">
+  <div class="card">
+    <div class="kicker">You already know one</div>
+    <h3><span class="alg">F (R U R′ U′) F′</span></h3>
+    <p>The 2-look OLL "line" algorithm is a setup move (<code>F</code>), the sexy move, and the undo (<code>F′</code>). The <code>F</code> tilts two of the top edges into the sexy move's path.</p>
+    <div style="text-align:center"><div data-cube data-mask="oll" data-steps='[["Setup","F"],["Do","R U R&apos; U&apos;"],["Undo setup","F&apos;"]]' data-size="190"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Aim an algorithm anywhere</div>
+    <h3><span class="alg">F′ (T perm) F</span></h3>
+    <p>The T perm swaps the two right-hand top corners (and the left and right top edges). <code>F′</code> lifts the bottom front-right corner into the top, so the T perm swaps <em>that</em> corner with the back-right one. <code>F</code> puts it back down. Blindfolded solvers solve whole cubes this way, one swap at a time.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:DFR,UBR,UL,UR" data-steps='[["Setup","F&apos;"],["T perm","R U R&apos; U&apos; R&apos; F R2 U&apos; R&apos; U&apos; R U R&apos; F&apos;"],["Undo setup","F"]]' data-size="190"></div></div>
+  </div>
+</div>
+
+<h2 id="commutators">Commutators: A B A′ B′</h2>
+<p>This is the big one. Take two move sequences, A and B. Do A, then B, then undo A, then undo B.</p>
+<p>If A and B had nothing in common, everything would cancel and the cube would be unchanged. The interesting case: <b>A and B overlap in exactly one spot</b>. Then A B A′ B′ moves just <b>three pieces</b> in a cycle and leaves the rest of the cube exactly as it was. That's the tool for the end of a solve, when almost everything is done and you can't afford to break anything.</p>
+<div class="step">
+  <div>
+    <h3>Example: <span class="alg">[R U R′, D]</span> = <span class="alg">R U R′ D R U′ R′ D′</span></h3>
+    <ol>
+      <li><b>A = <code>R U R′</code></b> swaps the corner in the bottom front-right for the top front-right corner. In the bottom layer, that's the <em>only</em> spot it changes. (It wrecks the top layer, but A′ will fix that.)</li>
+      <li><b>B = <code>D</code></b> turns the bottom layer, so a different bottom corner sits in that spot.</li>
+      <li><b>A′ = <code>R U′ R′</code></b> undoes A: the top layer is restored, and the corner A pushed down comes back up, swapping with the corner now in that spot.</li>
+      <li><b>B′ = <code>D′</code></b> turns the bottom back.</li>
+    </ol>
+    <p>Net result: the top front-right corner goes to the bottom front-right, that one goes to the bottom front-left, and that one comes up to the top. Three corners moved, nothing else. In the player only those three are colored.</p>
+  </div>
+  <div class="player-col"><div data-cube data-solved data-mask="pieces:UFR,DFR,DFL" data-steps='[["A","R U R&apos;"],["B","D"],["A′","R U&apos; R&apos;"],["B′","D&apos;"]]' data-size="220"></div></div>
+</div>
+<p><b>The recipe</b>: A changes exactly one spot of some layer (the "insert"); B turns that layer (the "interchange"). Swap the order (<code>[D, R U R′]</code>) and the cycle goes the other way.</p>
+
+<h3 id="lab">Try your own</h3>
+<div class="sandbox">
+  <div id="comm-cube"></div>
+  <div>
+    <p style="margin-top:0">Type A and B. The player does A, B, A′, B′ and the text says how many pieces end up changed.</p>
+    <div class="input-row"><label class="comm-label" for="comm-a">A</label><input id="comm-a" type="text" value="R U R'" spellcheck="false" autocomplete="off"></div>
+    <div class="input-row"><label class="comm-label" for="comm-b">B</label><input id="comm-b" type="text" value="D" spellcheck="false" autocomplete="off"><button class="btn" id="comm-go" type="button">Build</button></div>
+    <p class="history" id="comm-out" aria-live="polite"></p>
+    <p class="hint">Try one:</p>
+    <div class="btn-row">
+      <button class="btn ghost" type="button" data-comm="R U R'|D">R U R′ · D</button>
+      <button class="btn ghost" type="button" data-comm="R' D' R|U">R′ D′ R · U</button>
+      <button class="btn ghost" type="button" data-comm="M'|U2">M′ · U2</button>
+      <button class="btn ghost" type="button" data-comm="R|U">R · U</button>
+      <button class="btn ghost" type="button" data-comm="R|L">R · L</button>
+    </div>
+    <p class="hint"><code>R · U</code> is the sexy move: R and U overlap in more than one spot, so it moves 7 pieces. <code>R · L</code> don't overlap at all, so nothing happens.</p>
+  </div>
+</div>
+
+<h2 id="tools">The toolbox</h2>
+<p>With setup moves and commutators you can do each of these to <b>any</b> pieces: use setup moves to bring your pieces to the spots below, do the tool, undo the setup. Each player starts solved and colors only the pieces that move.</p>
+<div class="grid wide tools">
+  <div class="card">
+    <div class="kicker">Cycle 3 corners (top layer)</div>
+    <h3><span class="alg">[U R U′, L′]</span></h3>
+    <p><code>U R U' L' U R' U' L</code>. <code>U R U′</code> swaps one corner of the left layer, <code>L′</code> turns the left layer. Moves the back-left, front-left and back-right top corners around. They may come back twisted, which you fix last.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UFL,UBL,UBR" data-steps='[["A","U R U&apos;"],["B","L&apos;"],["A′","U R&apos; U&apos;"],["B′","L"]]' data-size="180"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Cycle 3 edges</div>
+    <h3><span class="alg">[M, U2]</span></h3>
+    <p><code>M U2 M' U2</code>. Moves the top-front, top-back and bottom-back edges around. Wrap it in the setup moves <code>M2 U</code> … <code>U′ M2</code> and it cycles three <em>top</em> edges instead: that's the Ua perm, <code>M2 U M U2 M' U M2</code>.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UF,UB,DB" data-steps='[["A","M"],["B","U2"],["A′","M&apos;"],["B′","U2"]]' data-size="180"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Flip 2 edges</div>
+    <h3><span class="alg">[(M′ U)×4, U]</span></h3>
+    <p><code>(M' U)×4</code> flips 4 edges in place: two on top, two on the bottom. It's its own undo. Do it, turn the top, do it again, turn back: the bottom flips cancel and two top edges stay flipped.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UF,UB" data-steps='[["A","M&apos; U M&apos; U M&apos; U M&apos; U"],["B","U"],["A again","M&apos; U M&apos; U M&apos; U M&apos; U"],["B′","U&apos;"]]' data-size="180"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Twist 2 corners</div>
+    <h3><span class="alg">[(R′ D′ R D)×2, U]</span></h3>
+    <p>The last step of the beginner method, seen as a commutator. <code>(R' D' R D)×2</code> twists the front-right corner (and messes up the bottom), <code>U</code> brings another corner over, <code>(R' D' R D)×4</code> twists it back the other way and fixes the bottom, <code>U′</code>.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UFR,UBR" data-steps='[["A","R&apos; D&apos; R D R&apos; D&apos; R D"],["B","U"],["A′","R&apos; D&apos; R D R&apos; D&apos; R D R&apos; D&apos; R D R&apos; D&apos; R D"],["B′","U&apos;"]]' data-size="180"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Swap 2 pairs of edges</div>
+    <h3><span class="alg">M2 U2 M2 U2</span></h3>
+    <p>Swaps top-front with top-back, and bottom-front with bottom-back. Two swaps at once, so Law 3 is happy.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UF,UB,DF,DB" data-alg="M2 U2 M2 U2" data-size="180"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Swap 2 corners + 2 edges</div>
+    <h3><span class="alg">T perm</span></h3>
+    <p><code>R U R' U' R' F R2 U' R' U' R U R' F'</code>. A corner swap must come with an edge swap (Law 3), and the T perm does exactly one of each.</p>
+    <div style="text-align:center"><div data-cube data-solved data-mask="pieces:UFR,UBR,UL,UR" data-alg="R U R&apos; U&apos; R&apos; F R2 U&apos; R&apos; U&apos; R U R&apos; F&apos;" data-size="180"></div></div>
+  </div>
+</div>
+
+<h2 id="intuitive">Solving without algorithms</h2>
+<p>With the ideas above you can solve the whole cube by understanding instead of memory. The plan every intuitive method shares:</p>
+<ol class="roadmap">
+  <li><h3>Build blocks while there's room</h3><p>At the start nothing is solved, so any move is free. Make a small solved block (a 2×2×2 in one corner is a great start), then grow it: pair a corner with its edge on top, then add the pair to the block. Keep the block out of the way of the face you're turning.</p></li>
+  <li><h3>Turn only what's still unsolved</h3><p>As the block grows, stick to the faces that don't touch it. Once the left 1×2×3 is done, you only need <code>R</code>, <code>U</code> and <code>M</code>: everything on the left stays safe. An empty slot is a workspace ("keyhole"): drop a piece into it with one move, turn the other layer, bring it back.</p></li>
+  <li><h3>Finish with commutators</h3><p>When only a few pieces are left, every big move breaks something. That's when commutators shine: they touch three pieces and nothing else. Orient edges, cycle edges, cycle corners, twist corners, using the <a href="#tools">toolbox</a> with setup moves.</p></li>
+</ol>
+<p>The <a href="roux.html">Roux method</a> is this plan turned into a real speedsolving method: two blocks, then the top corners, then the last six edges with only <code>M</code> and <code>U</code>.</p>
+
+<h2 id="ll">A last layer by hand</h2>
+<p>Here's a full last layer solved with only the toolbox: no OLL or PLL. Every step is a setup move and a tool you understand. Press ▶ or step through it.</p>
+<div class="step">
+  <div>
+    <ol>
+      <li><b>Flip the edges.</b> The yellow edges make a horizontal line, so <code>F (R U R' U') F'</code> (a setup move around the sexy move) makes the yellow cross.</li>
+      <li><b>Cycle the edges.</b> The left edge is already right; the other three need to go around. The edge 3-cycle (Ua) leaves the <em>back</em> edge alone, so first <code>U</code> moves the solved edge to the back, then Ua, then <code>U′</code> to undo the setup.</li>
+      <li><b>Cycle the corners.</b> The back-left corner is in its spot (twisted, but in the right place). The corner commutator <code>[U R U′, L′]</code> leaves the front-right spot alone, so <code>U2</code> moves the good corner there, then the commutator, then <code>U2</code> back. All four corners are now in place.</li>
+      <li><b>Twist the corners.</b> Two corners show yellow on the side. Hold one at front-right and repeat <code>R′ D′ R D</code> until its yellow is up (here twice). The bottom looks wrecked; ignore it. <code>U2</code> brings the other twisted corner over, repeat until its yellow is up (here 4 times, making 6 in total), and the bottom fixes itself. <code>U2</code> back. Solved.</li>
+    </ol>
+  </div>
+  <div class="player-col"><div data-cube data-size="240" data-steps='[["1 Flip edges","F R U R&apos; U&apos; F&apos;"],["2 Setup","U"],["Ua","M2 U M U2 M&apos; U M2"],["Undo","U&apos;"],["3 Setup","U2"],["Corner cycle","U R U&apos; L&apos; U R&apos; U&apos; L"],["Undo","U2"],["4 Twist ×2","R&apos; D&apos; R D R&apos; D&apos; R D"],["Next corner","U2"],["Twist ×4","R&apos; D&apos; R D R&apos; D&apos; R D R&apos; D&apos; R D R&apos; D&apos; R D"],["Undo","U2"]]'></div></div>
+</div>
+<p>It's slower than OLL + PLL (about 50 moves instead of about 25), but it works on <em>any</em> last layer, and you could rebuild it from scratch if you forgot every algorithm you know.</p>
+
+<h2 id="tips">Tips and tricks</h2>
+<div class="grid">
+  <div class="card"><h3>Follow one piece</h3><p>To understand an algorithm, watch a single piece through it. In <a href="paint.html">Paint</a>, color just that piece and do the moves.</p></div>
+  <div class="card"><h3>Learn a case backwards</h3><p>Doing an algorithm's inverse on a solved cube builds its case. Do it slowly and you see which pieces it was really after.</p></div>
+  <div class="card"><h3>Mirror it</h3><p>Every algorithm has a left-hand mirror: swap R and L, and flip every move's direction (R → L′, U → U′, F → F′). <code>R U R′</code> becomes <code>L′ U′ L</code>.</p></div>
+  <div class="card"><h3>Pairs travel together</h3><p>A corner and its edge, once joined, can be moved as one block. F2L, Roux and most intuitive methods are built on this.</p></div>
+  <div class="card"><h3>Count swaps, not stickers</h3><p>If the top needs an odd number of swaps of edges, it needs an odd number of corner swaps too (Law 3). A quick <code>U</code> turn changes both at once.</p></div>
+  <div class="card"><h3>Don't rotate, use the other face</h3><p>Instead of turning the whole cube to reach the left, use <code>L</code> or <code>D</code> moves. Fewer rotations means you keep track of the pieces you've already found.</p></div>
+</div>
+
+<footer class="foot">
+  <p>Every algorithm and example on this page was checked in a cube simulator. Try anything here on the <a href="paint.html">paint page</a> or in the <a href="notation.html#sandbox">sandbox</a>.</p>
+</footer>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/pages/how.js"></script>
+</body>
+</html>

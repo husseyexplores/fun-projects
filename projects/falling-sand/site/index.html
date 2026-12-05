@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falling sand</title>
+<meta name="description" content="A pixel sandbox: pour sand, water, oil and lava, grow plants, start fires. Every grain follows a few simple rules.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Falling sand">
+<!-- shared:theme-head -->
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<!-- /shared -->
+<script src="assets/pwa.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>Falling sand <span class="sub">every grain follows simple rules</span></h1>
+    <a class="hub-link" href="../" hidden>All projects</a>
+    <!-- shared:theme-button -->
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<!-- /shared -->
+  </header>
+
+  <section class="stage" aria-label="Sandbox">
+    <div class="box-wrap" id="wrap">
+      <canvas id="box" role="img" aria-label="The sandbox. Drag to pour the chosen material."></canvas>
+      <div id="brush-ring" class="brush-ring" hidden></div>
+      <p id="debug" class="debug" hidden></p>
+      <p id="paused-note" class="paused-note" hidden>Paused</p>
+    </div>
+
+    <div class="palette" id="palette" role="radiogroup" aria-label="Material">
+      <button type="button" data-mat="sand" role="radio" aria-checked="true"><i></i>Sand</button>
+      <button type="button" data-mat="water" role="radio" aria-checked="false"><i></i>Water</button>
+      <button type="button" data-mat="stone" role="radio" aria-checked="false"><i></i>Stone</button>
+      <button type="button" data-mat="wood" role="radio" aria-checked="false"><i></i>Wood</button>
+      <button type="button" data-mat="fire" role="radio" aria-checked="false"><i></i>Fire</button>
+      <button type="button" data-mat="oil" role="radio" aria-checked="false"><i></i>Oil</button>
+      <button type="button" data-mat="lava" role="radio" aria-checked="false"><i></i>Lava</button>
+      <button type="button" data-mat="seed" role="radio" aria-checked="false"><i></i>Seed</button>
+      <button type="button" data-mat="plant" role="radio" aria-checked="false"><i></i>Plant</button>
+      <button type="button" data-mat="steam" role="radio" aria-checked="false"><i></i>Steam</button>
+      <button type="button" data-mat="smoke" role="radio" aria-checked="false"><i></i>Smoke</button>
+      <button type="button" data-mat="empty" role="radio" aria-checked="false"><i class="eraser"></i>Eraser</button>
+    </div>
+
+    <div class="toolbar">
+      <div class="group">
+        <button id="play" type="button" aria-pressed="false" title="Pause (space)">Pause</button>
+        <button id="step" type="button" title="One step (→)" disabled>Step</button>
+        <button id="clear" type="button" title="Empty the box">Clear</button>
+        <button id="flip" type="button" title="Turn the box upside down">Flip</button>
+      </div>
+      <label class="slider brush">Brush <output id="brush-out"></output>
+        <input id="brush" type="range" min="1" max="12" step="1" value="3"></label>
+      <div class="group seg" role="radiogroup" aria-label="Speed">
+        <span class="label">Speed</span>
+        <button type="button" data-speed="0.5" role="radio" aria-checked="false">½×</button>
+        <button type="button" data-speed="1" role="radio" aria-checked="true">1×</button>
+        <button type="button" data-speed="2" role="radio" aria-checked="false">2×</button>
+        <button type="button" data-speed="3" role="radio" aria-checked="false">3×</button>
+      </div>
+      <div class="group seg" role="radiogroup" aria-label="Edges">
+        <span class="label">Edges</span>
+        <button type="button" data-edges="box" role="radio" aria-checked="true" title="Closed box: nothing leaves">Box</button>
+        <button type="button" data-edges="wrap" role="radio" aria-checked="false" title="Grains leaving one side come back on the other">Wrap</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="panels">
+    <section class="card scenes" aria-labelledby="scenesTitle">
+      <h2 id="scenesTitle">Scenes</h2>
+      <div class="scene-list" id="scenes">
+        <button type="button" data-scene="hourglass">Hourglass</button>
+        <button type="button" data-scene="volcano">Volcano</button>
+        <button type="button" data-scene="garden">Garden</button>
+        <button type="button" data-scene="bonfire">Bonfire</button>
+      </div>
+      <h3>Your saves</h3>
+      <ul class="slots" id="slots">
+        <li data-slot="1"><canvas class="thumb" width="1" height="1" aria-hidden="true"></canvas><span class="when">Empty</span><button type="button" data-act="save">Save</button><button type="button" data-act="load" disabled>Load</button></li>
+        <li data-slot="2"><canvas class="thumb" width="1" height="1" aria-hidden="true"></canvas><span class="when">Empty</span><button type="button" data-act="save">Save</button><button type="button" data-act="load" disabled>Load</button></li>
+        <li data-slot="3"><canvas class="thumb" width="1" height="1" aria-hidden="true"></canvas><span class="when">Empty</span><button type="button" data-act="save">Save</button><button type="button" data-act="load" disabled>Load</button></li>
+      </ul>
+      <p class="note" id="save-note" aria-live="polite"></p>
+      <div class="row">
+        <button id="png" type="button">Save as picture (PNG)</button>
+        <button id="pwa-install" type="button" hidden>Install app</button>
+      </div>
+    </section>
+
+    <section class="card learn" aria-labelledby="learnTitle">
+      <h2 id="learnTitle">How it works</h2>
+      <p>The box is a grid of tiny cells. Each cell holds one thing: sand, water, fire or nothing.
+        Many times a second, every cell looks <b>only at the cells right next to it</b> and follows a few rules.
+        A grain of sand doesn't know about the pile it's in. Yet piles, waves and flames appear anyway.</p>
+      <p>This kind of model is called a <b>cellular automaton</b>: simple local rules, applied to every cell over and
+        over, that add up to something that looks like physics.</p>
+      <div class="cell-demo" aria-hidden="true">
+        <div class="mini"><i></i><i></i><i></i><i></i><i class="s"></i><i></i><i class="w"></i><i class="q"></i><i class="w"></i></div>
+        <p>The sand grain in the middle checks below it. Empty? It falls. Blocked? It tries down-left or down-right.
+          Both blocked? It stays. That's the whole rule for sand.</p>
+      </div>
+      <h3>The rules</h3>
+      <dl class="rules">
+        <dt><i data-sw="sand"></i>Sand</dt><dd>Falls; if blocked, slides down to the side. Heavier than water, so it sinks.</dd>
+        <dt><i data-sw="water"></i>Water</dt><dd>Falls, then flows sideways a few cells to find a lower spot.</dd>
+        <dt><i data-sw="oil"></i>Oil</dt><dd>Flows like water but is lighter, so it floats. Burns fast.</dd>
+        <dt><i data-sw="stone"></i>Stone, <i data-sw="wood"></i>wood</dt><dd>Stay put. Wood burns slowly.</dd>
+        <dt><i data-sw="fire"></i>Fire</dt><dd>Lasts a moment and makes smoke. Lights wood, oil and plants next to it. Water puts it out.</dd>
+        <dt><i data-sw="lava"></i>Lava</dt><dd>A thick, slow liquid. Touching water, it becomes stone and the water becomes steam.</dd>
+        <dt><i data-sw="steam"></i>Steam, <i data-sw="smoke"></i>smoke</dt><dd>Rise. Smoke fades away; steam cools back into water and rains.</dd>
+        <dt><i data-sw="plant"></i>Plant, <i data-sw="seed"></i>seed</dt><dd>Plants grow into water next to them. A seed falls, lands and sprouts.</dd>
+      </dl>
+    </section>
+
+    <section class="card about" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">Tips</h2>
+      <p>Hold still to keep pouring. With a mouse, right-click erases. Try lava on top of water, oil under fire,
+        or seeds in a pond. Flip the hourglass when the sand has run out.</p>
+      <p>To stay fast, the box is split into 16×16 squares, and squares where nothing moved are skipped.
+        Every other step, cells are checked right-to-left instead of left-to-right, so nothing drifts to one side.</p>
+      <p>Keys: space pauses, → steps, 1-9, 0 and E pick a material, [ and ] change the brush. Your box is kept on this
+        device when you leave. Works offline.</p>
+    </section>
+  </main>
+
+  <script src="assets/sand.js"></script>
+  <script src="assets/pages/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cross</title>
+<meta name="description" content="CFOP cross on the bottom: J Perm's efficiency tips and an optimal cross trainer.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a class="on" aria-current="page" href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Step 1 · The cross</h1>
+<p class="lead">Same white cross as the beginner method, but built on the <b>bottom</b>, and eventually planned completely before you start turning. "The cross can always be done in eight moves or less."</p>
+<div class="toc"><a href="#bottom">Why on the bottom</a><a href="#basics">Basics</a><a href="#seven">7 tips</a><a href="#advanced">Advanced</a><a href="#fast">Turning it fast</a><a href="#trainer">Cross trainer</a></div>
+
+<h2 id="bottom">Why on the bottom</h2>
+<p>If you build it on top, you have to flip the cube afterwards (a slow rotation), and you can't look ahead to your first F2L pair while you finish the cross. Building it on the bottom feels blind at first. Stick with it.</p>
+<p>The bottom center still decides the colors: hold <b>white on the bottom</b>, and the side centers tell you where each edge goes (blue front → red right → green back → orange left, going around).</p>
+
+<h2 id="basics">The basics of a bottom cross</h2>
+<p>From <em>How to Learn the CFOP Speedcubing Method</em>, the first tricks to pick up:</p>
+<div class="step">
+  <div>
+    <h3 style="margin-top:0">Put it in now, line it up later</h3>
+    <p>Don't line an edge up with its center and then drop it in. Put it straight into the cross wherever it fits, and make sure the pieces are correct <em>relative to each other</em>. Turn the bottom to line everything up at the end.</p>
+    <h3>Move the cross, not the piece</h3>
+    <p>If a piece can drop into the bottom in one move, but its spot isn't there, turn the bottom (D) to bring its spot under it, drop it in, then turn the bottom back.</p>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="cross" data-steps='[["Bring its spot over","D"],["Drop it in","R"],["Cross back","D&apos;"]]'></div>
+  </div>
+</div>
+<div class="step">
+  <div>
+    <h3 style="margin-top:0">The 3-move insert</h3>
+    <p>A cross edge on top with white facing <b>sideways</b> would land flipped if you just turned it down. Instead: move it to the side, then bring it in with the front face, then fix the side. <span class="alg">R' F R</span> (or the mirror, <span class="alg">L F' L'</span>). It's fast enough that it barely feels like 3 moves.</p>
+    <p>Use it as the <em>last</em> piece. If you're doing it in the middle of the cross, there was probably a better plan.</p>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="cross" data-alg="R' F R" data-size="200"></div>
+  </div>
+</div>
+
+<h2 id="seven">7 tips for an efficient cross</h2>
+<ol>
+  <li><b>Ignore the centers.</b> Solve the cross pieces relative to each other and align once at the end, instead of taking pieces out to re-place them over their centers.</li>
+  <li><b>The 3-move insert</b> (above) for a last piece with white facing sideways.</li>
+  <li><b>Use one piece to insert another.</b> If a cross piece can go in with one move, see if another piece can ride on top of it and go in with that same move. Look for this during inspection. It comes up again and again.</li>
+  <li><b>Don't move the piece, move the cross</b> (above).</li>
+  <li><b>Plan the entire cross during inspection.</b> Then you don't need to look at the cross while doing it, and your eyes are free to find the first F2L pair. That kills the pause between cross and F2L.</li>
+  <li><b>Watch example solves</b> from fast cubers. You won't remember specific crosses (you'll never get the same one twice). What you pick up is the <em>ideas</em> they use.</li>
+  <li><b>Practice a few minutes per day.</b> Scramble, plan, see how few moves you can do it in. The <a href="#trainer">trainer below</a> shows you the shortest possible answer to compare against.</li>
+</ol>
+<div class="tip"><p>Your cross should take roughly <b>10% of your solve time</b>: about 1 second at a 10-second average, about 2 seconds at a 20-second average.</p></div>
+
+<h2 id="advanced">Advanced cross ideas</h2>
+<h3>Bad pieces: deal with them first</h3>
+<p>A <b>bad</b> cross piece is one that can't go into the cross in one move. Handle them early, not at the end. The trick: <b>set a bad piece on top of a good piece</b>. When the good one goes in, the bad one becomes good. The worst bad pieces are already attached to the white center but in the wrong spot. "Nudge" them out with a quarter turn as early as possible.</p>
+<h3>Delay the easy pieces</h3>
+<p>If a piece is already one move from solved, leave it for last, as long as your other moves don't disturb it. Solving it first takes away your freedom to do the rest efficiently.</p>
+<h3>The replacement technique</h3>
+<p>When a cross piece is in the wrong spot relative to the others, don't take it out, align, and put it back. Instead, solve the <em>correct</em> piece directly on top of it. That kicks the wrong one out, and you insert it next. It still works out well even when the kicked-out piece is a bad one.</p>
+<h3>Finger tricks beat move count</h3>
+<p>Sometimes more moves is faster. Three quick moves beat two awkward ones, and a cube rotation is slower than a single move. To avoid rotations in the cross, a <code>D</code> + <code>y</code> combination can become a wide move like <code>u</code>. Use it sparingly, it's harder to see.</p>
+
+<h2 id="fast">Turning the cross fast (Cross Boot Camp)</h2>
+<ul>
+  <li><b>Choose which side to face.</b> Before you start, imagine doing the cross facing each side and pick the one with the fewest regrips. "Avoid B moves" is a rough rule. The real rule is <b>avoid regrips and avoid cube rotations</b>.</li>
+  <li><b>Good first moves:</b> U or D moves are best, R and L are okay, R2 and L2 less so (a finger has to slip under the cube on a stackmat). <b>Never start with F or B.</b> If your plan starts with F, hold the cube differently so it becomes another move.</li>
+  <li><b>If you must use B</b>, set it up so your hand is already in place: <code>R B</code>, <code>R' B</code> and <code>R' B'</code> flow well.</li>
+  <li><b>No cube rotations in the cross</b>: "there's always a better way to do it."</li>
+  <li>Use <b>inspection time</b> fully while learning to plan. J Perm took up to a minute and a half per inspection while learning to plan his first pair. Speed comes later.</li>
+</ul>
+
+<h2 id="trainer">Cross trainer</h2>
+<div class="sandbox" style="grid-template-columns:auto minmax(0,1fr)">
+  <div id="ct-cube"></div>
+  <div>
+    <p style="margin-top:0"><b>1.</b> Scramble your cube with <b>white on top, green in front</b>:</p>
+    <p class="alg alg-big" id="ct-scramble" style="display:block">…</p>
+    <p><b>2.</b> Flip it with <code>x2</code> (roll it 180° toward you, like <code>R</code>) so white is on the bottom, blue is in front and red stays on the right. The 3D cube shows this view, with only the cross pieces colored. Drag it to see the bottom.</p>
+    <p><b>3.</b> Plan the whole cross, then reveal the shortest solution and compare.</p>
+    <div class="btn-row">
+      <button class="btn" id="ct-new" type="button">New scramble</button>
+      <button class="btn ghost" id="ct-reveal" type="button">Reveal solution</button>
+      <span id="ct-timer" class="pill" aria-live="off">0.0 s</span>
+    </div>
+    <div id="ct-answer" hidden>
+      <p style="margin-bottom:.2rem"><b id="ct-len"></b></p>
+      <p class="alg alg-big" id="ct-best" style="display:block"></p>
+      <details><summary>Other shortest solutions</summary><p id="ct-others" class="history"></p></details>
+      <p class="history">Solutions are ranked to avoid F/B moves and bad first moves where possible. The trainer only knows the cross, so a solution that sets up your first pair can be better than the shortest one.</p>
+    </div>
+  </div>
+</div>
+<div id="ct-player-wrap" hidden style="margin-top:1rem;text-align:center"><div id="ct-player"></div></div>
+
+<p class="foot">Sources: <em>How to Learn the CFOP Speedcubing Method</em>, <em>7 Tips For An Efficient Cross</em>, <em>Advanced Cross Tutorial</em>, <em>How To Solve the Cross FASTER [Cross Boot Camp]</em>, <em>Top 10 Most Common Speedcubing Mistakes</em>.</p>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/cross-solver.js"></script>
+<script src="assets/pages/cross.js"></script>
+</body>
+</html>

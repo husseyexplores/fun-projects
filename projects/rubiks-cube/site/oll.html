@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OLL Algorithms</title>
+<meta name="description" content="2-look OLL with J Perm's memory tricks, and all 57 OLL algorithms grouped by shape.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a class="on" aria-current="page" href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Step 3 · OLL (Orient the Last Layer)</h1>
+<p class="lead">After F2L, make the whole top yellow. Full OLL does it in one algorithm, but there are 57. <b>2-look OLL</b> does it in two steps with only <b>10</b>: first the yellow cross, then the corners.</p>
+<div class="toc"><a href="#two-look">2-look OLL</a><a href="#edges">Step 1: cross</a><a href="#corners">Step 2: corners</a><a href="#full">All 57 OLLs</a><a href="#tips">Tips</a></div>
+<div class="note"><p>Reading the pictures: you're looking down at the top. The <b>front</b> of the cube is at the <b>bottom</b> of the picture. The thin strips around the edge are the side stickers of the top layer. Click any picture or <b>▶ 3D</b> to watch it solved.</p></div>
+
+<h2 id="two-look">2-look OLL (10 algorithms)</h2>
+<h3 id="edges">Look 1 · Make the yellow cross (edges only)</h3>
+<p>Only look at the <b>edges</b> that are yellow on top. Ignore the corners. You'll have a line, an L, or a dot. All three use the same "four moves" inside a front turn:</p>
+<div class="cases" id="oll2-edges"></div>
+<div class="tip"><p>The L version uses a <b>double-layer</b> front turn (<code>f</code>), which is why the L has to be held at the front-right. The dot is just the line algorithm followed by the L algorithm.</p></div>
+
+<h3 id="corners">Look 2 · Orient the corners (7 cases)</h3>
+<p>Now the cross is done. Count how many <b>corners</b> already have yellow on top:</p>
+<ul>
+  <li><b>0 corners</b>: H or Pi. Look at the side stickers.</li>
+  <li><b>1 corner</b>: Sune or Antisune. Put the solved corner in the front-left (Sune) or front-right (Antisune). Check that you see yellow on the <b>front</b> face.</li>
+  <li><b>2 corners</b>: L (diagonal), T (side by side, side stickers point opposite ways), or U (side by side, side stickers point the same way, like headlights).</li>
+</ul>
+<div class="cases" id="oll2-corners"></div>
+
+<h2 id="full">All 57 OLLs, grouped by shape</h2>
+<p>When to learn these: <b>after full PLL</b>. Then learn <b>one group at a time</b>. The groups are in J Perm's order, from roughly easiest to hardest. Many OLLs look alike, so it gets easier as you go. Mark each case as you learn it. The <a href="trainer.html">trainer</a> can then drill only those.</p>
+<div class="btn-row progress-row"><span id="oll-progress" class="pill"></span><button class="btn ghost small" id="oll-reset" type="button">Clear marks on this page</button><span class="hint" role="status"></span></div>
+<div id="oll-full"></div>
+
+<h2 id="tips">OLL tips</h2>
+<ul>
+  <li><b>Avoid double recognition.</b> The top face plus any <b>two</b> sides is enough to know the case. If you have to turn the cube to look at another side before you know the case, you lose up to a second each time. Study cases that look alike until you can tell them apart instantly.</li>
+  <li><b>Don't rotate before OLL.</b> Turn the top (U) to line the case up instead of rotating the whole cube.</li>
+  <li><b>Remember them by what your hands do</b>, not letter by letter. Sune is "right side up, push, down, push, up, double push, down". Pi is "R, U2, then R2 and U' over and over, finish with U2 R".</li>
+  <li><b>Watch a block</b> through the algorithm: in Sune, watch the front-right pair come out, move around, and go back in.</li>
+  <li><b>"Are these the best algorithms?"</b> For many OLLs there's no single best; it depends on your finger tricks. But don't confuse "my preference" with "the finger tricks I happen to know so far". Learn new finger tricks to unlock better algs.</li>
+  <li>The brackets in some algs, like <code>(R' F R F')</code>, are only memory groupings. The lowercase <code>l</code> is a lowercase L: the two left layers.</li>
+</ul>
+
+<p class="foot">Sources: <em>Easy 2-Look OLL Tutorial</em> (algorithms + memory tricks from the video and its description) and <em>[New] All 57 OLL Algorithms &amp; Finger Tricks</em> (numbered list from the description). Every algorithm was checked in a simulator: it keeps F2L intact, and the 57 algorithms cover all 57 distinct cases.</p>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/algs.js"></script>
+<script src="assets/cases.js"></script>
+<script src="assets/pages/oll.js"></script>
+</body>
+</html>

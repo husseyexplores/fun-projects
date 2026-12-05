@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roux Method</title>
+<meta name="description" content="The Roux method, a different way to solve the Rubik's cube: two blocks, the top corners, then the last six edges with only M and U. Mostly intuitive, with 3D players for every step.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a class="on" aria-current="page" href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Roux: the block method</h1>
+<p class="lead">A completely different way to solve the cube. No cross, no layers: you build a block on the left, a block on the right, solve the four top corners, and finish the last six edges with nothing but <code>M</code> and <code>U</code>. Most of it is intuitive, and the few algorithms it needs are ones you already know from CFOP.</p>
+<div class="toc"><a href="#overview">Overview</a><a href="#fb">1 · First block</a><a href="#sb">2 · Second block</a><a href="#cmll">3 · Top corners</a><a href="#lse">4 · Last six edges</a><a href="#example">A full solve</a><a href="#why">Roux vs CFOP</a></div>
+
+<div class="note"><p>Roux is named after Gilles Roux, who developed it. It uses the same ideas as the <a href="how-it-works.html">how the cube works</a> page: build blocks while there's room, keep them safe by only turning what's unsolved, finish with moves that touch few pieces. Read that page first if "block" or "commutator" sound new.</p></div>
+
+<h2 id="overview">The four steps</h2>
+<div class="roux-steps">
+  <div class="card"><div class="kicker">Step 1</div><h3>First block</h3><div data-cube data-bare data-solved data-mask="fb" data-size="130"></div><p>A 1×2×3 block on the left: the bottom-left edge, two corners and two edges, around the left center.</p></div>
+  <div class="card"><div class="kicker">Step 2</div><h3>Second block</h3><div data-cube data-bare data-solved data-mask="blocks" data-size="130"></div><p>The same block on the right, built with only <code>R</code>, <code>r</code>, <code>M</code> and <code>U</code> so the first block stays put.</p></div>
+  <div class="card"><div class="kicker">Step 3</div><h3>Top corners</h3><div data-cube data-bare data-solved data-mask="cmll" data-size="130"></div><p>Solve the 4 top corners. Edges and the middle slice don't matter yet. Called CMLL.</p></div>
+  <div class="card"><div class="kicker">Step 4</div><h3>Last six edges</h3><div data-cube data-bare data-solved data-size="130"></div><p>Four top edges and the two in the bottom middle, plus the centers, with only <code>M</code> and <code>U</code>.</p></div>
+</div>
+<p>Notice what's missing: the bottom-front and bottom-back edges (where a CFOP cross would be) stay unsolved until the very end. Leaving the middle slice free is the whole trick: <code>M</code> moves can then fix lots of pieces without touching either block.</p>
+
+<h2 id="fb">Step 1 · First block</h2>
+<div class="step">
+  <div>
+    <p>Goal: the left center plus five pieces around it. With nothing solved yet, you can turn anything. Build it in three parts:</p>
+    <ol>
+      <li><b>The bottom-left edge</b> (white-orange here), under the left center. In the example it's on top at the front, orange facing up: <code>F′</code> drops it to the front-left, <code>L</code> turns it under the orange center.</li>
+      <li><b>The front pair</b>: the white-orange-blue corner and the orange-blue edge. Join them on top first (here they're already joined), then insert: <code>U′</code> moves the pair out of the way, <code>L′</code> lifts the empty slot, <code>U</code> brings the pair onto it, <code>L</code> puts it down.</li>
+      <li><b>The back pair</b>, the same way into the back slot: <code>U L U′ L′</code>.</li>
+    </ol>
+    <p>"Move the pair away, lift the slot, bring the pair, put it down" is the same insert you know from F2L, just on the left side.</p>
+  </div>
+  <div class="player-col"><div data-cube data-mask="fb" data-size="220" data-steps='[["Edge","F&apos; L"],["Front pair","U&apos; L&apos; U L"],["Back pair","U L U&apos; L&apos;"]]'></div></div>
+</div>
+<div class="tip roux-tip"><p>Plan the edge and one pair during inspection. Unlike the cross, the first block is hard to see all at once, so start small: an edge next to its center is already a 1×1×2 block, and every piece you add makes the next one easier to spot.</p></div>
+
+<h2 id="sb">Step 2 · Second block</h2>
+<div class="step">
+  <div>
+    <p>Goal: the mirror image on the right. Now the left block must stay solved, so use only moves that don't touch it: <b><code>R</code>, <code>r</code>, <code>M</code> and <code>U</code></b>. They never move the left layer.</p>
+    <ol>
+      <li><b>The bottom-right edge</b> (white-red). Here it's on top at the front, white up: <code>U′</code> puts it above its spot, <code>R2</code> drops it in. If it's in the middle slice, <code>M</code> moves can bring it up first.</li>
+      <li><b>The front pair</b> (white-red-blue corner + red-blue edge), joined on top: <code>U R U′ R′</code>.</li>
+      <li><b>The back pair</b>: <code>U′ R′ U R</code>.</li>
+    </ol>
+    <p>The bottom-front and bottom-back edges are still a mess, and that's fine: they belong to step 4.</p>
+  </div>
+  <div class="player-col"><div data-cube data-mask="blocks" data-size="220" data-steps='[["Edge","U&apos; R2"],["Front pair","U R U&apos; R&apos;"],["Back pair","U&apos; R&apos; U R"]]'></div></div>
+</div>
+<div class="tip roux-tip"><p>Since you only have <code>R</code>, <code>r</code>, <code>M</code> and <code>U</code>, you never rotate the cube during the second block. Pairs that are stuck in the bottom middle come out with an <code>M</code> or <code>r</code> move, which doesn't disturb either block.</p></div>
+
+<h2 id="cmll">Step 3 · Top corners (CMLL)</h2>
+<div class="step">
+  <div>
+    <p>Goal: the four top corners, both turned the right way and in the right places. The top edges and the middle slice are ignored, so you can use any algorithm that keeps the two blocks, including every OLL and PLL algorithm.</p>
+    <p><b>Two looks, with algorithms you already know:</b></p>
+    <ol>
+      <li><b>Turn the corners yellow-up</b> with the 2-look OLL corner algorithms (<a href="oll.html#two-look">Sune, Antisune, H, Pi, Headlights, Chameleon, Bowtie</a>). In the example one corner already shows yellow on top: <code>U</code> moves it to the front-left, then Sune.</li>
+      <li><b>Put the corners in place</b> with the 2-look PLL corner algorithms: headlights on one side → T perm with the headlights on the left, no headlights → Y perm. Here the headlights are on the right, so <code>U2</code> then T perm. (The T perm also swaps two edges; it doesn't matter yet.)</li>
+    </ol>
+    <p>Real Roux solvers learn <b>CMLL</b>: 42 algorithms that do both in one look. Start with the two looks above.</p>
+  </div>
+  <div class="player-col"><div data-cube data-mask="cmll" data-size="220" data-steps='[["Orient: Sune","U R U R&apos; U R U2 R&apos;"],["Permute: T perm","U2 R U R&apos; U&apos; R&apos; F R2 U&apos; R&apos; U&apos; R U R&apos; F&apos;"]]'></div></div>
+</div>
+
+<h2 id="lse">Step 4 · Last six edges (LSE)</h2>
+<p>Six edges are left (the four on top and the two in the bottom middle) plus the four middle-slice centers. Only <code>M</code> and <code>U</code> from here on: they can't touch the blocks or the corners. Three small steps:</p>
+
+<h3 id="eo">4a · Orient the edges</h3>
+<div class="two-col">
+  <div>
+    <p>Look only at the <b>yellow or white sticker</b> of each of the six edges. An edge is <b>good</b> if that sticker faces up or down, <b>bad</b> if it faces a side. (Check with the yellow or white center on top.)</p>
+    <p>The rule that makes this easy: <b>every <code>M</code> or <code>M′</code> turns the four edges in the middle slice from good to bad and back.</b> <code>U</code> moves don't change good or bad, but they choose which top edges are in the middle slice. Bad edges always come in pairs: 0, 2, 4 or 6.</p>
+  </div>
+  <div>
+    <p>So learn one case, the <b>arrow</b>: three bad edges on top (the good one in front) plus a bad one in the bottom back. <code>M</code> fixes two edges and spoils two, <code>U</code> lines up the other two bad top edges in the middle slice, and <code>M′</code> fixes all four and brings the centers back. Mirror: good one at the back and the bad bottom edge in front → <code>M′ U M</code>.</p>
+    <p>Every other case is a few moves away from an arrow. The players below show only the yellow and white stickers of the six edges.</p>
+  </div>
+</div>
+<div class="grid lse-grid">
+  <div class="card"><div class="kicker">4 bad · arrow</div><p><code>M U M′</code></p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["Arrow","M U M&apos;"]]'></div></div>
+  <div class="card"><div class="kicker">4 bad · arrow, mirrored</div><p><code>M′ U M</code></p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["Arrow","M&apos; U M"]]'></div></div>
+  <div class="card"><div class="kicker">4 bad · 2 on top, 2 below</div><p><code>M2 U M2</code> makes an arrow</p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["Make arrow","M2 U M2"],["Arrow","M&apos; U M"]]'></div></div>
+  <div class="card"><div class="kicker">4 bad · all on top</div><p><code>M U2 M′ U2</code> makes an arrow</p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["Make arrow","M U2 M&apos; U2"],["Arrow","M U M&apos;"]]'></div></div>
+  <div class="card"><div class="kicker">2 bad</div><p>Do an arrow move anyway: <code>M U M′ U</code> turns 2 bad into an arrow</p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["Make arrow","M U M&apos; U"],["Arrow","M U M&apos;"]]'></div></div>
+  <div class="card"><div class="kicker">6 bad (rare, 1 in 32)</div><p><code>M U M U M′ U M U2 M U M</code></p><div data-cube data-keep data-mask="eo" data-size="160" data-steps='[["All six","M U M U M&apos; U M U2 M U M"]]'></div></div>
+</div>
+
+<h3 id="ulur">4b · The left and right edges</h3>
+<div class="step">
+  <div>
+    <p>Find the two edges that belong on the left and right of the top (yellow-orange and yellow-red here). Get them both into the middle slice, opposite each other, then turn them up and into place.</p>
+    <ul>
+      <li><b>Both on the bottom</b>: <code>M2</code> brings them to the top, <code>U</code> or <code>U′</code> turns them into place. (The centers may be upside down afterwards; step 4c fixes that.)</li>
+      <li><b>One on top, one on the bottom</b>: turn the top so the top one is in the middle slice (front), <code>M U2 M′</code> brings the bottom one up opposite it, then <code>U</code>.</li>
+    </ul>
+    <p>Because only <code>M2</code> and <code>U</code>-type moves are used (and <code>M U2 M′</code> flips nothing in the end), the edges stay oriented.</p>
+  </div>
+  <div class="player-col">
+    <div data-cube data-keep data-mask="ulur" data-size="200" data-steps='[["Up","M2"],["Into place","U&apos;"]]'></div>
+    <div data-cube data-keep data-mask="ulur" data-size="200" data-steps='[["Bring it up","M U2 M&apos;"],["Into place","U"]]'></div>
+  </div>
+</div>
+
+<h3 id="l4e">4c · The last four</h3>
+<p>Only the middle slice is left: four edges and the centers. Recognize the case by what's wrong, and fix it with <code>M</code> and <code>U2</code> moves. These are the common ones:</p>
+<div class="grid lse-grid">
+  <div class="card"><div class="kicker">Slice upside down</div><p>Everything is in order but the whole middle slice is upside down: <code>M2</code>.</p><div data-cube data-keep data-size="160" data-alg="M2"></div></div>
+  <div class="card"><div class="kicker">Three edges cycle</div><p>One middle edge is solved, three go around: the commutator <code>M U2 M′ U2</code> (or <code>M′ U2 M U2</code> the other way).</p><div data-cube data-keep data-size="160" data-alg="M U2 M&apos; U2"></div></div>
+  <div class="card"><div class="kicker">Two swaps</div><p>Top front and top back are swapped, and so are the bottom two: <code>M2 U2 M2 U2</code>.</p><div data-cube data-keep data-size="160" data-alg="M2 U2 M2 U2"></div></div>
+  <div class="card"><div class="kicker">Centers upside down + a cycle</div><p><code>U2 M′ U2 M′</code>: the cycle and the centers in one go.</p><div data-cube data-keep data-size="160" data-alg="U2 M&apos; U2 M&apos;"></div></div>
+</div>
+<p>Can't find the case? Turn <code>M2</code> or <code>U2</code> and look again: the cases are so short that a wrong guess costs two moves.</p>
+
+<h2 id="example">A full solve</h2>
+<div class="step">
+  <div>
+    <p>All four steps on one cube. The cube was mixed by doing this solution backwards. Press ▶, or click a step's first move to jump there.</p>
+    <ol>
+      <li><b>First block</b>: edge <code>F′ L</code>, front pair <code>U′ L′ U L</code>, back pair <code>U L U′ L′</code>.</li>
+      <li><b>Second block</b>: edge <code>U′ R2</code>, front pair <code>U R U′ R′</code>, back pair <code>U′ R′ U R</code>.</li>
+      <li><b>Top corners</b>: <code>U</code> + Sune, then <code>U2</code> + T perm.</li>
+      <li><b>Last six edges</b>: arrow <code>M U M′</code>, left/right edges <code>M2 U′</code>, last four <code>U2 M′ U2 M′</code>.</li>
+    </ol>
+    <p>52 moves, and only two of them were memorized algorithms: Sune and the T perm.</p>
+  </div>
+  <div class="player-col"><div data-cube data-keep data-size="250" data-steps='[["FB edge","F&apos; L"],["FB front","U&apos; L&apos; U L"],["FB back","U L U&apos; L&apos;"],["SB edge","U&apos; R2"],["SB front","U R U&apos; R&apos;"],["SB back","U&apos; R&apos; U R"],["Corners: Sune","U R U R&apos; U R U2 R&apos;"],["Corners: T perm","U2 R U R&apos; U&apos; R&apos; F R2 U&apos; R&apos; U&apos; R U R&apos; F&apos;"],["Arrow","M U M&apos;"],["Left/right","M2 U&apos;"],["Last four","U2 M&apos; U2 M&apos;"]]'></div></div>
+</div>
+
+<h2 id="why">Roux vs CFOP</h2>
+<div class="table-wrap"><table>
+  <tr><th></th><th>CFOP</th><th>Roux</th></tr>
+  <tr><td>Steps</td><td>Cross, F2L, OLL, PLL</td><td>First block, second block, CMLL, last six edges</td></tr>
+  <tr><td>Algorithms for full speed</td><td>78 (57 OLL + 21 PLL)</td><td>42 (CMLL), the rest is intuitive</td></tr>
+  <tr><td>Moves</td><td>More</td><td>Fewer on average: blocks reuse what's already solved, and <code>M</code> moves are efficient</td></tr>
+  <tr><td>Main moves</td><td><code>R U F L D</code>, some rotations</td><td><code>R r M U</code> after the first block, almost no rotations</td></tr>
+  <tr><td>Hard part</td><td>Turning fast, look-ahead in F2L</td><td>Seeing blocks (no fixed cross to start from), fast <code>M</code> moves</td></tr>
+</table></div>
+<div class="grid">
+  <div class="card"><h3>Try it for fun</h3><p>Even if you stay with CFOP, solving a few cubes with Roux trains block building and makes you better at seeing pairs during F2L.</p></div>
+  <div class="card"><h3><code>M</code> moves</h3><p>Roux solvers flick the middle slice with their ring fingers, from the back or the bottom, so the hands never let go of the cube. It feels odd at first; with practice <code>M U M′</code> becomes one quick motion.</p></div>
+  <div class="card"><h3>Practice LSE alone</h3><p>In <a href="paint.html">Paint</a>, start from <b>Solved</b>, type any mix of <code>M</code> and <code>U</code> moves, press <b>Do it</b>, then solve it back with the movepad. That's exactly step 4.</p></div>
+</div>
+
+<footer class="foot">
+  <p>Every example on this page was built and checked in a cube simulator: each step leaves exactly what it says solved.</p>
+</footer>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+</body>
+</html>

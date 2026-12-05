@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intuitive F2L</title>
+<meta name="description" content="J Perm's intuitive F2L: 4 basic inserts, 3 cases, special cases, with 3D examples.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a class="on" aria-current="page" href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Step 2 · F2L (First Two Layers)</h1>
+<p class="lead">In the beginner method you insert a corner, then later an edge. In F2L you <b>pair the corner with its edge on top</b> and insert both at once. Four pairs and the bottom two layers are done. This is J Perm's "Learn F2L in 6 minutes" method: no algorithms to memorize, just a few rules.</p>
+<div class="toc"><a href="#basic">4 basic inserts</a><a href="#summary">The rules</a><a href="#c1">Case 1</a><a href="#c2">Case 2</a><a href="#c3">Case 3</a><a href="#special">Special cases</a><a href="#stuck">Pieces stuck in slots</a><a href="#habits">Tips &amp; habits</a></div>
+
+<p>In the players below, the slot being solved is always the <b>front-right</b> (blue/red). The yellow last layer is gray because it doesn't matter yet.</p>
+
+<h2 id="basic">The 4 basic inserts</h2>
+<p>Everything in F2L ends with one of these. Don't memorize the letters, memorize what your hands do. Two are for the right slot, two are the mirror for the left slot.</p>
+<div class="grid">
+  <div class="card">
+    <div class="kicker">Right slot · pair already made</div>
+    <h3><span class="alg">R U' R'</span></h3>
+    <p>The pair lies along the front-top, corner on the left (white facing left). Right side up, push the pair over, right side down.</p>
+    <div style="text-align:center"><div data-cube data-mask="f2l" data-alg="R U' R'" data-size="190"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Right slot · split pair</div>
+    <h3><span class="alg">R U R'</span></h3>
+    <p>Corner above the slot (white facing right), edge at the back, and the two <b>top colors don't match</b>. The corner and edge meet as they go in.</p>
+    <div style="text-align:center"><div data-cube data-mask="f2l" data-alg="R U R'" data-size="190"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Left slot · pair already made</div>
+    <h3><span class="alg">L' U L</span></h3>
+    <p>Mirror of R U' R': pair along the front-top, corner on the right (white facing right), into the left slot.</p>
+    <div style="text-align:center"><div data-cube data-mask="f2l" data-alg="L' U L" data-size="190"></div></div>
+  </div>
+  <div class="card">
+    <div class="kicker">Left slot · split pair</div>
+    <h3><span class="alg">L' U' L</span></h3>
+    <p>Mirror of R U R': corner above the left slot (white facing left), edge at the back, top colors don't match.</p>
+    <div style="text-align:center"><div data-cube data-mask="f2l" data-alg="L' U' L" data-size="190"></div></div>
+  </div>
+</div>
+
+<h2 id="summary">The rules (from J Perm's summary)</h2>
+<ol>
+  <li><b>Get both pieces into the top layer.</b> If one is stuck in a slot, take it out (see <a href="#stuck">below</a>). If they're touching each other, you might have a <a href="#special">special case</a>.</li>
+  <li><b>Is the corner's white sticker facing up?</b></li>
+</ol>
+<div class="two-col">
+  <div class="card">
+    <h3>White sticker <u>not</u> facing up</h3>
+    <ol>
+      <li>Place the corner <b>above its slot</b>, then turn the top once so you can <b>still see the white sticker</b>.</li>
+      <li>Compare the <b>top colors</b> of the corner and the edge.
+        <ul><li><b>Same</b> → turn the corner away, move the edge <b>beside</b> the corner, bring it back (they pair up).</li>
+        <li><b>Different</b> → move the edge <b>across</b> from the corner (they stay apart).</li></ul></li>
+      <li>Insert the pair with a basic insert.</li>
+    </ol>
+  </div>
+  <div class="card">
+    <h3>White sticker facing up</h3>
+    <ol>
+      <li>Match the <b>edge</b> to its center (turn the top until the edge's side color is above its matching center).</li>
+      <li>Turn that center's face <b>away</b> (the edge goes to the back) and place the corner <b>on top of the edge</b>.</li>
+      <li>Bring the face back. Now they're paired. Insert.</li>
+    </ol>
+  </div>
+</div>
+<div class="tip"><p>Not sure where the edge should go? Put your index finger on top of the cube, <b>parallel to the corner's white sticker</b>. The two edge spots your finger touches are the two places the edge can go: beside the corner (top colors match) or apart from it (they don't).</p></div>
+<div class="note"><p>"Turn the face away" means turning the face that holds the corner and the <b>empty</b> slot, so the corner dips down for a moment. The top layer is then free to move the edge, and turning the face back brings the corner up where you want it. Only empty slots come up, so nothing solved gets broken.</p></div>
+
+<h2 id="c1">Case 1 · White not up, top colors <u>match</u></h2>
+<div class="step">
+  <div>
+    <p>Corner is above the slot with white facing the front. Both top colors are <b>blue</b>, so they should go <b>together</b>.</p>
+    <ol>
+      <li><code>U'</code>: turn the top once. White now faces right, still visible.</li>
+      <li><code>R U R'</code>: turn the right face away (corner dips down), move the edge beside it, bring it back. Now they're a pair.</li>
+      <li><code>U2 R U' R'</code>: bring the pair around and insert with the first basic insert.</li>
+    </ol>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Turn top, white visible","U&apos;"],["Away, edge beside, back","R U R&apos;"],["Insert","U2 R U&apos; R&apos;"]]'></div>
+  </div>
+</div>
+
+<h2 id="c2">Case 2 · White not up, top colors <u>don't</u> match</h2>
+<div class="step">
+  <div>
+    <p>Corner above the slot with white facing right. Corner top is <b>red</b>, edge top is <b>blue</b>: different, so they should end up <b>apart</b>.</p>
+    <ol>
+      <li><code>U</code>: turn the top once. White now faces the front, still visible.</li>
+      <li><code>F' U F</code>: the corner sits in the front face. Turn it away, move the edge across from the corner, bring it back.</li>
+      <li><code>U' R U R'</code>: these don't <em>look</em> paired, but this is exactly the "split pair" basic insert. They join on the way in.</li>
+    </ol>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Turn top, white visible","U"],["Away, edge across, back","F&apos; U F"],["Insert","U&apos; R U R&apos;"]]'></div>
+  </div>
+</div>
+
+<h2 id="c3">Case 3 · White sticker facing up</h2>
+<div class="step">
+  <div>
+    <p>"This case is a lot easier." The edge on the right already matches its center (red over red).</p>
+    <ol>
+      <li><code>R</code>: turn the red face away. The edge goes to the back.</li>
+      <li><code>U</code>: put the corner on top of where the edge went.</li>
+      <li><code>R'</code>: bring it back. Corner and edge come up together, paired.</li>
+      <li><code>U R U' R'</code>: insert.</li>
+    </ol>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Center away","R"],["Corner on top","U"],["Back","R&apos;"],["Insert","U R U&apos; R&apos;"]]'></div>
+  </div>
+</div>
+
+<h2 id="special">Special cases</h2>
+<div class="step">
+  <div>
+    <p>Sometimes the corner and edge are stuck together in a way the rules can't handle. Here white faces up and the edge already matches its center, but turning the red face away would take the <b>corner down with it</b>. "That's how you know you have a special case."</p>
+    <p>You don't need an algorithm. <b>Find a move that splits them up</b>: put the corner into the bottom layer, move the edge away, bring the corner back. Now it's a normal case.</p>
+    <ol>
+      <li><code>U2</code>: move them so the corner is in the front face (above the left side).</li>
+      <li><code>F' U2 F</code>: corner down, edge away, corner back up.</li>
+      <li><code>R U2 R'</code>: now it's Case 3. Edge's face away, corner on top, back.</li>
+      <li><code>U R U' R'</code>: insert.</li>
+    </ol>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Line up","U2"],["Split","F&apos; U2 F"],["Case 3","R U2 R&apos;"],["Insert","U R U&apos; R&apos;"]]'></div>
+  </div>
+</div>
+<div class="warn"><p><b>Don't break a solved slot.</b> When you move a corner down to split a pair, another slot comes up to the top. Make sure it's an <b>unsolved</b> slot. That's why step 1 above turns the top first: it lets the split use the front face, which only lifts the empty front-right slot.</p></div>
+
+<h2 id="stuck">Pieces stuck in a slot</h2>
+<div class="step">
+  <div>
+    <p>If the edge (or corner) is in a slot, get it into the top layer first: move it up, move it away, and put the cross piece back. Then continue with the normal rules.</p>
+    <h3>Edge in the slot, flipped</h3>
+    <ol>
+      <li><code>R U' R'</code>: take the edge out.</li>
+      <li><code>U</code>: match the edge to its center (white is up on the corner, so it's Case 3).</li>
+      <li><code>R U R'</code>: away, corner on top, back.</li>
+      <li><code>U R U' R'</code>: insert.</li>
+    </ol>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Take the edge out","R U&apos; R&apos;"],["Match edge","U"],["Case 3","R U R&apos;"],["Insert","U R U&apos; R&apos;"]]'></div>
+  </div>
+</div>
+<div class="step">
+  <div>
+    <h3 style="margin-top:0">Corner in the slot (edge on top)</h3>
+    <ol>
+      <li><code>R U R'</code>: take the corner out. Do it so white ends up facing <em>sideways</em>, not up.</li>
+      <li><code>U'</code> <code>U'</code>: corner above its slot, then turn the top once (white still visible). Top colors match, so it's Case 1.</li>
+      <li><code>R U R'</code>: away, edge beside, back.</li>
+      <li><code>U2 R U' R'</code>: insert.</li>
+    </ol>
+    <p>Advanced F2L is about doing this smarter: taking a piece out in a way that <em>already pairs it</em> with the other one.</p>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="f2l" data-steps='[["Corner out","R U R&apos;"],["Above slot, turn once","U&apos; U&apos;"],["Case 1","R U R&apos;"],["Insert","U2 R U&apos; R&apos;"]]'></div>
+  </div>
+</div>
+
+<h2 id="habits">Tips &amp; habits</h2>
+<ul>
+  <li><b>Learn this before anything else in CFOP.</b> J Perm: it "takes the most amount of time to get used to". It's also the step that changes how you see the cube.</li>
+  <li><b>It will make you slower at first, and that's okay.</b> At first it's "put this here, move that, insert". Eventually it becomes "oh, that one, I know that one".</li>
+  <li><b>Keep your thumbs on the front</b> (home grip) while doing <code>R U R'</code>, with either hand. Regripping for every insert feels faster at first but costs time between pairs. This is one of J Perm's "top 10 mistakes".</li>
+  <li><b>Solve into any slot</b>, not just the front-right. Rotating the cube to put every pair in the front-right is a common bad habit. Learn the left-hand inserts and solve back slots from where they are. Fewer rotations, and you get better at spotting pieces anywhere.</li>
+  <li><b>Turn the top to find pieces</b> instead of rotating the cube. If you can't find a piece, it's in your blind spot: the back.</li>
+  <li><b>Look-ahead comes later.</b> Only start once you can glance at a pair and know exactly what to do without thinking. Until then, a choppy F2L ("solve fast, pause, look, solve fast") is correct. More in <a href="tips.html#look-ahead">Tips → look-ahead</a>.</li>
+  <li><b>Advanced F2L</b>: J Perm has a full list of F2L algorithms at <a href="http://bit.ly/bestf2l">bit.ly/bestf2l</a> if you get stuck on a case. You don't have to learn them. Intuitive F2L can take you a long way.</li>
+</ul>
+
+<p class="foot">Source: <em>Learn F2L in 6 minutes (Full Intuitive F2L Tutorial)</em>, plus tips from <em>How to Learn CFOP</em>, <em>Finger Tricks Tutorial</em> and <em>Top 10 Most Common Speed Cubing Mistakes</em>. Every example on this page was checked in a cube simulator: the cross and the other three slots stay solved.</p>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<header class="top"><div class="top-in">
+<nav aria-label="Pages">
+  <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.6" fill="currentColor"/><circle cx="17.5" cy="16" r="2.6" fill="currentColor"/></svg>Music theory</a>
+  <a data-nav href="lessons.html">Lessons</a>
+  <a data-nav href="songs.html">Songs</a>
+  <a data-nav href="intervals.html">Intervals</a>
+  <a data-nav href="scales.html">Scales</a>
+  <a data-nav href="chords.html">Chords</a>
+  <a data-nav href="circle.html">Circle of fifths</a>
+  <a data-nav href="practice.html">Practice</a>
+  <a data-nav href="progress.html">Progress</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<details class="vol">
+  <summary title="Settings: sound and keyboard" aria-label="Settings: sound and keyboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></summary>
+  <div class="vol-pop">
+    <div class="vol-row"><label>Volume <input type="range" min="0" max="100" step="1" value="70" data-volume aria-label="Volume"></label><span class="vol-val" data-volume-value>70</span></div>
+    <div class="vol-key"><button type="button" data-pedal></button><span class="note">How long notes ring after you let go of a key. Click to change, or press <kbd>`</kbd>.</span></div>
+    <div class="vol-kb">
+      <div class="vol-grid">
+        <span class="vol-h">Octave shift <kbd>[</kbd> <kbd>]</kbd></span>
+        <div class="stepper"><button type="button" data-kb-octave="-1" aria-label="Octave down">−</button><b data-kb-octave-value>0</b><button type="button" data-kb-octave="1" aria-label="Octave up">+</button></div>
+        <span class="vol-h">Transpose <kbd>⇧[</kbd> <kbd>⇧]</kbd></span>
+        <div class="stepper"><button type="button" data-kb-transpose="-1" aria-label="Transpose down a semitone">−</button><b data-kb-transpose-value>0</b><button type="button" data-kb-transpose="1" aria-label="Transpose up a semitone">+</button></div>
+      </div>
+      <span class="vol-h">Visible keys</span>
+      <div class="vol-chips" role="group" aria-label="Visible keys">
+        <button type="button" data-kb-range="focus" title="Only the keys this page needs">Focus</button>
+        <button type="button" data-kb-range="max" title="A full 5-octave piano, C2 to B6">Max</button>
+      </div>
+      <span class="vol-h">Labels on the keys</span>
+      <div class="vol-chips">
+        <button type="button" data-kb-hints class="kb-only" title="Show the computer key that plays each piano key (turn on or off)">Keys</button>
+        <span class="vol-sep kb-only" aria-hidden="true"></span>
+        <span role="group" aria-label="Note names on the keys" class="vol-chips">
+        <button type="button" data-kb-labels="notes" title="Note names: C4, D4, E4 …">CDE</button>
+        <button type="button" data-kb-labels="solfege" title="Do, Re, Mi …">Do Re Mi</button>
+        <button type="button" data-kb-labels="off" title="No note names">Off</button>
+        </span>
+      </div>
+      <span class="vol-h">Highlighted keys show</span>
+      <div class="vol-chips" role="group" aria-label="Highlighted keys show">
+        <button type="button" data-mark-text="note" title="The note name, e.g. C">Note</button>
+        <button type="button" data-mark-text="key" class="kb-only" title="The computer key that plays it, e.g. I">Key</button>
+        <button type="button" data-mark-text="none" title="Just the coloured dot">Nothing</button>
+      </div>
+      <span class="vol-h kb-only">Computer keys</span>
+      <div class="vol-seg kb-only" role="group" aria-label="Computer keyboard layout">
+        <button type="button" data-kb-layout="home" title="The middle row A S D F … plays the white keys">A S D … (one row)</button>
+        <button type="button" data-kb-layout="rows" title="The Q W E … and Z X C … rows, two octaves">Q W E … + Z X C … (two rows)</button>
+      </div>
+    </div>
+    <div class="vol-midi"><button type="button" data-midi>Connect a MIDI keyboard</button><span class="note" data-midi-status aria-live="polite"></span></div>
+  </div>
+</details>
+{{> theme-button}}
+</div></header>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLL Algorithms</title>
+<meta name="description" content="2-look PLL with J Perm's patterns, all 21 PLL algorithms, and recognition and AUF tips.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a class="on" aria-current="page" href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Step 4 · PLL (Permute the Last Layer)</h1>
+<p class="lead">The top is all yellow. Now move the top pieces to their correct spots. Full PLL has 21 cases. <b>2-look PLL</b> does it in two steps with <b>6</b> algorithms: corners first, then edges.</p>
+<div class="toc"><a href="#two-look">2-look PLL</a><a href="#corners">Step 1: corners</a><a href="#edges">Step 2: edges</a><a href="#full">All 21 PLLs</a><a href="#recognition">Recognition &amp; AUF</a><a href="#fingers">Finger tricks</a></div>
+<div class="note"><p>Arrows show where each piece needs to go. A move in parentheses after an algorithm, like <code>(U')</code>, is the final turn of the top needed for the case <em>as drawn</em>. That last turn is called the <b>AUF</b> (adjust U face).</p></div>
+
+<h2 id="two-look">2-look PLL (6 algorithms)</h2>
+<h3 id="corners">Look 1 · Solve the corners</h3>
+<p>Look at the two corner stickers on each side. When the two corner stickers on one side are the same color, that's called <b>headlights</b>:</p>
+<ul>
+  <li><b>Headlights on one side</b> → two neighboring corners need to swap. Put the headlights on the <b>left</b> and do the adjacent swap (it's the T perm).</li>
+  <li><b>No headlights anywhere</b> (every side's corners are different) → two diagonal corners need to swap (it's the Y perm).</li>
+  <li><b>Headlights on all four sides</b> → corners are already solved. Go to look 2.</li>
+</ul>
+<p>In the pictures, the edges are grayed out because they don't matter yet.</p>
+<div class="cases" id="pll2-corners"></div>
+<div class="tip"><p>The diagonal swap is two parts. Watch the front pair: <code>F</code>, put the pair in, <code>U'</code>, take it back out, <code>F'</code>. Then: take the front-right pair out, bring it back, and put it in a different way. The adjacent swap uses the same pieces in a different order, and the second half starts with the same "four moves".</p></div>
+
+<h3 id="edges">Look 2 · Solve the edges</h3>
+<ul>
+  <li><b>One edge already solved</b> (a full solid bar): hold it at the <b>back</b>. Ua or Ub, depending on which way the other three need to cycle. J Perm's way to tell: find the side piece that needs to go to the <em>opposite</em> side. If it's on the right, it's Ua. If it's on the left, it's Ub.</li>
+  <li><b>No edge solved</b>: if opposite edges swap, it's H. If neighboring edges swap, it's Z (put the swapping edges on the front and right).</li>
+</ul>
+<div class="cases" id="pll2-edges"></div>
+<div class="tip"><p>Lazy option for Ub: do Ua from the left side. It's faster in the long run to learn both with the right hand. For M moves: <code>M2</code> is ring finger then middle finger flicking from the back. <code>M'</code> goes <b>up</b>.</p></div>
+
+<h2 id="full">All 21 PLLs</h2>
+<p>Learn full PLL alongside advanced F2L, going back and forth (J Perm's roadmap). You already know 6 of these from 2-look PLL: Ua, Ub, H, Z, T and Y. "A lot of them are very similar to each other."</p>
+<div class="btn-row progress-row"><span id="pll-progress" class="pill"></span><button class="btn ghost small" id="pll-reset" type="button">Clear marks on this page</button><span class="hint" role="status"></span></div>
+<div id="pll-full"></div>
+
+<h2 id="recognition">Recognition &amp; AUF</h2>
+<ul>
+  <li><b>Recognize from any angle, don't rotate.</b> At first it helps to line up blocks with the centers and rotate the cube so the case is in a familiar spot. Eventually, pretend the first two layers aren't there. Recognize the case from the top-layer patterns alone (headlights, bars, blocks). Start the algorithm from wherever your hands are and fix the alignment at the end with one U turn.</li>
+  <li><b>Predict the AUF during the algorithm.</b> Don't finish the PLL and then stop to figure out the last turn. That can waste half a second on a single move. Before you start, pick something to track. In many PLLs a block stays where it is, so you know which way to turn at the end. In some (like the R perms) the block moves, so remember a color instead: "green belongs at the back, so it'll be U2 afterwards".</li>
+  <li><b>Use any algorithm from someone fast at first.</b> Don't hunt for "your" best algorithms until you know more finger tricks. Early on it's hard to judge what's actually good. J Perm's example: there's a J perm alg that's easier for beginners, but with practice the standard one is much better.</li>
+</ul>
+
+<h2 id="fingers">Finger tricks for PLLs</h2>
+<ul>
+  <li><b>T perm</b>: do the <code>F</code> with your left thumb pushing up, and the <code>F'</code> at the end with your right thumb. No regrip needed.</li>
+  <li><b>A perms</b>: tilt down (<code>x</code>) and do the <code>D2</code>s as double flicks: ring finger then pinky (or pinky then ring).</li>
+  <li><b>E perm</b>: the <code>D</code> moves go back and forth with your ring finger. When your right thumb is on the bottom, push <code>D</code> with the left ring finger instead of regripping.</li>
+  <li><b>U perms</b>: there are R/U versions (in 2-look above) and M/U versions (in the full list). If you're not used to M moves, the R/U ones are fine.</li>
+  <li><b>H perm</b>: <code>M2 U M2 U2 M2 U M2</code>. Practice the M2 flick (ring + middle) and the U2 double flick (index + middle).</li>
+</ul>
+
+<p class="foot">Sources: <em>Easy 2-Look PLL Tutorial</em> (algorithms from the description), <em>[New] All 21 PLL Algorithms &amp; Finger Tricks</em> (groups from its chapters; that video had no subtitles, so the full algorithms are J Perm's standard set from jperm.net), and <em>Top 10 Most Common Speed Cubing Mistakes</em>. All 21 were checked in a simulator. Each keeps F2L and OLL intact, and together they cover all 21 distinct PLL cases.</p>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/algs.js"></script>
+<script src="assets/cases.js"></script>
+<script src="assets/pages/pll.js"></script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speedcubing Tips</title>
+<meta name="description" content="J Perm's tips: memorizing algorithms, finger tricks, look-ahead, common mistakes, and practice habits.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a class="on" aria-current="page" href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Tips &amp; habits</h1>
+<p class="lead">Learning the steps isn't enough. These are the things J Perm says matter just as much: how you learn algorithms, how you turn, and what to practice.</p>
+<div class="toc"><a href="#memorize">Memorizing algorithms</a><a href="#finger-tricks">Finger tricks</a><a href="#look-ahead">Look-ahead</a><a href="#mistakes">10 common mistakes</a><a href="#beginner-tips">10 beginner tips</a><a href="#practice">Practice &amp; gear</a></div>
+
+<h2 id="memorize">How to learn &amp; memorize algorithms</h2>
+<p>Learning an algorithm has two parts: <b>information</b> (getting it into your head) and <b>recall</b> (pulling it out quickly and smoothly mid-solve).</p>
+<h3>Getting it into your head</h3>
+<div class="step">
+  <div>
+    <ul>
+      <li><b>Compress it into a pattern.</b> In Pi (<code>R U2 R2 U' R2 U' R2 U2 R</code>) the R moves just go up, down, up, down. The middle is the same two moves repeated, and the start and end mirror each other.</li>
+      <li><b>Watch a block.</b> For algorithms with no letter pattern, follow a pair of pieces. In the Y perm: <code>F</code>, put this pair here, <code>U'</code>, put it back, <code>F'</code>. Then take the other pair out and put it back a different way.</li>
+      <li><b>Remember what your hands do.</b> The Y perm contains the "four moves", and the four moves before them are the same shape except they end with the left hand doing <code>F'</code> instead of <code>U'</code>.</li>
+      <li><b>Turn fast while practicing.</b> The slower you turn, the harder it is to build muscle memory.</li>
+    </ul>
+  </div>
+  <div class="player-col">
+    <div data-cube data-mask="pll" data-steps='[["Pair in, out","F R U&apos; R&apos; U&apos; R U R&apos; F&apos;"],["Other pair","R U R&apos; U&apos; R&apos; F R F&apos;"]]' data-size="200"></div>
+  </div>
+</div>
+<h3>Getting it out quickly (recall)</h3>
+<ul>
+  <li><b>Don't drill the same algorithm for 10 minutes straight.</b> Once you can do it perfectly, more reps in a row aren't productive. Put the cube down, come back later, and notice which part you stumble on. Focus on that, take another break, repeat. Making your brain <em>look for it again</em> is what trains recall.</li>
+  <li><b>Practice the case → algorithm link.</b> Setting up a case yourself doesn't count: you already know which alg is coming. You need the case to surprise you. That's what the <a href="trainer.html">trainer</a> here (and J Perm's <a href="https://jperm.net">jperm.net</a> trainer) is for.</li>
+  <li>J Perm's routine: learn ~3 algorithms at a time, train them together, then mix them with ones you already know, and eventually with the whole set.</li>
+</ul>
+
+<h2 id="finger-tricks">Finger tricks</h2>
+<h3>The basics</h3>
+<ul>
+  <li><b>Home grip:</b> thumbs on the front, middle and ring fingers on the back.</li>
+  <li><b>R and L</b>: wrist turns. Nothing else should be a wrist turn.</li>
+  <li><b>U</b>: right index finger. <b>U'</b>: left index finger. <b>D</b>: ring fingers. <b>F</b>: index finger after a regrip, or a thumb.</li>
+  <li><b>Regrips are slower than an extra move.</b> Saving moves isn't everything; you also have to save regrips.</li>
+</ul>
+<h3>The ones worth learning next</h3>
+<ul>
+  <li><b><code>R U R'</code> from home grip.</b> J Perm calls this the most important one. Many people regrip so the right thumb is on top for the U. Instead keep the thumb on the front and push U with the index finger (it feels awkward at first). It's in almost every F2L case, so learn it with the left hand too (<code>L' U' L</code>).</li>
+  <li><b>U2 double flick</b>: index then middle finger, with either hand.</li>
+  <li><b>D and D' with either hand</b>, including the "reverse push" with the ring finger when your thumb isn't on the front (OLLs with D moves, E perm).</li>
+  <li><b>D2 double flick</b>: ring + pinky. Saves a lot in the A perms.</li>
+  <li><b>U from other grips</b>: pull with the right index when the right thumb is on top, or push from the back with the left hand.</li>
+  <li><b>M moves</b>: M' with the ring finger, M with the middle finger, M2 as ring then middle. If an M2 lands mid-algorithm where you can't flick, do <code>M' M'</code> with both hands.</li>
+</ul>
+<div class="tip"><p>To learn a new finger trick, <b>hand-scramble</b> instead of using random scrambles, and use the new trick as often as you can while scrambling. In general: be creative, reduce regrips, and keep your thumbs on the front during F2L.</p></div>
+
+<h2 id="look-ahead">Look-ahead</h2>
+<ul>
+  <li><b>What it is:</b> while solving one pair, your eyes are already finding the next one, so there's no pause between pairs. With the beginner method this is the single biggest improvement.</li>
+  <li><b>When to start:</b> only once you can glance at an F2L pair and immediately know the moves and finger tricks, <em>without looking at it any more</em>. You can't think about the pair you're solving and the next one at the same time, so the current one has to run on autopilot. J Perm puts this around the sub-15 to sub-25 range.</li>
+  <li><b>Until then</b>, choppy is correct: solve fast, pause, look, solve fast. Don't force smooth slow turning before you're ready.</li>
+  <li><b>The hard part</b> is breaking the habit of watching the pair you're solving. Keep reminding yourself to look away from it.</li>
+  <li>The same idea links the cross to F2L: plan the whole cross in inspection, so during the cross your eyes can find the first pair.</li>
+</ul>
+
+<h2 id="mistakes">The 10 most common speedcubing mistakes</h2>
+<ol>
+  <li><b>Solving one cross piece at a time.</b> Leads to more moves and rotations. Learn to plan and solve several at once.</li>
+  <li><b>Bad cross finger tricks.</b> Imagine the cross facing each side and pick the one with the fewest regrips and no rotations.</li>
+  <li><b>Under-using inspection time.</b> If you're learning to plan the cross (or first pair), take as long as you need in practice, even way over 15 seconds.</li>
+  <li><b>Only solving the front-right F2L slot.</b> Don't rotate every pair to the front-right. Solve into whatever slot it's near.</li>
+  <li><b>Look-ahead too early or not at all</b> (see above).</li>
+  <li><b>Double recognition in OLL.</b> The top plus two sides is enough to identify any OLL. Turning to see a third side costs half a second to a second.</li>
+  <li><b>Rotating before PLL.</b> Recognize from any angle and AUF at the end.</li>
+  <li><b>Pausing on the last turn.</b> Predict the final AUF during the PLL by tracking a block or a color.</li>
+  <li><b>Hunting for the "best" algorithms too early.</b> Use a fast cuber's algorithms until you know enough finger tricks to judge for yourself.</li>
+  <li><b>Doing <code>R U R'</code> with a regrip</b> instead of from home grip.</li>
+</ol>
+
+<h2 id="beginner-tips">10 tips every beginner should know</h2>
+<ol>
+  <li><b>Find all the cross pieces before you start.</b> Even if you can't plan the whole thing, knowing where they are helps, and it stops you from tunnel-visioning on the easiest piece.</li>
+  <li><b>Proper turning technique</b>: wrists only for R and L. Index fingers for the top, ring fingers for the bottom.</li>
+  <li><b>Get a good speed cube.</b> It should corner-cut (turn even when slightly misaligned), turn fast, not pop, and be lubed. A bad cube trains you into constant small realignments.</li>
+  <li><b>Look for patterns when memorizing</b> (hand patterns, watching blocks).</li>
+  <li><b>Can't find a piece? It's in your blind spot.</b> For the last cross piece, that's the four pieces at the back. Same for F2L pieces.</li>
+  <li><b>Reduce cube rotations.</b> Turn the top to find pieces instead of turning the whole cube.</li>
+  <li><b>Do both timed and untimed solves.</b> With a timer you fall back to old habits ("I'll just do the cross on top"). Without one you can stop and ask "could I do this better?"</li>
+  <li><b>Learning something new will make you slower, and that's okay.</b> It's new, so you're not practiced at it yet.</li>
+  <li><b>Color neutrality is optional.</b> It's better in theory, but takes lots of practice. You get most of the benefit from just two opposite colors (e.g. white and yellow).</li>
+  <li><b>Know your goal.</b> Beginner method plus shortcuts gets you under a minute. If you want to be properly fast (sub-30 and beyond), move on to CFOP.</li>
+</ol>
+
+<h2 id="practice">Practice &amp; gear</h2>
+<ul>
+  <li><b>Timer:</b> J Perm uses <a href="https://cstimer.net">cstimer.net</a>. It keeps your times, averages and sessions, and generates scrambles. At competitions he uses a phone app.</li>
+  <li><b>Stackmat timer</b>: only worth it if you care about competing. Starting and stopping on a stackmat is a different habit from a spacebar. Get a mat with it.</li>
+  <li><b>Cube:</b> there's no cube that's "too good" for your level. If money matters, start cheaper: you won't notice the difference much until you're faster.</li>
+  <li><b>Lube:</b> unlubed cubes collect dust and get worse over time. A long-lasting general lube plus a "fast" lube covers most needs, and a little lasts a very long time.</li>
+  <li><b>Competitions</b> (WCA, worldcubeassociation.org) are more like meetups than contests for most people. You don't need to be fast to go.</li>
+  <li><b>Daily cross practice:</b> a few minutes of "scramble, plan the cross, check" adds up. Use the <a href="cross.html#trainer">cross trainer</a>.</li>
+</ul>
+
+<p class="foot">Sources: <em>How to Learn &amp; Memorize Algorithms Faster</em>, <em>Finger Tricks Tutorial</em>, <em>Top 10 Most Common Speed Cubing Mistakes</em>, <em>10 Rubik's Cube Tips Every Beginner Should Know</em>, <em>How to Learn the CFOP Method</em>, <em>HOW TO BECOME A SPEEDCUBER</em>, <em>Solve the Rubik's Cube FASTER with the Beginner Method</em>.</p>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+</body>
+</html>

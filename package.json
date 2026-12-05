@@ -1,0 +1,19 @@
+{
+  "name": "fun-projects",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "bun tools/sync.mjs",
+    "check": "bun tools/sync.mjs --check",
+    "watch": "bun tools/sync.mjs --watch",
+    "build": "bun tools/build.mjs",
+    "preview": "bun tools/build.mjs && bun tools/preview.mjs",
+    "login": "wrangler login",
+    "deploy": "bun tools/build.mjs && bun tools/cf.mjs pages deploy",
+    "wrangler": "wrangler",
+    "whoami": "bun tools/cf.mjs whoami"
+  },
+  "devDependencies": {
+    "wrangler": "4"
+  }
+}

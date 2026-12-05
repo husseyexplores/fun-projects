@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubik's cube</title>
+<meta name="description" content="Learn to solve a Rubik's cube the J Perm way: beginner method and CFOP (cross, F2L, OLL, PLL), with an interactive 3D cube.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Learn CFOP, the J Perm way</h1>
+<p class="lead">A study guide built from J Perm's <a href="https://www.youtube.com/playlist?list=PLI24ciRbl8BUHEeOBaLXY4GpaVXSULYp4"><em>Beginner + CFOP Method</em></a> playlist. Every algorithm is the one he teaches, and every case comes with a 3D cube you can step through move by move.</p>
+
+<div class="step" style="align-items:center">
+  <div>
+    <h3 style="margin-top:0">CFOP in one picture</h3>
+    <p>CFOP solves the cube in four steps:</p>
+    <ol>
+      <li><b>Cross</b>: make a white cross on the <b>bottom</b>, lined up with the centers.</li>
+      <li><b>F2L</b> (First 2 Layers): pair each white corner with its edge and insert them together. Four pairs and the bottom two layers are done.</li>
+      <li><b>OLL</b> (Orient Last Layer): make the whole top yellow.</li>
+      <li><b>PLL</b> (Permute Last Layer): move the top pieces to their spots. Solved.</li>
+    </ol>
+    <p>The player on the right shows a last layer being finished: an OLL (Sune), then a PLL (T perm). Press ▶, or drag the cube to look around.</p>
+  </div>
+  <div class="player-col">
+    <div data-cube data-steps='[["OLL","R U R&apos; U R U2 R&apos;"],["AUF","U"],["PLL","R U R&apos; U&apos; R&apos; F R2 U&apos; R&apos; U&apos; R U R&apos; F&apos;"]]' data-size="240"></div>
+  </div>
+</div>
+
+<h2>How to use these pages</h2>
+<ul>
+  <li><b>Read the algorithms</b>: the <a href="notation.html">notation page</a> explains every letter and has a cube you can turn yourself.</li>
+  <li><b>3D players</b>: ▶ plays, ◀/▶| step one move, and you can click any move to start from it (it's the next move played). Drag to rotate (the ⟲ button resets the view), or press the lock at the cube's top left to turn layers by dragging a sticker instead. <b>⇄ Reverse</b> under the moves plays them backwards, from where they end. To practice a case on a real cube, hold it solved in the default way (yellow top, blue front, red right) and do the reversed moves: you get the case. The small ⇄ next to an algorithm on a card shows it reversed. With a player focused, the keyboard works too: <kbd>Space</kbd> plays, <kbd>←</kbd>/<kbd>→</kbd> step.</li>
+  <li><b>Gray stickers</b> are pieces you can ignore for that step (for OLL only the yellow matters, so everything else is gray).</li>
+  <li><b>Case pictures</b> (OLL/PLL) are drawn looking down at the top face, with front at the bottom of the picture. Click one to watch it solved in 3D.</li>
+  <li><b>Track progress</b>: on the OLL and PLL pages, mark cases as <em>learning</em> or <em>learned</em>. The <a href="trainer.html">trainer</a> can then quiz you on just those. Progress is saved in this browser.</li>
+  <li>Default hold: yellow top, white bottom, blue in front (front-left side of the 3D cube) and red on the right (front-right side). Green is at the back, orange on the left (standard cube colors).</li>
+</ul>
+
+<h2 id="install">Install it, use it offline</h2>
+<div class="card" id="pwa-card"><p>Checking…</p></div>
+
+<h2>Learning roadmap</h2>
+<p>This is the order J Perm recommends in <em>How to Learn the CFOP Speedcubing Method</em>. You don't have to follow it strictly. "Having fun and being motivated is a huge part of it."</p>
+<ol class="roadmap">
+  <li><h3>Get the beginner method back into your hands</h3><p>If the muscle memory is rusty, start with the <a href="beginner.html">beginner refresher</a>. It's the same 7 steps from his 10-minute tutorial, plus his "solve faster with the beginner method" shortcuts.</p></li>
+  <li><h3>Beginner (intuitive) F2L</h3><p>Learn this <b>first</b>: it takes the most time to get used to. Instead of a corner then an edge, you pair them on top and insert both at once. <a href="f2l.html">F2L page →</a></p></li>
+  <li><h3>Cross on the bottom</h3><p>Making the cross on top means flipping the cube afterwards and not seeing your first pair. Start doing it on the bottom one piece at a time, then pick up the efficiency tricks. <a href="cross.html">Cross page →</a></p></li>
+  <li><h3>2-look OLL + 2-look PLL (16 algorithms)</h3><p>10 OLL + 6 PLL algorithms, each with a memory trick. Once you have these, you're doing full (beginner) CFOP. <a href="oll.html#two-look">2-look OLL →</a> · <a href="pll.html#two-look">2-look PLL →</a></p></li>
+  <li><h3>Full PLL and advanced F2L, going back and forth</h3><p>Full PLL is 21 algorithms, but you already know 6. Advanced F2L means always pairing the pieces efficiently, even when one is stuck in a slot. Both are hard, so take them slowly. <a href="pll.html#full">Full PLL →</a></p></li>
+  <li><h3>Efficient cross + finger tricks</h3><p>Plan the whole cross during inspection. Learn U2 double flicks, D moves with either hand, and the "push U from home grip" trick. <a href="cross.html">Cross</a> · <a href="tips.html#finger-tricks">Finger tricks</a></p></li>
+  <li><h3>F2L look-ahead</h3><p>Only once every F2L case is muscle memory. While solving one pair, look for the next. <a href="tips.html#look-ahead">Look-ahead →</a></p></li>
+  <li><h3>Full OLL (57)</h3><p>Surprisingly, one of the <em>less</em> important steps. Learn it last, one shape group at a time. <a href="oll.html#full">Full OLL →</a></p></li>
+  <li><h3>Later</h3><p>Small extra alg sets (like Winter Variation / VLS), better OLL/PLL algs for your hands, and planning your first F2L pair during inspection (the cross-to-F2L transition). Don't worry about these yet.</p></li>
+</ol>
+
+<h2>Pages</h2>
+<div class="grid">
+  <a class="card" href="notation.html"><div class="kicker">Start here</div><h3>Notation</h3><p>What R, U', M2, r, x mean, with an animation for every move and a cube you can type algorithms into.</p></a>
+  <a class="card" href="beginner.html"><div class="kicker">Refresher</div><h3>Beginner method</h3><p>J Perm's 7-step layer-by-layer method plus shortcuts to make it faster.</p></a>
+  <a class="card" href="cross.html"><div class="kicker">Step 1</div><h3>Cross</h3><p>Cross on the bottom, 7 efficiency tips, advanced tricks, and a cross trainer that shows the shortest solution.</p></a>
+  <a class="card" href="f2l.html"><div class="kicker">Step 2</div><h3>F2L</h3><p>Intuitive F2L in 4 basic inserts and 3 cases, special cases, and habits.</p></a>
+  <a class="card" href="oll.html"><div class="kicker">Step 3</div><h3>OLL</h3><p>2-look OLL (10 algs) with memory tricks, and all 57 OLLs grouped by shape.</p></a>
+  <a class="card" href="pll.html"><div class="kicker">Step 4</div><h3>PLL</h3><p>2-look PLL (6 algs), all 21 PLLs, recognition and AUF tips.</p></a>
+  <a class="card" href="tips.html"><div class="kicker">Get faster</div><h3>Tips &amp; habits</h3><p>Memorizing algorithms, finger tricks, look-ahead, and the 10 most common mistakes.</p></a>
+  <a class="card" href="trainer.html"><div class="kicker">Practice</div><h3>Recognition trainer</h3><p>Random OLL/PLL cases. See the case, recall the alg, reveal.</p></a>
+</div>
+
+<h2>Beyond CFOP</h2>
+<p>These pages aren't from J Perm's playlist. They're about understanding the cube itself, and having some fun with it.</p>
+<div class="grid">
+  <a class="card" href="how-it-works.html"><div class="kicker">Understand it</div><h3>How the cube works</h3><p>Pieces, the three things turning can never do, setup moves and commutators, and a last layer solved without a single memorized algorithm.</p></a>
+  <a class="card" href="roux.html"><div class="kicker">Another method</div><h3>Roux</h3><p>Two blocks, the top corners, then the last six edges with only M and U. Mostly intuitive.</p></a>
+  <a class="card" href="patterns.html"><div class="kicker">Fun</div><h3>Patterns</h3><p>Checkerboard, cube in a cube, superflip and 20 more, plus a cube to invent your own.</p></a>
+  <a class="card" href="paint.html"><div class="kicker">Tool</div><h3>Paint a cube</h3><p>A blank cube you color in. Set up any case, check if a position is solvable, name an OLL or PLL.</p></a>
+</div>
+
+<h2 id="saved-data">Saved data</h2>
+<p>The guide keeps a few things in this browser only. Nothing is sent anywhere.</p>
+<ul class="saved-list" id="saved-list"><li>Checking…</li></ul>
+<div class="btn-row"><button class="btn ghost" id="saved-clear" type="button">Delete all saved data</button><button class="btn ghost" id="saved-patterns-clear" type="button" hidden>Delete saved patterns</button><span class="hint" id="saved-note" role="status"></span></div>
+<p class="hint">To delete just one thing: <b>Clear marks on this page</b> on the <a href="oll.html#full">OLL</a> and <a href="pll.html#full">PLL</a> pages, and <b>Forget the saved cube</b> on the <a href="paint.html">Paint</a> page. Your saved patterns from Paint are kept when you delete everything else; they have their own button here and in Paint's <b>My patterns</b> list. The light/dark choice is shared with the other projects on this site, so it isn't deleted here.</p>
+
+<footer class="foot">
+  <p class="playlist"><a href="https://www.youtube.com/playlist?list=PLI24ciRbl8BUHEeOBaLXY4GpaVXSULYp4">▶ Watch the playlist on YouTube: J Perm, <em>Beginner + CFOP Method</em></a></p>
+  <p>Made from the subtitles and descriptions of that playlist. Algorithms come from his video descriptions. The full PLL set is from his "All 21 PLL" video (also on <a href="https://jperm.net">jperm.net</a>), since that video had no subtitles. Every algorithm on these pages was checked in a cube simulator. The "Beyond CFOP" pages are written for this guide; their algorithms and examples were checked the same way.</p>
+</footer>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/pages/home.js"></script>
+</body>
+</html>

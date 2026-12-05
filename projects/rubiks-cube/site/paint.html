@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paint a Cube</title>
+<meta name="description" content="A blank Rubik's cube you color in yourself: set up any case, test algorithms on it, check whether a coloring is a real cube position, and recognize OLL/PLL cases.">
+<!-- shared:head -->
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141412" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Rubik's cube">
+<style>
+  /* Light/dark switch (partials/theme-button.html). Uses each page's own --text/--muted/--line colors. */
+  .theme-toggle { flex: none; display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--muted); cursor: pointer; }
+  .theme-toggle:hover { color: var(--text); border-color: var(--line); }
+  .theme-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .theme-toggle svg { width: 1.1rem; height: 1.1rem; }
+  /* show the moon in light mode (click = go dark), the sun in dark mode */
+  .theme-toggle .to-light, :root[data-theme="dark"] .theme-toggle .to-dark { display: none; }
+  :root[data-theme="dark"] .theme-toggle .to-light { display: block; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .to-dark { display: none; }
+    :root:not([data-theme="light"]) .theme-toggle .to-light { display: block; }
+  }
+</style>
+<script>
+  /* Light/dark theme for every project on this site. Default: follow the system setting.
+     Clicking flips light <-> dark. If that lands on what the system already shows, the saved choice
+     is cleared, so the page goes back to following the system. Saved per browser in localStorage
+     ("site-theme"), shared by all projects on the site. Runs in <head> so there's no flash. */
+  (() => {
+    const KEY = 'site-theme', root = document.documentElement;
+    const systemDark = matchMedia('(prefers-color-scheme: dark)');
+    const saved = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : null; } catch { return null; } };
+    const isDark = () => (root.dataset.theme || (systemDark.matches ? 'dark' : 'light')) === 'dark';
+    function apply(theme) {
+      if (theme) root.dataset.theme = theme; else delete root.dataset.theme;
+      const dark = isDark();
+      // browser toolbar color follows the chosen theme
+      const metas = [...document.querySelectorAll('meta[name="theme-color"][media]')];
+      for (const m of metas) m.dataset.color ||= m.content;
+      const pick = metas.find((m) => m.media.includes(dark ? 'dark' : 'light'));
+      for (const m of metas) m.content = theme && pick ? pick.dataset.color : m.dataset.color;
+      for (const b of document.querySelectorAll('[data-theme-toggle]')) {
+        b.title = dark ? 'Switch to light theme' : 'Switch to dark theme';
+        b.setAttribute('aria-label', b.title);
+      }
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest?.('[data-theme-toggle]')) return;
+      const next = isDark() ? 'light' : 'dark';
+      const theme = next === (systemDark.matches ? 'dark' : 'light') ? null : next;
+      try { if (theme) localStorage.setItem(KEY, theme); else localStorage.removeItem(KEY); } catch { /* storage blocked */ }
+      apply(theme);
+    });
+    systemDark.addEventListener('change', () => apply(saved()));
+    addEventListener('storage', (e) => { if (e.key === KEY) apply(saved()); }); // changed in another tab
+    document.addEventListener('DOMContentLoaded', () => apply(saved()));
+    apply(saved());
+  })();
+</script>
+<script src="assets/pwa.js"></script>
+<!-- /shared -->
+</head>
+<body>
+<!-- shared:header -->
+<header class="top"><div class="top-in">
+<nav>
+  <a class="brand" href="index.html"><span class="brand-mark"><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-g)"></i><i style="background:var(--c-r)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-y)"></i><i style="background:var(--c-o)"></i><i style="background:var(--c-y)"></i></span>Rubik's cube</a>
+  <a href="notation.html">Notation</a>
+  <a href="beginner.html">Beginner</a>
+  <a href="cross.html">Cross</a>
+  <a href="f2l.html">F2L</a>
+  <a href="oll.html">OLL</a>
+  <a href="pll.html">PLL</a>
+  <a href="tips.html">Tips</a>
+  <a href="trainer.html">Trainer</a>
+  <a href="how-it-works.html">How it works</a>
+  <a href="roux.html">Roux</a>
+  <a href="patterns.html">Patterns</a>
+  <a class="on" aria-current="page" href="paint.html">Paint</a>
+  <a class="hub-link" href="../" hidden>All projects</a>
+</nav>
+<button class="theme-toggle" type="button" data-theme-toggle title="Switch theme" aria-label="Switch theme"><svg class="to-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="to-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<!-- /shared -->
+<main>
+<h1>Paint a cube</h1>
+<p class="lead">A blank cube you color in yourself. Copy the position of the cube in your hands, gray out everything except the pieces you're practicing, then turn it and try algorithms on it. It also tells you whether a coloring is a real cube position, and which OLL or PLL case a last layer is.</p>
+
+<div class="paint">
+  <div class="paint-cube-col">
+    <div id="paint-cube" aria-label="3D cube: tap a sticker to paint it"></div>
+    <p class="hint">Tap a sticker to paint it; tap it again to blank it. Drag to look around, or press the lock (top left of the cube) to turn layers by dragging a sticker. Use <code>x</code> <code>y</code> <code>z</code> below to see the hidden sides.</p>
+  </div>
+  <div class="paint-tools">
+    <h3>1 · Pick a color</h3>
+    <div class="palette" id="paint-palette"></div>
+    <p class="hint" id="paint-pick-note" role="status"></p>
+    <p class="hint">Keys <kbd>1</kbd>–<kbd>6</kbd> pick a color, <kbd>0</kbd> picks blank, <kbd>Esc</kbd> unpicks, <kbd>Z</kbd> undoes.</p>
+    <h3>2 · Paint</h3>
+    <p class="hint" style="margin-top:0">Tap a sticker on the cube or on this flat view (press and drag to paint several; a drag that starts on the picked color blanks that color instead). Front is the middle square, top above it.</p>
+    <div class="net" id="paint-net"></div>
+  </div>
+</div>
+
+<div class="paint-panels">
+  <section class="card">
+    <h3>Start from</h3>
+    <div class="btn-row">
+      <button class="btn ghost" type="button" data-start="blank">Blank cube</button>
+      <button class="btn ghost" type="button" data-start="solved">Solved</button>
+      <button class="btn ghost" type="button" data-start="centers">Centers only</button>
+      <button class="btn ghost" type="button" data-start="cross">Cross</button>
+      <button class="btn ghost" type="button" data-start="f2l">First two layers</button>
+      <button class="btn ghost" type="button" data-start="oll">Yellow stickers only</button>
+      <button class="btn ghost" type="button" data-start="top">Top layer only</button>
+    </div>
+    <p class="hint">Each one starts from a solved cube and leaves the rest blank. The colors are the guide's usual ones: yellow on top, blue in front, red on the right.</p>
+  </section>
+
+  <section class="card">
+    <h3>My patterns</h3>
+    <div class="btn-row">
+      <button class="btn" id="pat-save" type="button">Save this cube</button>
+      <button class="btn ghost" id="pat-open" type="button">My patterns (<span id="pat-count">0</span>)</button>
+    </div>
+    <p class="hint" id="pat-note" role="status"></p>
+    <p class="hint">Give a coloring a name and come back to it any time. Patterns are kept in this browser until you delete them in the list: <b>Delete all saved data</b> on the home page leaves them alone.</p>
+  </section>
+
+  <section class="card">
+    <h3>Turn it</h3>
+    <div class="movepad" id="paint-movepad"></div>
+    <div class="input-row">
+      <input id="paint-alg" type="text" value="R U R' U R U2 R'" aria-label="Algorithm" spellcheck="false" autocomplete="off">
+      <button class="btn" id="paint-do" type="button">Do it</button>
+      <button class="btn ghost" id="paint-setup" type="button" title="Do the algorithm backwards: the cube ends up in the case this algorithm solves">Set up its case</button>
+    </div>
+    <p id="paint-error" class="history" style="color:var(--c-r)"></p>
+    <div class="btn-row">
+      <button class="btn ghost" id="paint-undo" type="button">Undo</button>
+      <button class="btn ghost" id="paint-scramble" type="button">Scramble</button>
+      <button class="btn ghost" id="paint-link" type="button">Copy link to this cube</button>
+    </div>
+    <p class="hint" id="paint-link-note"></p>
+    <p class="hint"><b>Set up its case</b> does the algorithm backwards, so the cube lands in exactly the case that algorithm solves. Then press <b>Do it</b> to watch it get solved.</p>
+  </section>
+
+  <section class="card">
+    <h3>Check</h3>
+    <div class="tally-row" id="paint-tally"></div>
+    <div class="paint-check" id="paint-check" aria-live="polite"></div>
+    <div id="paint-recognize" aria-live="polite"></div>
+  </section>
+</div>
+
+<h2 id="ideas">Things to try</h2>
+<div class="grid wide">
+  <div class="card">
+    <div class="kicker">Practice one F2L case</div>
+    <p>Press <b>First two layers</b>, then type an F2L insert like <code>U R U' R'</code> and press <b>Set up its case</b>. Only the pieces that matter are colored, just like the players on the F2L page. Solve it with the movepad, or press <b>Do it</b>.</p>
+  </div>
+  <div class="card">
+    <div class="kicker">Name an OLL from your cube</div>
+    <p>Press <b>Blank cube</b>, then paint only the yellow stickers you see in the top layer of your real cube (top face and the top row of each side). The <b>Check</b> box names the OLL case and shows its algorithm.</p>
+  </div>
+  <div class="card">
+    <div class="kicker">Name a PLL</div>
+    <p>Press <b>Top layer only</b>, then <b>Set up its case</b> with any PLL, or repaint the four sides of the top layer to match your cube. The <b>Check</b> box names the PLL.</p>
+  </div>
+  <div class="card">
+    <div class="kicker">Is my cube solvable?</div>
+    <p>Someone peeled the stickers or popped a piece back in wrong? Copy every sticker of the real cube. If it isn't a real position, the check says why: a twisted corner, a flipped edge, or two swapped pieces.</p>
+  </div>
+  <div class="card">
+    <div class="kicker">Break the laws</div>
+    <p>Start from <b>Solved</b>, then swap the two colors of one edge. The check says it can't be solved: no sequence of turns flips a single edge. <a href="how-it-works.html#laws">Why →</a></p>
+  </div>
+  <div class="card">
+    <div class="kicker">Follow one piece</div>
+    <p>Paint a single piece on a blank cube and do an algorithm like <code>R U R' U'</code> six times. Watch where that piece travels. It's a good way to see what an algorithm really does.</p>
+  </div>
+</div>
+
+<dialog class="pat-dialog" id="pat-dialog" aria-labelledby="pat-title">
+  <div class="pat-head">
+    <h2 id="pat-title">My patterns <span id="pat-title-count"></span></h2>
+    <button class="cp-modal-close" id="pat-close" type="button" aria-label="Close">✕</button>
+  </div>
+  <div class="pat-save-row">
+    <input id="pat-name" type="text" maxlength="60" aria-label="Name for the current cube" autocomplete="off">
+    <button class="btn" id="pat-save-btn" type="button">Save</button>
+  </div>
+  <p class="hint" id="pat-status" role="status"></p>
+  <input id="pat-search" type="search" placeholder="Find by name" aria-label="Find a saved pattern by name" hidden>
+  <div class="pat-list" id="pat-list"></div>
+  <div class="pat-foot"><button class="btn ghost small" id="pat-clear" type="button">Delete all saved patterns</button></div>
+</dialog>
+
+<footer class="foot">
+  <p>The check uses the center colors to decide which face each color belongs to, so you can paint any color scheme.</p>
+  <p>Your coloring is saved in this browser, so it's still here next time. <button class="btn ghost small" id="paint-forget" type="button">Forget the saved cube</button> <span id="paint-forget-note" role="status"></span></p>
+  <p><button class="btn ghost small" id="paint-forget-all" type="button">Delete everything the guide saved</button> <span id="paint-forget-all-note" role="status"></span><br><span class="hint">Learning progress, this cube and the offline copy, on every page. Saved patterns are kept. <a href="index.html#saved-data">See what's saved</a></span></p>
+</footer>
+</main>
+<script src="assets/cube-core.js"></script>
+<script src="assets/cube-ui.js"></script>
+<script src="assets/algs.js"></script>
+<script src="assets/pages/paint.js"></script>
+</body>
+</html>

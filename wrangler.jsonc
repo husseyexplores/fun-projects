@@ -1,0 +1,10 @@
+// Cloudflare Pages: deploys dist/ (built by tools/build.mjs) as a static site.
+// "name" becomes the address <name>.pages.dev (Cloudflare adds a suffix if it's taken).
+// The account is pinned by CLOUDFLARE_ACCOUNT_ID in .env (see .env.example), read by
+// tools/cf.mjs: Pages config files don't accept "account_id".
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "fun-projects",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-11-01"
+}
