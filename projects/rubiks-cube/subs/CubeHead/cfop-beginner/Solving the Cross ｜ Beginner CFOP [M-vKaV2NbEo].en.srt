@@ -1,0 +1,986 @@
+1
+00:00:00,040 --> 00:00:03,160
+So you learned how to make a\h
+white cross by creating a daisy.
+
+2
+00:00:03,160 --> 00:00:05,880
+You might even be able to\h
+create a cross in one step.
+
+3
+00:00:05,880 --> 00:00:09,080
+But if you want to use a CFOP method,\h
+there's one big change we're going to\h\h
+
+4
+00:00:09,080 --> 00:00:12,120
+make: intense solving the cross\h
+while holding it to the bottom.
+
+5
+00:00:12,120 --> 00:00:13,960
+This tutorial is going to have two parts.
+
+6
+00:00:13,960 --> 00:00:15,600
+This is four, but I mean two.
+
+7
+00:00:15,600 --> 00:00:19,560
+First, I'm going to show you all the ways you\h
+can insert white pieces into the correct spot.
+
+8
+00:00:19,560 --> 00:00:21,880
+And afterwards, using all the\h
+techniques that I showed you,\h\h
+
+9
+00:00:21,880 --> 00:00:26,440
+I'm going to do a bunch of examples and give\h
+you seven tips for building the white cross.
+
+10
+00:00:26,440 --> 00:00:30,000
+We're still going to solve piece by piece\h
+because I think it's really important that\h\h
+
+11
+00:00:30,000 --> 00:00:33,520
+you have a full understanding of how\h
+to insert pieces in different ways.
+
+12
+00:00:33,520 --> 00:00:37,640
+And once you've fully got the hang of this, there\h
+will be a bunch of next steps for you to work on.
+
+13
+00:00:37,640 --> 00:00:41,800
+Just so you know, the goal of creating a\h
+white cross is having a white cross around\h\h
+
+14
+00:00:41,800 --> 00:00:47,440
+the white center using white edges, and all of\h
+the side colors aligned to the correct centers.
+
+15
+00:00:47,440 --> 00:00:49,600
+The reason we want to hold\h
+the cross at the bottom is\h\h
+
+16
+00:00:49,600 --> 00:00:51,840
+because after we've finished building our cross:
+
+17
+00:00:51,840 --> 00:00:54,200
+We can go immediately to the first two layers.\h
+
+18
+00:00:54,200 --> 00:00:57,240
+And another big advantage is if\h
+we build our cross to the bottom:
+
+19
+00:00:57,240 --> 00:01:01,880
+We can already start inspecting pieces for\h
+the next step while we build the cross.\h
+
+20
+00:01:01,880 --> 00:01:05,520
+One tip before we start: whenever\h
+you're making the white cross,\h\h
+
+21
+00:01:05,520 --> 00:01:08,640
+try to only focus on edges with white in them.
+
+22
+00:01:08,640 --> 00:01:11,520
+You can kind of forget about\h
+everything else during this step.
+
+23
+00:01:11,520 --> 00:01:12,920
+So holding the cross to the bottom,\h\h
+
+24
+00:01:12,920 --> 00:01:16,760
+I'm going to start by explaining how to\h
+solve cross edges that are in the top layer.
+
+25
+00:01:16,760 --> 00:01:19,080
+And there's only two cases\h
+that can really show up:\h\h
+
+26
+00:01:19,080 --> 00:01:23,760
+one where the white aligns to the yellow\h
+center and one where the edge is flipped.
+
+27
+00:01:23,760 --> 00:01:27,800
+If white is aligned to the yellow center,\h
+we can just line it to the correct center.
+
+28
+00:01:27,800 --> 00:01:30,640
+So orange, orange, and bring it down this way.
+
+29
+00:01:30,640 --> 00:01:35,160
+This edge will be solved, and this is basically\h
+just what you would do for a yellow daisy.
+
+30
+00:01:35,160 --> 00:01:38,080
+Really easy: align it and solve that piece.
+
+31
+00:01:38,080 --> 00:01:41,080
+The next piece that might show up\h
+is when it is flipped in place.
+
+32
+00:01:41,080 --> 00:01:44,440
+Now, this way, if I bring it down, it will\h
+be flipped, so we cannot really do that.
+
+33
+00:01:44,440 --> 00:01:47,200
+What we can do instead is 'sledge' in this piece.
+
+34
+00:01:47,200 --> 00:01:47,880
+What does it mean?
+
+35
+00:01:47,880 --> 00:01:48,640
+Well, let me show you.
+
+36
+00:01:48,640 --> 00:01:55,360
+So first, you move this edge aside, and\h
+then you do something like this: R' F R.
+
+37
+00:01:55,360 --> 00:01:59,600
+To explain what we're doing: basically, we\h
+move the edge aside so that we can line it\h\h
+
+38
+00:01:59,600 --> 00:02:04,800
+up to its correct center, insert it, and\h
+then fix the edge that was already solved.
+
+39
+00:02:04,800 --> 00:02:06,840
+You will do this a lot while building crosses,\h\h
+
+40
+00:02:06,840 --> 00:02:16,080
+so whenever I tell you to sledge in\h
+a flipped edge, this is what you do.
+
+41
+00:02:16,080 --> 00:02:19,120
+Yeah, I bet you were wondering\h
+why I had a hammer on my desk.
+
+42
+00:02:19,120 --> 00:02:23,120
+No, for real, a sledge goes\h
+like this: 4D sound effects.
+
+43
+00:02:23,120 --> 00:02:26,120
+Just practice this a bit, cuz as\h
+I said, you will do this a lot.
+
+44
+00:02:26,120 --> 00:02:30,640
+By the way, the last step of the sledge\h
+is realigning the edge on the right.
+
+45
+00:02:30,640 --> 00:02:35,280
+But if the edge on the right isn't solved yet, we\h
+can just remove the last turn and just do this.
+
+46
+00:02:35,280 --> 00:02:39,880
+Onto edges in the middle layer: if the white\h
+edge is already aligned to its correct center,\h\h
+
+47
+00:02:39,880 --> 00:02:43,960
+like here: blue, blue, we can just\h
+put it down in one move like that.
+
+48
+00:02:43,960 --> 00:02:45,520
+You shouldn't have any issues with this.
+
+49
+00:02:45,520 --> 00:02:49,280
+CuBeHeAd: "I dOn'T UnDeRsTanD ThE pArT At 2:42.
+
+50
+00:02:49,280 --> 00:02:51,400
+Y R U GoIn sO fAsT?
+
+51
+00:02:51,400 --> 00:02:53,520
+I unsub :'(".
+
+52
+00:02:53,520 --> 00:02:55,360
+The next case I'm going to show you is if\h\h
+
+53
+00:02:55,360 --> 00:02:59,440
+the white edge is aligned to a\h
+center of the opposite color.
+
+54
+00:02:59,440 --> 00:03:03,760
+You should know the opposite colors: red is\h
+opposite of orange, green is opposite of blue.
+
+55
+00:03:03,760 --> 00:03:08,480
+If this happens, you can just bring this edge over\h
+to its correct center, which is on the other side.
+
+56
+00:03:08,480 --> 00:03:09,240
+Which goes like this.
+
+57
+00:03:09,240 --> 00:03:12,000
+So now blue is aligned, then we insert it.
+
+58
+00:03:12,000 --> 00:03:16,520
+Now if this edge, the red edge, was\h
+solved, you just put it back again.
+
+59
+00:03:16,520 --> 00:03:18,640
+So once again, we have this edge right here,\h\h
+
+60
+00:03:18,640 --> 00:03:24,400
+bring it over to the blue side like so,\h
+insert it, and then realign this cross edge.
+
+61
+00:03:24,400 --> 00:03:29,040
+An example: if we don't have a solved\h
+edge right here, bring it over, insert it.
+
+62
+00:03:29,040 --> 00:03:29,680
+Pretty straightforward.
+
+63
+00:03:30,400 --> 00:03:34,920
+Now quickly an example from the other side: so we\h
+have the red edge attached to the orange center.
+
+64
+00:03:34,920 --> 00:03:39,440
+So you can do it from this side like so: F2 R' F2.
+
+65
+00:03:39,440 --> 00:03:44,280
+But you can also do it from this side: L2 F' L2.
+
+66
+00:03:44,280 --> 00:03:47,400
+Whatever works for you, just make sure\h
+that you understand what you're doing.
+
+67
+00:03:47,400 --> 00:03:49,520
+Now the last case for the middle layer is when\h\h
+
+68
+00:03:49,520 --> 00:03:53,880
+the edge is attached to a center that is\h
+not opposite or not the correct center.
+
+69
+00:03:53,880 --> 00:03:57,960
+In this case, you need to understand that\h
+you can bring down the edge this way,\h\h
+
+70
+00:03:57,960 --> 00:04:00,440
+but obviously it is not in\h
+its correct spot right now.
+
+71
+00:04:00,440 --> 00:04:03,760
+So what we can do is find the\h
+spot where it needs to go.
+
+72
+00:04:03,760 --> 00:04:05,880
+In this case, that's right here.
+
+73
+00:04:05,880 --> 00:04:09,520
+Bring it underneath the position\h
+where it can be brought down,\h\h
+
+74
+00:04:09,520 --> 00:04:12,560
+like so, and then realign the cross like so.
+
+75
+00:04:12,560 --> 00:04:16,560
+We're going to call this technique the "move over\h
+technique" because we're going to use it a lot.
+
+76
+00:04:16,560 --> 00:04:19,600
+Here's another example: so this\h
+edge needs to go right here.
+
+77
+00:04:19,600 --> 00:04:24,560
+So we bring it underneath the place where it\h
+can go, we put it in, and we bring it back.
+
+78
+00:04:24,560 --> 00:04:28,880
+Let's go to white edges in the bottom layer: so\h
+if it's already attached to the white center,\h\h
+
+79
+00:04:28,880 --> 00:04:31,760
+we can just bring it to its\h
+correct center in one move.
+
+80
+00:04:31,760 --> 00:04:33,040
+Pretty straightforward.
+
+81
+00:04:33,040 --> 00:04:34,720
+CuBeHeAd: "I dOn'T uNderStaNd".
+
+82
+00:04:34,720 --> 00:04:36,720
+But we cannot do that if another edge is solved.
+
+83
+00:04:36,720 --> 00:04:39,400
+So this orange edge is solved; I\h
+cannot just bring this red edge\h\h
+
+84
+00:04:39,400 --> 00:04:43,040
+over to its correct center because\h
+that would ruin the orange center.
+
+85
+00:04:43,040 --> 00:04:47,480
+So instead, what we can do is take this\h
+edge out of the bottom layer like so.
+
+86
+00:04:47,480 --> 00:04:49,080
+So we put it in the top layer right now.
+
+87
+00:04:49,080 --> 00:04:54,560
+And this is one of the first cases that I showed:\h
+just align it again and reinsert that edge.
+
+88
+00:04:54,560 --> 00:04:57,680
+And finally, we have an edge that\h
+is flipped in the bottom layer.
+
+89
+00:04:57,680 --> 00:04:59,600
+Now this is one of the worst cases.
+
+90
+00:04:59,600 --> 00:05:02,760
+If you have this, just bring it up one spot,\h\h
+
+91
+00:05:02,760 --> 00:05:05,720
+and now we have the move over\h
+technique that I showed before.
+
+92
+00:05:05,720 --> 00:05:07,240
+So we put the place where it wants to go,\h\h
+
+93
+00:05:07,240 --> 00:05:10,800
+which is right here, underneath\h
+it, insert it, and bring it back.
+
+94
+00:05:10,800 --> 00:05:13,600
+Once again, another example: we\h
+have this green edge right here.
+
+95
+00:05:13,600 --> 00:05:14,920
+Bring it up one spot.
+
+96
+00:05:14,920 --> 00:05:18,640
+The place where it needs to go right\h
+now is not here, but here in the back.
+
+97
+00:05:18,640 --> 00:05:22,593
+So put it underneath, insert\h
+it, and bring it back.
+
+98
+00:05:22,593 --> 00:05:24,840
+Tip 1: solve edges in the correct order.
+
+99
+00:05:24,840 --> 00:05:27,200
+The first cross piece you\h
+should always start with is\h\h
+
+100
+00:05:27,200 --> 00:05:31,680
+when you have a white cross piece\h
+that aligns to the white center.
+
+101
+00:05:31,680 --> 00:05:36,480
+So we want to start by putting that to the\h
+correct center because if we do not do that in\h\h
+
+102
+00:05:36,480 --> 00:05:40,520
+the beginning, it will stay in this not correct\h
+position, and we'll have to take it out later.
+
+103
+00:05:40,520 --> 00:05:43,440
+So start with aligning that one, and afterwards,\h\h
+
+104
+00:05:43,440 --> 00:05:47,880
+we want to solve the cross pieces that are\h
+easiest or that take the least amount of moves.
+
+105
+00:05:47,880 --> 00:05:50,360
+Like this one is just one move.
+
+106
+00:05:50,360 --> 00:05:53,640
+Sometimes it's a mix between what\h
+you see first and what is easiest.
+
+107
+00:05:53,640 --> 00:05:57,393
+But if you see multiple cases,\h
+always do the one that is easiest.
+
+108
+00:05:57,393 --> 00:05:59,480
+Tip 2: try inspecting multiple cross pieces.
+
+109
+00:06:00,080 --> 00:06:03,880
+As I said before, if I have an edge\h
+already aligned to the white center,\h\h
+
+110
+00:06:03,880 --> 00:06:06,560
+the first step is always to\h
+bring it to its correct spot.
+
+111
+00:06:06,560 --> 00:06:10,800
+If I do this, these two white\h
+edges will stay in their place.
+
+112
+00:06:10,800 --> 00:06:14,720
+So after I move the red cross piece to\h
+its correct position, I know that I can\h\h
+
+113
+00:06:14,720 --> 00:06:19,080
+immediately attach the orange cross piece\h
+to its correct center and insert that one.
+
+114
+00:06:19,080 --> 00:06:24,400
+So during inspection, I inspected\h
+this, moving that over just like that.
+
+115
+00:06:24,400 --> 00:06:28,280
+After some practice, you'll be able to track\h
+more pieces like this blue cross piece.
+
+116
+00:06:28,280 --> 00:06:29,760
+If you did not, that's totally fine;\h\h
+
+117
+00:06:29,760 --> 00:06:33,913
+just always push yourself in trying\h
+to inspect as many edges as possible.
+
+118
+00:06:33,913 --> 00:06:36,680
+Tip 3: avoid rotations if you\h
+can (and if it makes sense).
+
+119
+00:06:36,680 --> 00:06:40,440
+We can see all of our cross pieces\h
+here: it's like these two and these two.
+
+120
+00:06:40,440 --> 00:06:43,640
+Let's say we're going to start with this\h
+one because it's the first edge piece.
+
+121
+00:06:43,640 --> 00:06:47,520
+I can just bring it down to the white center\h
+and then connect it to its correct center.
+
+122
+00:06:47,520 --> 00:06:49,360
+Now these two are easier than that one.
+
+123
+00:06:49,360 --> 00:06:55,080
+But to solve these two, I can either rotate and\h
+look for each center and then solve it that way.
+
+124
+00:06:55,080 --> 00:06:58,360
+So for example, I can do this and then insert it.
+
+125
+00:06:58,360 --> 00:07:01,760
+But instead, what we're going to do is\h
+we know that blue is opposite of green.
+
+126
+00:07:01,760 --> 00:07:06,440
+So I can just put it in the back and\h
+do a B2 to insert it into the bottom.
+
+127
+00:07:06,440 --> 00:07:09,640
+Now I didn't have to look\h
+because I know that I solved it.
+
+128
+00:07:09,640 --> 00:07:12,880
+But if you need to check, that's fine;\h
+you'll eventually not have to do that.
+
+129
+00:07:12,880 --> 00:07:17,040
+And same for this red piece: we don't\h
+need to face the red center to solve it.
+
+130
+00:07:17,040 --> 00:07:20,520
+We can just move it over to\h
+the left side and insert it.
+
+131
+00:07:20,520 --> 00:07:22,560
+For this edge, we need to sledge it in.
+
+132
+00:07:22,560 --> 00:07:25,600
+So what we can do is it needs to go right here.
+
+133
+00:07:25,600 --> 00:07:29,200
+So to avoid a rotation, what we can\h
+do is bring the spot where it wants\h\h
+
+134
+00:07:29,200 --> 00:07:34,440
+to go right here and then sledge\h
+the piece in and bring it back.
+
+135
+00:07:34,440 --> 00:07:38,633
+But for a case like this, it is actually\h
+fine to rotate and then sledge it in.
+
+136
+00:07:38,633 --> 00:07:40,280
+Tip 4: avoid setting up bad cases.
+
+137
+00:07:40,280 --> 00:07:44,440
+So for this cross, we have an edge\h
+piece here, here, here, and here.
+
+138
+00:07:44,440 --> 00:07:47,160
+Now because this edge is already\h
+aligned to its correct center,\h\h
+
+139
+00:07:47,160 --> 00:07:49,960
+it would be easiest to insert that one.
+
+140
+00:07:49,960 --> 00:07:53,080
+But notice if I do that,\h
+this blue piece comes down,\h\h
+
+141
+00:07:53,080 --> 00:07:57,440
+which is okay if we know the move over\h
+technique, but we can do something better.
+
+142
+00:07:57,440 --> 00:07:59,920
+Instead of solving the red cross piece right away,\h\h
+
+143
+00:07:59,920 --> 00:08:05,160
+we can actually move this edge over to its\h
+correct center, like so, and then insert it.
+
+144
+00:08:05,160 --> 00:08:10,160
+This way, I set up a better case for the blue\h
+cross piece, so we can just insert it like that.
+
+145
+00:08:10,160 --> 00:08:14,280
+I have another example of that right here:\h
+so let's say we're solving the white cross.
+
+146
+00:08:14,280 --> 00:08:18,000
+These two are already solved, and\h
+I want to sledge in this piece.
+
+147
+00:08:18,000 --> 00:08:22,120
+There's two ways I can do it: I can do it\h
+from the right side, which goes like this,\h\h
+
+148
+00:08:22,120 --> 00:08:25,200
+or I can do it from the left\h
+side, which goes like this.
+
+149
+00:08:25,200 --> 00:08:29,240
+After solving the orange cross piece, we only\h
+need to solve the red cross piece afterwards.
+
+150
+00:08:29,880 --> 00:08:35,680
+So the best way to insert this edge is the one\h
+that sets up the best case for the red edge.
+
+151
+00:08:35,680 --> 00:08:39,200
+Is that: a) the right one which sets up this case,\h\h
+
+152
+00:08:39,200 --> 00:08:43,423
+or is that b) the left one\h
+which sets up this case?
+
+153
+00:08:43,423 --> 00:08:45,880
+intense suspense It is in fact\h
+the left one because this edge\h\h
+
+154
+00:08:45,880 --> 00:08:49,033
+is easier to solve than an edge\h
+that is flipped in the top layer.
+
+155
+00:08:49,033 --> 00:08:51,200
+Tip 5: use your ring finger for the D layer.
+
+156
+00:08:51,200 --> 00:08:54,280
+We're solving the white cross;\h
+we have a piece in the back,\h\h
+
+157
+00:08:54,280 --> 00:08:56,360
+this one is solved, and these two right here.
+
+158
+00:08:56,360 --> 00:08:59,440
+So it would be a good idea\h
+to solve this one first.
+
+159
+00:08:59,440 --> 00:09:02,800
+Now I know the red spot is in the back right here,\h\h
+
+160
+00:09:02,800 --> 00:09:05,960
+so we want to move it over,\h
+insert it, and then bring it back.
+
+161
+00:09:05,960 --> 00:09:10,920
+Now whenever you turn the D layer, try\h
+to use your ring finger of either hand.
+
+162
+00:09:10,920 --> 00:09:16,440
+So let's say to bring the spot right here,\h
+I would use my right ring finger to do this.
+
+163
+00:09:16,440 --> 00:09:21,880
+Then I can insert it and use the ring finger of\h
+my other hand to push the D layer back in place.
+
+164
+00:09:21,880 --> 00:09:25,273
+If you practice this, you can do\h
+it really fast just like that.
+
+165
+00:09:25,273 --> 00:09:28,160
+Tip 6: solve multiple cross pieces simultaneously.
+
+166
+00:09:30,880 --> 00:09:32,200
+Let's say this is our cross:\h\h
+
+167
+00:09:32,200 --> 00:09:36,360
+we have this cross piece that is in its\h
+correct position, we have one right here,\h\h
+
+168
+00:09:36,360 --> 00:09:40,360
+we have the red cross piece which is aligned\h
+to the center, and then we have this blue one.
+
+169
+00:09:40,360 --> 00:09:43,440
+Now, starting with the easiest\h
+edge, I would insert this one.
+
+170
+00:09:43,440 --> 00:09:48,240
+So let's see: if I do an R2 like that,\h
+this way, I have this line right here,\h\h
+
+171
+00:09:48,240 --> 00:09:52,280
+and I set up this case which I\h
+could just sledge in like that.
+
+172
+00:09:52,280 --> 00:09:55,600
+Now let's bring it back because\h
+we can save some moves here.
+
+173
+00:09:55,600 --> 00:09:59,080
+If you notice that when I bring this piece down,\h\h
+
+174
+00:09:59,080 --> 00:10:04,560
+there's actually a point where the blue edge\h
+piece aligns to its correct center piece.
+
+175
+00:10:04,560 --> 00:10:09,840
+So instead of bringing it back in one go\h
+and then sledging this piece in, we could\h\h
+
+176
+00:10:09,840 --> 00:10:16,160
+do R because this is already aligned, insert it,\h
+and then finish the red cross piece like that.
+
+177
+00:10:16,160 --> 00:10:19,120
+Something you might have to\h
+play with as well is solving\h\h
+
+178
+00:10:19,120 --> 00:10:23,120
+pieces in the bottom layer before\h
+aligning it to the correct center.
+
+179
+00:10:23,120 --> 00:10:26,600
+What I mean by that is normally\h
+we would start off with aligning\h\h
+
+180
+00:10:26,600 --> 00:10:31,800
+this piece and then solving this piece in\h
+using the move over technique like that.
+
+181
+00:10:31,800 --> 00:10:34,400
+We can save some moves here by using common sense.
+
+182
+00:10:34,400 --> 00:10:37,880
+The blue cross piece is right here; the\h
+green cross piece is opposite of it.
+
+183
+00:10:37,880 --> 00:10:42,560
+So I know the green cross piece needs\h
+to be opposite of the blue cross piece.
+
+184
+00:10:42,560 --> 00:10:48,400
+If I just bring it down before aligning,\h
+I can actually solve two pieces at once.
+
+185
+00:10:48,400 --> 00:10:52,800
+We can take this even further because once I\h
+solve the green cross piece relative to the\h\h
+
+186
+00:10:52,800 --> 00:10:57,000
+blue one, this sets up this red cross\h
+piece which also can be inserted in\h\h
+
+187
+00:10:57,000 --> 00:11:00,360
+the correct position relative to\h
+the blue and green cross pieces.
+
+188
+00:11:00,360 --> 00:11:04,320
+So if I align it right now, we've\h
+solved three edge pieces at once.
+
+189
+00:11:04,320 --> 00:11:06,560
+Techniques like this might\h
+be a bit much right now,\h\h
+
+190
+00:11:06,560 --> 00:11:10,480
+but don't worry because we will go over\h
+this in way more detail in one of the next\h\h
+
+191
+00:11:10,480 --> 00:11:14,520
+videos where we will try to solve the\h
+entire cross as just one single step.
+
+192
+00:11:14,520 --> 00:11:16,880
+But I showed you this anyway just so that you can\h\h
+
+193
+00:11:16,880 --> 00:11:20,113
+have a play with it and just\h
+experiment a lot on your own.
+
+194
+00:11:20,113 --> 00:11:22,000
+Tip 7: try to solve any cross color.
+
+195
+00:11:22,000 --> 00:11:25,080
+Now the last tip once again is\h
+going to be to be color neutral.
+
+196
+00:11:25,080 --> 00:11:27,880
+Let's say we want to try to\h
+make a white cross right here.
+
+197
+00:11:27,880 --> 00:11:31,400
+Now I see a lot of pieces that I can insert\h
+with two moves, like this orange one.
+
+198
+00:11:31,400 --> 00:11:34,280
+I can do this and put it in the back,\h\h
+
+199
+00:11:34,280 --> 00:11:39,640
+but overall this is not a great cross because\h
+we don't have any solved cross pieces yet.
+
+200
+00:11:39,640 --> 00:11:45,200
+But if we look at the blue cross, we have\h
+this piece solved, this piece solved,\h\h
+
+201
+00:11:45,200 --> 00:11:50,920
+this piece only needs one move, and I can\h
+easily keep track of the white-blue cross piece.
+
+202
+00:11:50,920 --> 00:11:57,120
+So it would be pretty easy even for a beginner\h
+to predict the entire cross like that,\h\h
+
+203
+00:11:57,120 --> 00:11:59,560
+but that wouldn't be possible on the white cross.
+
+204
+00:11:59,560 --> 00:12:03,800
+I have a video in the description and in the\h
+pinned comment with 10 beginner cross examples,\h\h
+
+205
+00:12:03,800 --> 00:12:08,040
+and three of them are color neutral where I\h
+go over how you should pick your cross color.
+
+206
+00:12:08,040 --> 00:12:11,880
+Next up in the series, we're going to have\h
+F2L, where we're going to solve a corner\h\h
+
+207
+00:12:11,880 --> 00:12:17,920
+and an edge simultaneously, which is really\h
+going to have a big impact on your times.
+
+208
+00:12:17,920 --> 00:12:20,280
+Thanks for watching, and\h
+I'll see you in the next one.
+
+209
+00:12:20,280 --> 00:12:26,320
+Ciao, guys.
+

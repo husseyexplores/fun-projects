@@ -1,0 +1,849 @@
+1
+00:00:00,040 --> 00:00:02,800
+If you want to transition from\h
+The Beginner's method to CFOP,\h\h
+
+2
+00:00:02,800 --> 00:00:06,673
+the go-to speedcubing method,\h
+it means you have to learn F2L.
+
+3
+00:00:06,673 --> 00:00:09,920
+F2L is the step where you solve the\h
+first two layers simultaneously.
+
+4
+00:00:09,920 --> 00:00:14,040
+Initially, it will be super difficult, but\h
+once you get used to it, and I promise you\h\h
+
+5
+00:00:14,040 --> 00:00:20,640
+will, your times will get much faster\h
+because F2L requires a lot fewer moves.
+
+6
+00:00:20,640 --> 00:00:26,520
+F2L is the second step of the CFOP method, so\h
+make sure you already know how to solve a cross.
+
+7
+00:00:26,520 --> 00:00:31,000
+When we're doing F2L, we want to solve\h
+two pieces simultaneously into their slot.
+
+8
+00:00:31,000 --> 00:00:32,120
+This is a slot.
+
+9
+00:00:32,120 --> 00:00:33,200
+This is a slot.
+
+10
+00:00:33,200 --> 00:00:34,200
+This is a slot.
+
+11
+00:00:34,200 --> 00:00:35,280
+And this is a slot.
+
+12
+00:00:35,280 --> 00:00:37,080
+As you can see, this slot is solved.
+
+13
+00:00:37,080 --> 00:00:40,200
+This is our end goal for each of the four slots.
+
+14
+00:00:40,200 --> 00:00:44,400
+Now, a corner edge pair is a corner which\h
+has the cross color in it, like this one,\h\h
+
+15
+00:00:44,400 --> 00:00:49,760
+and its matching edge, which are the remaining\h
+colors green and orange, which is right here.
+
+16
+00:00:49,760 --> 00:00:53,240
+So these two pieces would be\h
+a matching Corner Edge pair.
+
+17
+00:00:53,240 --> 00:00:56,440
+One quick tip: F2L pieces\h
+never have yellow in them,\h\h
+
+18
+00:00:56,440 --> 00:01:00,320
+so you can kind of forget about all of\h
+the yellow pieces when you're doing F2L.
+
+19
+00:01:00,320 --> 00:01:04,840
+The entire idea of F2L is to\h
+find matching Corner Edge pairs,\h\h
+
+20
+00:01:04,840 --> 00:01:10,560
+like these two pieces, and to\h
+turn them into an "easy insert."
+
+21
+00:01:10,560 --> 00:01:15,720
+Right now, we have an easy insert that we just\h
+solve into its slot so both pieces are solved.
+
+22
+00:01:15,720 --> 00:01:18,120
+Don't worry if you don't get this\h
+yet because this entire video will\h\h
+
+23
+00:01:18,120 --> 00:01:20,480
+talk about all the techniques you need to do this.
+
+24
+00:01:20,480 --> 00:01:24,520
+But let's first take a look at these\h
+easy inserts we're trying to create.
+
+25
+00:01:24,520 --> 00:01:28,440
+There are four possible cases we want to set\h
+up to, and they're all very simple to solve.
+
+26
+00:01:28,440 --> 00:01:32,560
+The first one is this one right here,\h
+and we call this a "right pair."
+
+27
+00:01:32,560 --> 00:01:36,560
+The reason it's a right pair is because\h
+when we face a slot where it needs to go,\h\h
+
+28
+00:01:36,560 --> 00:01:38,680
+the side colors match to the right side.
+
+29
+00:01:38,680 --> 00:01:44,600
+If that happens, we hold that pair\h
+to the right and do U R U' R'.
+
+30
+00:01:45,160 --> 00:01:46,680
+That solves this pair.
+
+31
+00:01:46,680 --> 00:01:49,200
+But let's try to make this\h
+case a bit more intuitive.
+
+32
+00:01:49,200 --> 00:01:53,200
+We push the pair aside so that we can\h
+open the slot where it needs to go,\h\h
+
+33
+00:01:53,200 --> 00:01:55,560
+we insert it, and we close it again.
+
+34
+00:01:55,560 --> 00:01:56,280
+Just like that.
+
+35
+00:01:56,280 --> 00:02:00,440
+Now the second case is a "left pair," and\h
+we see that because the left side matches.
+
+36
+00:02:00,440 --> 00:02:06,440
+This time we hold it to the left\h
+and do the same thing: U' L' U L.
+
+37
+00:02:06,440 --> 00:02:09,520
+A bit more intuitive: put it to the side,\h\h
+
+38
+00:02:09,520 --> 00:02:14,400
+open the slot where it needs to go,\h
+insert the pair, and realign the cross.
+
+39
+00:02:14,400 --> 00:02:16,920
+The third pair we're going\h
+to call the "right insert."
+
+40
+00:02:16,920 --> 00:02:19,840
+We have this blue-red corner above\h
+the spot where it needs to go,\h\h
+
+41
+00:02:19,840 --> 00:02:22,920
+and we have the matching\h
+edge right here in the back.
+
+42
+00:02:22,920 --> 00:02:25,760
+Now notice that we have\h
+different colors facing up.
+
+43
+00:02:25,760 --> 00:02:27,640
+This is red, and this is blue.
+
+44
+00:02:27,640 --> 00:02:33,400
+Because white faces to the right, we\h
+hold it to the right and we do R U R'.
+
+45
+00:02:33,920 --> 00:02:35,480
+That solves the two pieces.
+
+46
+00:02:35,480 --> 00:02:37,600
+Let's try to make this a bit more intuitive.
+
+47
+00:02:37,600 --> 00:02:38,800
+We hold it to the right.
+
+48
+00:02:38,800 --> 00:02:43,560
+Now the first turn, the R move, already\h
+makes the pair, and we're in a position\h\h
+
+49
+00:02:43,560 --> 00:02:48,440
+right now where we can just insert a\h
+pair with one move and realign the cross.
+
+50
+00:02:48,440 --> 00:02:50,320
+And finally, we have the "lefty insert."
+
+51
+00:02:50,320 --> 00:02:53,320
+We have the blue-red corner above\h
+the spot where it needs to go again,\h\h
+
+52
+00:02:53,320 --> 00:02:56,360
+and this time the matching edge is right here.
+
+53
+00:02:56,360 --> 00:02:57,840
+Different colors facing up.
+
+54
+00:02:57,840 --> 00:03:03,800
+Because white faces to the left, we\h
+hold it to the left and we do L' U' L.
+
+55
+00:03:03,800 --> 00:03:05,400
+And that solves the two pieces.
+
+56
+00:03:05,400 --> 00:03:08,960
+A bit more intuitive this time:\h
+first turn this into a pair,\h\h
+
+57
+00:03:08,960 --> 00:03:12,240
+insert it where it needs to\h
+go, and realign the cross.
+
+58
+00:03:12,240 --> 00:03:17,640
+Sometimes when you're doing F2L, you will already\h
+find one of these cases, for example right here.
+
+59
+00:03:17,640 --> 00:03:20,200
+Going to the correct spot, I have a right pair,\h\h
+
+60
+00:03:20,200 --> 00:03:23,800
+so we can just insert it the\h
+way that I showed before.
+
+61
+00:03:23,800 --> 00:03:28,160
+It will happen pretty often because right\h
+now these two pieces, if I bring the corner\h\h
+
+62
+00:03:28,160 --> 00:03:32,640
+to its correct spot, is also a case\h
+we've seen before: a righty insert.
+
+63
+00:03:32,640 --> 00:03:37,840
+But more often than not, we have to turn\h
+corner edge pairs into an easier insert.
+
+64
+00:03:37,840 --> 00:03:43,160
+Now step one to do that is to get both\h
+pieces into the top layer and disconnected.
+
+65
+00:03:43,160 --> 00:03:45,120
+For example, this corner edge pair.
+
+66
+00:03:45,120 --> 00:03:49,400
+I can work with these two because they're\h
+both in a top layer and they're disconnected.
+
+67
+00:03:49,400 --> 00:03:52,080
+But this corner edge pair, the blue-orange one,\h\h
+
+68
+00:03:52,080 --> 00:03:55,560
+I cannot work with yet because\h
+they're not both in a top layer.
+
+69
+00:03:55,560 --> 00:03:59,960
+If you have a corner edge pair both in a top\h
+layer disconnected, work with those first.
+
+70
+00:03:59,960 --> 00:04:03,480
+But I'm going to show you what you\h
+need to do if that's not the case.
+
+71
+00:04:03,480 --> 00:04:06,680
+For example, these two.
+
+72
+00:04:06,680 --> 00:04:10,200
+If there's an edge in the middle layer\h
+and the corner is in the top layer,\h\h
+
+73
+00:04:10,200 --> 00:04:16,520
+you just hold the edge on the right side, put\h
+the corner in the front left, and do R U R'.
+
+74
+00:04:17,080 --> 00:04:19,480
+This takes both pieces into the top layer.
+
+75
+00:04:19,480 --> 00:04:22,280
+This is actually pretty intuitive\h
+because we just put the edge up,\h\h
+
+76
+00:04:22,280 --> 00:04:25,120
+take it out of its slot, and realign the cross.
+
+77
+00:04:25,120 --> 00:04:29,960
+If the edge is in the top layer and the corner is\h
+in the bottom layer, we hold the edge to the left,\h\h
+
+78
+00:04:29,960 --> 00:04:36,760
+right here, and we do the same moves: R U R',\h
+or just intuitively taking out the corner.
+
+79
+00:04:36,760 --> 00:04:39,080
+This puts both pieces into the top layer.
+
+80
+00:04:39,080 --> 00:04:43,800
+If your corner edge pair is stuck in the first\h
+two layers and they're not solved yet, we don't\h\h
+
+81
+00:04:43,800 --> 00:04:48,520
+do R U R' because this way we'll just take\h
+out the pair and they will still be connected.
+
+82
+00:04:48,520 --> 00:04:51,640
+Instead, what we do is R U' R'.
+
+83
+00:04:52,280 --> 00:04:56,360
+This also takes both pieces into the\h
+top layer, but now they're disconnected.
+
+84
+00:04:56,360 --> 00:05:00,120
+And finally, what do you do if your corner\h
+edge pair are connected in the top layer?
+
+85
+00:05:00,120 --> 00:05:04,880
+Well, you just hold the corner on the right side,\h
+make sure it's above a slot that isn't solved yet,\h\h
+
+86
+00:05:04,880 --> 00:05:11,120
+like this green-orange pair is not\h
+solved yet, and we can do R U2 R'.
+
+87
+00:05:11,120 --> 00:05:14,480
+This keeps both pieces in the top\h
+layer, but they're disconnected now.
+
+88
+00:05:14,480 --> 00:05:16,800
+This also works if the edge\h
+is on the left of the corner.
+
+89
+00:05:16,800 --> 00:05:20,120
+So, corner on the right, R U2 R'.
+
+90
+00:05:20,800 --> 00:05:23,760
+And now both pieces are\h
+disconnected in the top layer.
+
+91
+00:05:23,760 --> 00:05:26,480
+So let's now finally take a\h
+look at how we can use these\h\h
+
+92
+00:05:26,480 --> 00:05:30,640
+corner edge pairs in the top layer\h
+and turn them into an easy insert.
+
+93
+00:05:30,640 --> 00:05:34,680
+Well, the first step is looking where\h
+the corner edge pair needs to go.
+
+94
+00:05:34,680 --> 00:05:37,000
+Right now I'm working with the blue-orange pair,\h\h
+
+95
+00:05:37,000 --> 00:05:40,920
+which needs to go in between the\h
+orange and blue center right here.
+
+96
+00:05:40,920 --> 00:05:42,320
+Then we take a look at the corner.
+
+97
+00:05:42,320 --> 00:05:47,120
+Either white, or the cross color, faces\h
+to one of the sides, or it can face up.
+
+98
+00:05:47,120 --> 00:05:50,520
+If white faces to the side, we hold\h
+the corner above the slot where it\h\h
+
+99
+00:05:50,520 --> 00:05:54,480
+needs to go and turn the upper layer once\h
+so that we can still see the cross color.
+
+100
+00:05:54,480 --> 00:05:59,480
+I can still see white right now, so turning it\h
+this direction is wrong because, where is white??
+
+101
+00:06:00,000 --> 00:06:01,160
+I don't know.
+
+102
+00:06:01,160 --> 00:06:07,280
+So once again, turning it once, and then we take\h
+a look at the top colors of the corner edge pair.
+
+103
+00:06:07,280 --> 00:06:09,280
+Right now both are orange.
+
+104
+00:06:09,280 --> 00:06:12,720
+If they are the same color,\h
+we want to create a pair.
+
+105
+00:06:12,720 --> 00:06:16,480
+In other words, we want to bring\h
+this edge next to the corner.
+
+106
+00:06:16,480 --> 00:06:20,720
+The way we do this is by bringing down\h
+the corner by putting the slot up,\h\h
+
+107
+00:06:20,720 --> 00:06:23,960
+and this way this corner is\h
+safe in the bottom layer.
+
+108
+00:06:23,960 --> 00:06:27,160
+We can turn the upper layer and\h
+put the piece where it needs to go.
+
+109
+00:06:27,160 --> 00:06:31,520
+If I now realign the cross,\h
+we have created the pair,\h\h
+
+110
+00:06:31,520 --> 00:06:35,440
+and we know how to solve this pair\h
+because we've seen that before.
+
+111
+00:06:35,440 --> 00:06:36,360
+Ta-da!
+
+112
+00:06:36,360 --> 00:06:38,840
+So let's do a quick example for the other side.
+
+113
+00:06:38,840 --> 00:06:41,920
+Matching corner edge pieces\h
+in top layer right here.
+
+114
+00:06:41,920 --> 00:06:45,120
+I put the corner above the\h
+spot where it needs to go.
+
+115
+00:06:45,120 --> 00:06:49,440
+We turn the upper layer once so that\h
+I can still see the white color.
+
+116
+00:06:49,440 --> 00:06:52,680
+Now looking at the pieces we're solving:\h
+the top colors are the same color,\h\h
+
+117
+00:06:52,680 --> 00:06:55,560
+so I want to bring the edge next to the corner.
+
+118
+00:06:55,560 --> 00:06:59,480
+I can bring the corner down this\h
+time using the left side like so,\h\h
+
+119
+00:06:59,480 --> 00:07:03,440
+put the edge next to it,\h
+and bring the corner back.
+
+120
+00:07:03,440 --> 00:07:06,120
+This creates a pair, and\h
+because the left side matches,\h\h
+
+121
+00:07:06,120 --> 00:07:10,240
+it's a left pair, which I can solve like so.
+
+122
+00:07:10,240 --> 00:07:12,560
+But what if the top colors are not the same?
+
+123
+00:07:12,560 --> 00:07:15,400
+Well, once again, we put the corner\h
+above the spot where it needs to go,\h\h
+
+124
+00:07:15,400 --> 00:07:19,720
+turn it once so that we can still see the\h
+cross color, and this time we don't want to\h\h
+
+125
+00:07:19,720 --> 00:07:23,680
+get the edge next to the corner piece,\h
+but we want to get it across from it.
+
+126
+00:07:23,680 --> 00:07:28,600
+In other words, the matching edge piece either\h
+needs to go next to the corner or across from it.
+
+127
+00:07:28,600 --> 00:07:30,760
+If it's the same color, you put it next to it.
+
+128
+00:07:30,760 --> 00:07:33,680
+If it's a different color,\h
+you put it across from it.
+
+129
+00:07:33,680 --> 00:07:38,000
+It's a different color, so I can once again\h
+hide the corner by bringing up the slot,\h\h
+
+130
+00:07:38,000 --> 00:07:42,000
+putting the edge where it needs\h
+to go, and realigning the cross.
+
+131
+00:07:42,000 --> 00:07:46,920
+Right now, I set up this lefty insert like that.
+
+132
+00:07:46,920 --> 00:07:48,520
+Quickly an example from the other side.
+
+133
+00:07:48,520 --> 00:07:50,560
+So this time, white faces to the right,\h\h
+
+134
+00:07:50,560 --> 00:07:53,520
+so we're not going to put it that\h
+side because, where is the white?
+
+135
+00:07:53,520 --> 00:07:54,480
+I do not know.
+
+136
+00:07:54,480 --> 00:07:55,840
+So bring it that side.
+
+137
+00:07:55,840 --> 00:08:00,000
+So right now the edge either needs to go next\h
+to the corner or here, but because the colors\h\h
+
+138
+00:08:00,000 --> 00:08:05,480
+on the top are different, we want to get\h
+the edge right here, not here, but here.
+
+139
+00:08:05,480 --> 00:08:09,360
+So we can hide the corner, put\h
+the edge where it needs to go,\h\h
+
+140
+00:08:09,360 --> 00:08:15,440
+realign the cross, and this time we\h
+have a righty insert, just like that.
+
+141
+00:08:15,440 --> 00:08:21,200
+And then finally, what if, looking at the corner,\h
+the cross color, or white in this case, faces up?
+
+142
+00:08:21,200 --> 00:08:23,400
+Well, this is actually the\h
+easiest case because now we\h\h
+
+143
+00:08:23,400 --> 00:08:25,760
+just line up the edge to the correct center.
+
+144
+00:08:25,760 --> 00:08:27,320
+So we're doing the blue-orange pair,\h\h
+
+145
+00:08:27,320 --> 00:08:30,680
+so we're connecting the blue-orange\h
+edge piece to the blue center.
+
+146
+00:08:30,680 --> 00:08:34,840
+And in the same way that we hid the corner\h
+before, we're going to hide the edge this time.
+
+147
+00:08:34,840 --> 00:08:36,600
+So we're going to bring the slot up.
+
+148
+00:08:36,600 --> 00:08:40,800
+Right now, we can bring the\h
+corner above that edge right here.
+
+149
+00:08:40,800 --> 00:08:46,640
+And if we now realign the cross, we will have\h
+a pair that we can insert just like that.
+
+150
+00:08:46,640 --> 00:08:52,480
+Same from the other side: aligning\h
+the edge, bringing down the edge,\h\h
+
+151
+00:08:52,480 --> 00:08:58,200
+putting the corner above it, realigning\h
+the cross, and we can insert this pair.
+
+152
+00:08:58,200 --> 00:09:00,640
+So now we know enough to solve F2L.
+
+153
+00:09:00,640 --> 00:09:02,080
+I'll do an example with you.
+
+154
+00:09:02,080 --> 00:09:06,680
+So looking at the top layer right now, this is\h
+the easiest case, so let's start with that one.
+
+155
+00:09:06,680 --> 00:09:08,880
+We put it above the spot where it needs to go,\h\h
+
+156
+00:09:08,880 --> 00:09:12,440
+and this is a right pair,\h
+which we can solve like that.
+
+157
+00:09:12,440 --> 00:09:14,800
+Now looking at the top layer,\h
+I see this corner right now,\h\h
+
+158
+00:09:14,800 --> 00:09:17,120
+but its matching edge is not in the top layer.
+
+159
+00:09:17,120 --> 00:09:18,360
+So let's look for it.
+
+160
+00:09:18,360 --> 00:09:19,800
+It is right here.
+
+161
+00:09:19,800 --> 00:09:22,000
+So we put the corner right here.
+
+162
+00:09:22,000 --> 00:09:26,080
+We do R U R', which takes both\h
+pieces into the top layer.
+
+163
+00:09:26,080 --> 00:09:29,920
+Now because white doesn't face up, we put the\h
+corner above the spot where it needs to go,\h\h
+
+164
+00:09:29,920 --> 00:09:33,560
+and we're going to turn the top layer\h
+once so that I can still see white.
+
+165
+00:09:33,560 --> 00:09:36,640
+And looking at the pieces we're\h
+solving, they have the same color,\h\h
+
+166
+00:09:36,640 --> 00:09:39,560
+so I know the edge needs to go next to the corner.
+
+167
+00:09:39,560 --> 00:09:45,680
+So let's hide it, then we can move the edge\h
+next to the corner, bring the corner back,\h\h
+
+168
+00:09:45,680 --> 00:09:49,240
+which creates a pair, so let's insert the pair.
+
+169
+00:09:49,240 --> 00:09:52,880
+Looking at the top layer right\h
+now, I see these two pieces,\h\h
+
+170
+00:09:52,880 --> 00:09:59,160
+and we're pretty lucky because this is already\h
+a righty insert, which we can do just like that.
+
+171
+00:09:59,160 --> 00:10:03,440
+Okay, so the last case: we have the\h
+edge right here, corner right here.
+
+172
+00:10:03,440 --> 00:10:07,360
+The edge needs to be on the left,\h
+so I can take it out R U R'.
+
+173
+00:10:08,240 --> 00:10:13,360
+This time white faces up, so we\h
+align the edge to the correct center,\h\h
+
+174
+00:10:13,360 --> 00:10:16,680
+turn it away from where it needs\h
+to go, or bring up the slot.
+
+175
+00:10:16,680 --> 00:10:20,560
+Then we can put the corner\h
+above it, realign the cross,\h\h
+
+176
+00:10:20,560 --> 00:10:24,360
+which creates the left pair,\h
+and we can insert it like that.
+
+177
+00:10:24,360 --> 00:10:30,120
+If you understood this and you can do this,\h
+congrats dude, cuz you're now a speedcuber.
+
+178
+00:10:30,120 --> 00:10:34,080
+If you need more help, check this\h
+video where I do three F2L examples.
+
+179
+00:10:34,080 --> 00:10:37,640
+Just be patient, take your time,\h
+and try to understand what you do.
+
+180
+00:10:37,640 --> 00:10:41,160
+And if you're done with F2L, check one of\h
+these videos, and also don't forget to go to\h\h
+
+181
+00:10:41,160 --> 00:10:45,080
+thecubicle.com and use discount code "CUBEHEAD"\h
+for a HUUUUUUUUGGGGGGGEEEEEEEEE discount.
+

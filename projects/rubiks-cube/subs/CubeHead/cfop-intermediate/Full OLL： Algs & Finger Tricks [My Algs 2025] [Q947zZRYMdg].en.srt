@@ -1,0 +1,4725 @@
+1
+00:00:00,040 --> 00:00:02,470
+ 
+o is the third step of the ca fop method
+
+2
+00:00:02,470 --> 00:00:02,480
+o is the third step of the ca fop method
+ 
+
+3
+00:00:02,480 --> 00:00:05,550
+o is the third step of the ca fop method
+and has a whopping 57 cases but don't be
+
+4
+00:00:05,550 --> 00:00:05,560
+and has a whopping 57 cases but don't be
+ 
+
+5
+00:00:05,560 --> 00:00:07,269
+and has a whopping 57 cases but don't be
+overwhelmed because in this video I'll
+
+6
+00:00:07,269 --> 00:00:07,279
+overwhelmed because in this video I'll
+ 
+
+7
+00:00:07,279 --> 00:00:09,509
+overwhelmed because in this video I'll
+categorize them in an easy tolearn way
+
+8
+00:00:09,509 --> 00:00:09,519
+categorize them in an easy tolearn way
+ 
+
+9
+00:00:09,519 --> 00:00:11,350
+categorize them in an easy tolearn way
+and show the algorithms which I believe
+
+10
+00:00:11,350 --> 00:00:11,360
+and show the algorithms which I believe
+ 
+
+11
+00:00:11,360 --> 00:00:13,070
+and show the algorithms which I believe
+everyone should know before learning
+
+12
+00:00:13,070 --> 00:00:13,080
+everyone should know before learning
+ 
+
+13
+00:00:13,080 --> 00:00:15,430
+everyone should know before learning
+this make sure you know beginner o if
+
+14
+00:00:15,430 --> 00:00:15,440
+this make sure you know beginner o if
+ 
+
+15
+00:00:15,440 --> 00:00:17,070
+this make sure you know beginner o if
+you have any more questions please check
+
+16
+00:00:17,070 --> 00:00:17,080
+you have any more questions please check
+ 
+
+17
+00:00:17,080 --> 00:00:18,790
+you have any more questions please check
+the pinned comment let's start with the
+
+18
+00:00:18,790 --> 00:00:18,800
+the pinned comment let's start with the
+ 
+
+19
+00:00:18,800 --> 00:00:21,870
+the pinned comment let's start with the
+7 o spr the cross is already
+
+20
+00:00:21,870 --> 00:00:21,880
+7 o spr the cross is already
+ 
+
+21
+00:00:21,880 --> 00:00:24,150
+7 o spr the cross is already
+solved starting with the soon we have
+
+22
+00:00:24,150 --> 00:00:24,160
+solved starting with the soon we have
+ 
+
+23
+00:00:24,160 --> 00:00:25,830
+solved starting with the soon we have
+this little fish shape and this yellow
+
+24
+00:00:25,830 --> 00:00:25,840
+this little fish shape and this yellow
+ 
+
+25
+00:00:25,840 --> 00:00:27,910
+this little fish shape and this yellow
+sticker faces you there's two ways to
+
+26
+00:00:27,910 --> 00:00:27,920
+sticker faces you there's two ways to
+ 
+
+27
+00:00:27,920 --> 00:00:30,749
+sticker faces you there's two ways to
+execute it you can start by doing r
+
+28
+00:00:30,749 --> 00:00:30,759
+execute it you can start by doing r
+ 
+
+29
+00:00:30,759 --> 00:00:32,950
+execute it you can start by doing r
+pinch and the next you move with your
+
+30
+00:00:32,950 --> 00:00:32,960
+pinch and the next you move with your
+ 
+
+31
+00:00:32,960 --> 00:00:35,030
+pinch and the next you move with your
+middle finger but the way that I prefer
+
+32
+00:00:35,030 --> 00:00:35,040
+middle finger but the way that I prefer
+ 
+
+33
+00:00:35,040 --> 00:00:37,549
+middle finger but the way that I prefer
+to do it is starting from home grip are
+
+34
+00:00:37,549 --> 00:00:37,559
+to do it is starting from home grip are
+ 
+
+35
+00:00:37,559 --> 00:00:41,229
+to do it is starting from home grip are
+push R Prime U and then reinserting the
+
+36
+00:00:41,229 --> 00:00:41,239
+push R Prime U and then reinserting the
+ 
+
+37
+00:00:41,239 --> 00:00:44,029
+push R Prime U and then reinserting the
+pair with a double
+
+38
+00:00:44,029 --> 00:00:44,039
+pair with a double
+ 
+
+39
+00:00:44,039 --> 00:00:46,430
+pair with a double
+flick then we have the anti soon the way
+
+40
+00:00:46,430 --> 00:00:46,440
+flick then we have the anti soon the way
+ 
+
+41
+00:00:46,440 --> 00:00:48,350
+flick then we have the anti soon the way
+to recognize it is if the fish faces
+
+42
+00:00:48,350 --> 00:00:48,360
+to recognize it is if the fish faces
+ 
+
+43
+00:00:48,360 --> 00:00:50,310
+to recognize it is if the fish faces
+that direction this yellow sticker faces
+
+44
+00:00:50,310 --> 00:00:50,320
+that direction this yellow sticker faces
+ 
+
+45
+00:00:50,320 --> 00:00:52,069
+that direction this yellow sticker faces
+you or from this angle this yellow
+
+46
+00:00:52,069 --> 00:00:52,079
+you or from this angle this yellow
+ 
+
+47
+00:00:52,079 --> 00:00:53,990
+you or from this angle this yellow
+sticker doesn't face you starting from
+
+48
+00:00:53,990 --> 00:00:54,000
+sticker doesn't face you starting from
+ 
+
+49
+00:00:54,000 --> 00:00:57,470
+sticker doesn't face you starting from
+home grip R double flick RP Prime now
+
+50
+00:00:57,470 --> 00:00:57,480
+home grip R double flick RP Prime now
+ 
+
+51
+00:00:57,480 --> 00:00:59,990
+home grip R double flick RP Prime now
+you can do U prime using this finger or
+
+52
+00:00:59,990 --> 00:01:00,000
+you can do U prime using this finger or
+ 
+
+53
+00:01:00,000 --> 00:01:01,670
+you can do U prime using this finger or
+if you want to avoid overworking you can
+
+54
+00:01:01,670 --> 00:01:01,680
+if you want to avoid overworking you can
+ 
+
+55
+00:01:01,680 --> 00:01:03,750
+if you want to avoid overworking you can
+push with the right hand and then
+
+56
+00:01:03,750 --> 00:01:03,760
+push with the right hand and then
+ 
+
+57
+00:01:03,760 --> 00:01:06,030
+push with the right hand and then
+inserting the
+
+58
+00:01:06,030 --> 00:01:06,040
+inserting the
+ 
+
+59
+00:01:06,040 --> 00:01:08,190
+inserting the
+pair for this cross case we have
+
+60
+00:01:08,190 --> 00:01:08,200
+pair for this cross case we have
+ 
+
+61
+00:01:08,200 --> 00:01:10,350
+pair for this cross case we have
+headlights to the left and to the right
+
+62
+00:01:10,350 --> 00:01:10,360
+headlights to the left and to the right
+ 
+
+63
+00:01:10,360 --> 00:01:11,910
+headlights to the left and to the right
+you can start in the same way as we
+
+64
+00:01:11,910 --> 00:01:11,920
+you can start in the same way as we
+ 
+
+65
+00:01:11,920 --> 00:01:14,749
+you can start in the same way as we
+would do soon but then right here we're
+
+66
+00:01:14,749 --> 00:01:14,759
+would do soon but then right here we're
+ 
+
+67
+00:01:14,759 --> 00:01:17,149
+would do soon but then right here we're
+like over inserting the pair no we're
+
+68
+00:01:17,149 --> 00:01:17,159
+like over inserting the pair no we're
+ 
+
+69
+00:01:17,159 --> 00:01:19,469
+like over inserting the pair no we're
+not and then we're inserting the pair
+
+70
+00:01:19,469 --> 00:01:19,479
+not and then we're inserting the pair
+ 
+
+71
+00:01:19,479 --> 00:01:22,310
+not and then we're inserting the pair
+using a double
+
+72
+00:01:22,310 --> 00:01:22,320
+
+ 
+
+73
+00:01:22,320 --> 00:01:24,749
+ 
+flick for this cross we have headlights
+
+74
+00:01:24,749 --> 00:01:24,759
+flick for this cross we have headlights
+ 
+
+75
+00:01:24,759 --> 00:01:26,469
+flick for this cross we have headlights
+to the left but to the right these two
+
+76
+00:01:26,469 --> 00:01:26,479
+to the left but to the right these two
+ 
+
+77
+00:01:26,479 --> 00:01:28,109
+to the left but to the right these two
+yellow stickers face outwards you want
+
+78
+00:01:28,109 --> 00:01:28,119
+yellow stickers face outwards you want
+ 
+
+79
+00:01:28,119 --> 00:01:29,950
+yellow stickers face outwards you want
+to hold these to the right important for
+
+80
+00:01:29,950 --> 00:01:29,960
+to hold these to the right important for
+ 
+
+81
+00:01:29,960 --> 00:01:31,830
+to hold these to the right important for
+for this algorithm is Never Letting Go
+
+82
+00:01:31,830 --> 00:01:31,840
+for this algorithm is Never Letting Go
+ 
+
+83
+00:01:31,840 --> 00:01:33,270
+for this algorithm is Never Letting Go
+of this side and double flicking with
+
+84
+00:01:33,270 --> 00:01:33,280
+of this side and double flicking with
+ 
+
+85
+00:01:33,280 --> 00:01:34,789
+of this side and double flicking with
+the left hand and starting from home
+
+86
+00:01:34,789 --> 00:01:34,799
+the left hand and starting from home
+ 
+
+87
+00:01:34,799 --> 00:01:41,270
+the left hand and starting from home
+grip you do R U2 R2 U Prime R2 inserting
+
+88
+00:01:41,270 --> 00:01:41,280
+grip you do R U2 R2 U Prime R2 inserting
+ 
+
+89
+00:01:41,280 --> 00:01:45,830
+grip you do R U2 R2 U Prime R2 inserting
+this pair R2 inserting the other
+
+90
+00:01:45,830 --> 00:01:45,840
+this pair R2 inserting the other
+ 
+
+91
+00:01:45,840 --> 00:01:48,350
+this pair R2 inserting the other
+pair then we have this guide shape right
+
+92
+00:01:48,350 --> 00:01:48,360
+pair then we have this guide shape right
+ 
+
+93
+00:01:48,360 --> 00:01:49,870
+pair then we have this guide shape right
+here with these two yellow stickers
+
+94
+00:01:49,870 --> 00:01:49,880
+here with these two yellow stickers
+ 
+
+95
+00:01:49,880 --> 00:01:51,590
+here with these two yellow stickers
+facing that way so you cannot see them
+
+96
+00:01:51,590 --> 00:01:51,600
+facing that way so you cannot see them
+ 
+
+97
+00:01:51,600 --> 00:01:53,510
+facing that way so you cannot see them
+from this side starting with a regrip
+
+98
+00:01:53,510 --> 00:01:53,520
+from this side starting with a regrip
+ 
+
+99
+00:01:53,520 --> 00:01:59,950
+from this side starting with a regrip
+thumb on top R to push
+
+100
+00:01:59,950 --> 00:01:59,960
+
+ 
+
+101
+00:01:59,960 --> 00:02:03,870
+ 
+D and then inserting the
+
+102
+00:02:03,870 --> 00:02:03,880
+D and then inserting the
+ 
+
+103
+00:02:03,880 --> 00:02:06,389
+D and then inserting the
+pair for this o we have a big block
+
+104
+00:02:06,389 --> 00:02:06,399
+pair for this o we have a big block
+ 
+
+105
+00:02:06,399 --> 00:02:08,229
+pair for this o we have a big block
+right here and these two yellow stickers
+
+106
+00:02:08,229 --> 00:02:08,239
+right here and these two yellow stickers
+ 
+
+107
+00:02:08,239 --> 00:02:10,550
+right here and these two yellow stickers
+face outdoor so kind of like a chameleon
+
+108
+00:02:10,550 --> 00:02:10,560
+face outdoor so kind of like a chameleon
+ 
+
+109
+00:02:10,560 --> 00:02:11,990
+face outdoor so kind of like a chameleon
+you know for this one we're going to
+
+110
+00:02:11,990 --> 00:02:12,000
+you know for this one we're going to
+ 
+
+111
+00:02:12,000 --> 00:02:17,470
+you know for this one we're going to
+start with a regrip r u r d r Prime U
+
+112
+00:02:17,470 --> 00:02:17,480
+start with a regrip r u r d r Prime U
+ 
+
+113
+00:02:17,480 --> 00:02:22,070
+start with a regrip r u r d r Prime U
+Prime R push and going
+
+114
+00:02:22,070 --> 00:02:22,080
+Prime R push and going
+ 
+
+115
+00:02:22,080 --> 00:02:24,550
+Prime R push and going
+back for this one we also have a block
+
+116
+00:02:24,550 --> 00:02:24,560
+back for this one we also have a block
+ 
+
+117
+00:02:24,560 --> 00:02:25,710
+back for this one we also have a block
+right here but this time we have
+
+118
+00:02:25,710 --> 00:02:25,720
+right here but this time we have
+ 
+
+119
+00:02:25,720 --> 00:02:27,670
+right here but this time we have
+headlights facing you we want to start
+
+120
+00:02:27,670 --> 00:02:27,680
+headlights facing you we want to start
+ 
+
+121
+00:02:27,680 --> 00:02:29,869
+headlights facing you we want to start
+with a rolling R2 so we can start from
+
+122
+00:02:29,869 --> 00:02:29,879
+with a rolling R2 so we can start from
+ 
+
+123
+00:02:29,879 --> 00:02:35,470
+with a rolling R2 so we can start from
+from home grip D holding this finger in
+
+124
+00:02:35,470 --> 00:02:35,480
+
+ 
+
+125
+00:02:35,480 --> 00:02:39,229
+ 
+place push and re inserting the
+
+126
+00:02:39,229 --> 00:02:39,239
+place push and re inserting the
+ 
+
+127
+00:02:39,239 --> 00:02:43,149
+place push and re inserting the
+pair next up we have two simple
+
+128
+00:02:43,149 --> 00:02:43,159
+pair next up we have two simple
+ 
+
+129
+00:02:43,159 --> 00:02:46,110
+pair next up we have two simple
+t-shapes for this one we have a bar here
+
+130
+00:02:46,110 --> 00:02:46,120
+t-shapes for this one we have a bar here
+ 
+
+131
+00:02:46,120 --> 00:02:48,270
+t-shapes for this one we have a bar here
+and here we simply want to do sexy move
+
+132
+00:02:48,270 --> 00:02:48,280
+and here we simply want to do sexy move
+ 
+
+133
+00:02:48,280 --> 00:02:50,309
+and here we simply want to do sexy move
+but starting with a pinch grip and then
+
+134
+00:02:50,309 --> 00:02:50,319
+but starting with a pinch grip and then
+ 
+
+135
+00:02:50,319 --> 00:02:52,949
+but starting with a pinch grip and then
+sleding in this pair ideally you want to
+
+136
+00:02:52,949 --> 00:02:52,959
+sleding in this pair ideally you want to
+ 
+
+137
+00:02:52,959 --> 00:02:55,670
+sleding in this pair ideally you want to
+use your left index for the fpre which
+
+138
+00:02:55,670 --> 00:02:55,680
+use your left index for the fpre which
+ 
+
+139
+00:02:55,680 --> 00:02:57,589
+use your left index for the fpre which
+is a bit more difficult but it is faster
+
+140
+00:02:57,589 --> 00:02:57,599
+is a bit more difficult but it is faster
+ 
+
+141
+00:02:57,599 --> 00:03:01,790
+is a bit more difficult but it is faster
+than doing fime with your thumb
+
+142
+00:03:01,790 --> 00:03:01,800
+than doing fime with your thumb
+ 
+
+143
+00:03:01,800 --> 00:03:03,789
+than doing fime with your thumb
+same te but this time we don't have bars
+
+144
+00:03:03,789 --> 00:03:03,799
+same te but this time we don't have bars
+ 
+
+145
+00:03:03,799 --> 00:03:05,750
+same te but this time we don't have bars
+right here but we have two headlights
+
+146
+00:03:05,750 --> 00:03:05,760
+right here but we have two headlights
+ 
+
+147
+00:03:05,760 --> 00:03:10,830
+right here but we have two headlights
+really simple regrip F sexy move F Prime
+
+148
+00:03:10,830 --> 00:03:10,840
+really simple regrip F sexy move F Prime
+ 
+
+149
+00:03:10,840 --> 00:03:13,630
+really simple regrip F sexy move F Prime
+with your thumb next up to block
+
+150
+00:03:13,630 --> 00:03:13,640
+with your thumb next up to block
+ 
+
+151
+00:03:13,640 --> 00:03:15,910
+with your thumb next up to block
+shapes for block number one we have the
+
+152
+00:03:15,910 --> 00:03:15,920
+shapes for block number one we have the
+ 
+
+153
+00:03:15,920 --> 00:03:18,190
+shapes for block number one we have the
+yellow sticker to the left of it we hold
+
+154
+00:03:18,190 --> 00:03:18,200
+yellow sticker to the left of it we hold
+ 
+
+155
+00:03:18,200 --> 00:03:19,830
+yellow sticker to the left of it we hold
+this block in the back and we're simply
+
+156
+00:03:19,830 --> 00:03:19,840
+this block in the back and we're simply
+ 
+
+157
+00:03:19,840 --> 00:03:21,910
+this block in the back and we're simply
+going to do a fat anti soon meaning that
+
+158
+00:03:21,910 --> 00:03:21,920
+going to do a fat anti soon meaning that
+ 
+
+159
+00:03:21,920 --> 00:03:25,229
+going to do a fat anti soon meaning that
+we're starting with a white r
+
+160
+00:03:25,229 --> 00:03:25,239
+we're starting with a white r
+ 
+
+161
+00:03:25,239 --> 00:03:28,710
+we're starting with a white r
+U2 R Prime you can once again push this
+
+162
+00:03:28,710 --> 00:03:28,720
+U2 R Prime you can once again push this
+ 
+
+163
+00:03:28,720 --> 00:03:31,110
+U2 R Prime you can once again push this
+U prime or just simply using your left
+
+164
+00:03:31,110 --> 00:03:31,120
+U prime or just simply using your left
+ 
+
+165
+00:03:31,120 --> 00:03:36,390
+U prime or just simply using your left
+hand r u Prime and then white RP Prime
+
+166
+00:03:36,390 --> 00:03:36,400
+hand r u Prime and then white RP Prime
+ 
+
+167
+00:03:36,400 --> 00:03:38,110
+hand r u Prime and then white RP Prime
+now for this one I think it is fine to
+
+168
+00:03:38,110 --> 00:03:38,120
+now for this one I think it is fine to
+ 
+
+169
+00:03:38,120 --> 00:03:39,710
+now for this one I think it is fine to
+actually start with a re grip because
+
+170
+00:03:39,710 --> 00:03:39,720
+actually start with a re grip because
+ 
+
+171
+00:03:39,720 --> 00:03:41,509
+actually start with a re grip because
+now you have a stronger grip over the
+
+172
+00:03:41,509 --> 00:03:41,519
+now you have a stronger grip over the
+ 
+
+173
+00:03:41,519 --> 00:03:44,110
+now you have a stronger grip over the
+cube and it's easier to finger trick the
+
+174
+00:03:44,110 --> 00:03:44,120
+cube and it's easier to finger trick the
+ 
+
+175
+00:03:44,120 --> 00:03:45,990
+cube and it's easier to finger trick the
+rest of
+
+176
+00:03:45,990 --> 00:03:46,000
+rest of
+ 
+
+177
+00:03:46,000 --> 00:03:48,070
+rest of
+it for the other block we don't have the
+
+178
+00:03:48,070 --> 00:03:48,080
+it for the other block we don't have the
+ 
+
+179
+00:03:48,080 --> 00:03:50,270
+it for the other block we don't have the
+yellow sticker here but here and it is
+
+180
+00:03:50,270 --> 00:03:50,280
+yellow sticker here but here and it is
+ 
+
+181
+00:03:50,280 --> 00:03:52,069
+yellow sticker here but here and it is
+simply the same algorithm but every move
+
+182
+00:03:52,069 --> 00:03:52,079
+simply the same algorithm but every move
+ 
+
+183
+00:03:52,079 --> 00:03:54,509
+simply the same algorithm but every move
+in a different direction starting with a
+
+184
+00:03:54,509 --> 00:03:54,519
+in a different direction starting with a
+ 
+
+185
+00:03:54,519 --> 00:04:01,069
+in a different direction starting with a
+fat R Prime U2 r u r Prime drag while
+
+186
+00:04:01,069 --> 00:04:01,079
+fat R Prime U2 r u r Prime drag while
+ 
+
+187
+00:04:01,079 --> 00:04:03,869
+fat R Prime U2 r u r Prime drag while
+holding this block and bringing it back
+
+188
+00:04:03,869 --> 00:04:03,879
+holding this block and bringing it back
+ 
+
+189
+00:04:03,879 --> 00:04:05,710
+holding this block and bringing it back
+now two cases where we're only solving
+
+190
+00:04:05,710 --> 00:04:05,720
+now two cases where we're only solving
+ 
+
+191
+00:04:05,720 --> 00:04:07,229
+now two cases where we're only solving
+two
+
+192
+00:04:07,229 --> 00:04:07,239
+two
+ 
+
+193
+00:04:07,239 --> 00:04:09,350
+two
+edges for this one we have this fish
+
+194
+00:04:09,350 --> 00:04:09,360
+edges for this one we have this fish
+ 
+
+195
+00:04:09,360 --> 00:04:10,910
+edges for this one we have this fish
+shap pointing to the left we want to
+
+196
+00:04:10,910 --> 00:04:10,920
+shap pointing to the left we want to
+ 
+
+197
+00:04:10,920 --> 00:04:12,429
+shap pointing to the left we want to
+start with a sexy move starting with a
+
+198
+00:04:12,429 --> 00:04:12,439
+start with a sexy move starting with a
+ 
+
+199
+00:04:12,439 --> 00:04:15,349
+start with a sexy move starting with a
+wide arm move from Pinch
+
+200
+00:04:15,349 --> 00:04:15,359
+wide arm move from Pinch
+ 
+
+201
+00:04:15,359 --> 00:04:18,189
+wide arm move from Pinch
+grip to do this m move it is easiest to
+
+202
+00:04:18,189 --> 00:04:18,199
+grip to do this m move it is easiest to
+ 
+
+203
+00:04:18,199 --> 00:04:21,909
+grip to do this m move it is easiest to
+just do white r Prime R and then
+
+204
+00:04:21,909 --> 00:04:21,919
+just do white r Prime R and then
+ 
+
+205
+00:04:21,919 --> 00:04:24,469
+just do white r Prime R and then
+inserting the
+
+206
+00:04:24,469 --> 00:04:24,479
+inserting the
+ 
+
+207
+00:04:24,479 --> 00:04:26,909
+inserting the
+pair really similar algorithm this time
+
+208
+00:04:26,909 --> 00:04:26,919
+pair really similar algorithm this time
+ 
+
+209
+00:04:26,919 --> 00:04:29,550
+pair really similar algorithm this time
+we're just starting with a sexy move now
+
+210
+00:04:29,550 --> 00:04:29,560
+we're just starting with a sexy move now
+ 
+
+211
+00:04:29,560 --> 00:04:31,590
+we're just starting with a sexy move now
+to to do the M Prime Some people prefer
+
+212
+00:04:31,590 --> 00:04:31,600
+to to do the M Prime Some people prefer
+ 
+
+213
+00:04:31,600 --> 00:04:34,230
+to to do the M Prime Some people prefer
+to do this right here but I once again
+
+214
+00:04:34,230 --> 00:04:34,240
+to do this right here but I once again
+ 
+
+215
+00:04:34,240 --> 00:04:38,510
+to do this right here but I once again
+do RP Prime white r and then
+
+216
+00:04:38,510 --> 00:04:38,520
+do RP Prime white r and then
+ 
+
+217
+00:04:38,520 --> 00:04:41,029
+do RP Prime white r and then
+inserting the block now we have six
+
+218
+00:04:41,029 --> 00:04:41,039
+inserting the block now we have six
+ 
+
+219
+00:04:41,039 --> 00:04:43,629
+inserting the block now we have six
+lightning shaped
+
+220
+00:04:43,629 --> 00:04:43,639
+lightning shaped
+ 
+
+221
+00:04:43,639 --> 00:04:45,990
+lightning shaped
+OLS for the first one we have lightning
+
+222
+00:04:45,990 --> 00:04:46,000
+OLS for the first one we have lightning
+ 
+
+223
+00:04:46,000 --> 00:04:48,469
+OLS for the first one we have lightning
+to the left and a bar right here this is
+
+224
+00:04:48,469 --> 00:04:48,479
+to the left and a bar right here this is
+ 
+
+225
+00:04:48,479 --> 00:04:50,029
+to the left and a bar right here this is
+simply a fat soon so we're starting with
+
+226
+00:04:50,029 --> 00:04:50,039
+simply a fat soon so we're starting with
+ 
+
+227
+00:04:50,039 --> 00:04:56,590
+simply a fat soon so we're starting with
+a white r push R Prime u r U2 and ending
+
+228
+00:04:56,590 --> 00:04:56,600
+a white r push R Prime u r U2 and ending
+ 
+
+229
+00:04:56,600 --> 00:05:00,230
+a white r push R Prime u r U2 and ending
+with a white r Prime
+
+230
+00:05:00,230 --> 00:05:00,240
+with a white r Prime
+ 
+
+231
+00:05:00,240 --> 00:05:02,029
+with a white r Prime
+now we have the same case but mirrored
+
+232
+00:05:02,029 --> 00:05:02,039
+now we have the same case but mirrored
+ 
+
+233
+00:05:02,039 --> 00:05:04,270
+now we have the same case but mirrored
+so the block is right here the algorithm
+
+234
+00:05:04,270 --> 00:05:04,280
+so the block is right here the algorithm
+ 
+
+235
+00:05:04,280 --> 00:05:06,390
+so the block is right here the algorithm
+is simply the Lefty version but written
+
+236
+00:05:06,390 --> 00:05:06,400
+is simply the Lefty version but written
+ 
+
+237
+00:05:06,400 --> 00:05:07,870
+is simply the Lefty version but written
+down in a way that it is easier to
+
+238
+00:05:07,870 --> 00:05:07,880
+down in a way that it is easier to
+ 
+
+239
+00:05:07,880 --> 00:05:11,029
+down in a way that it is easier to
+finger trick so starting with RP Prime
+
+240
+00:05:11,029 --> 00:05:11,039
+finger trick so starting with RP Prime
+ 
+
+241
+00:05:11,039 --> 00:05:18,350
+finger trick so starting with RP Prime
+push white r u Prime RP Prime F2
+
+242
+00:05:18,350 --> 00:05:18,360
+push white r u Prime RP Prime F2
+ 
+
+243
+00:05:18,360 --> 00:05:20,550
+push white r u Prime RP Prime F2
+R next up we have the same looking
+
+244
+00:05:20,550 --> 00:05:20,560
+R next up we have the same looking
+ 
+
+245
+00:05:20,560 --> 00:05:21,990
+R next up we have the same looking
+lightning shade but this time we don't
+
+246
+00:05:21,990 --> 00:05:22,000
+lightning shade but this time we don't
+ 
+
+247
+00:05:22,000 --> 00:05:23,590
+lightning shade but this time we don't
+have a bar right here or the way to
+
+248
+00:05:23,590 --> 00:05:23,600
+have a bar right here or the way to
+ 
+
+249
+00:05:23,600 --> 00:05:25,350
+have a bar right here or the way to
+recognize this when facing the lightning
+
+250
+00:05:25,350 --> 00:05:25,360
+recognize this when facing the lightning
+ 
+
+251
+00:05:25,360 --> 00:05:28,230
+recognize this when facing the lightning
+this yellow sticker faces you a white r
+
+252
+00:05:28,230 --> 00:05:28,240
+this yellow sticker faces you a white r
+ 
+
+253
+00:05:28,240 --> 00:05:32,270
+this yellow sticker faces you a white r
+Prime r and just cancelling into a
+
+254
+00:05:32,270 --> 00:05:32,280
+Prime r and just cancelling into a
+ 
+
+255
+00:05:32,280 --> 00:05:36,230
+Prime r and just cancelling into a
+normal soon so push here inserting the
+
+256
+00:05:36,230 --> 00:05:36,240
+normal soon so push here inserting the
+ 
+
+257
+00:05:36,240 --> 00:05:39,390
+normal soon so push here inserting the
+pair and right now we just want to do U
+
+258
+00:05:39,390 --> 00:05:39,400
+pair and right now we just want to do U
+ 
+
+259
+00:05:39,400 --> 00:05:43,629
+pair and right now we just want to do U
+and M prime using your right hand like
+
+260
+00:05:43,629 --> 00:05:43,639
+and M prime using your right hand like
+ 
+
+261
+00:05:43,639 --> 00:05:45,870
+and M prime using your right hand like
+that now we have the mirrored version
+
+262
+00:05:45,870 --> 00:05:45,880
+that now we have the mirrored version
+ 
+
+263
+00:05:45,880 --> 00:05:47,469
+that now we have the mirrored version
+once again we don't have a block right
+
+264
+00:05:47,469 --> 00:05:47,479
+once again we don't have a block right
+ 
+
+265
+00:05:47,479 --> 00:05:49,029
+once again we don't have a block right
+here we want to hold this lightning in
+
+266
+00:05:49,029 --> 00:05:49,039
+here we want to hold this lightning in
+ 
+
+267
+00:05:49,039 --> 00:05:52,629
+here we want to hold this lightning in
+the back starting with a white r move R2
+
+268
+00:05:52,629 --> 00:05:52,639
+the back starting with a white r move R2
+ 
+
+269
+00:05:52,639 --> 00:05:55,629
+the back starting with a white r move R2
+canceling into the anti soon but during
+
+270
+00:05:55,629 --> 00:05:55,639
+canceling into the anti soon but during
+ 
+
+271
+00:05:55,639 --> 00:05:58,270
+canceling into the anti soon but during
+this U Prime I regrip with my thumb on
+
+272
+00:05:58,270 --> 00:05:58,280
+this U Prime I regrip with my thumb on
+ 
+
+273
+00:05:58,280 --> 00:06:00,749
+this U Prime I regrip with my thumb on
+top
+
+274
+00:06:00,749 --> 00:06:00,759
+top
+ 
+
+275
+00:06:00,759 --> 00:06:02,909
+top
+and now for the last two moves I do U
+
+276
+00:06:02,909 --> 00:06:02,919
+and now for the last two moves I do U
+ 
+
+277
+00:06:02,919 --> 00:06:05,550
+and now for the last two moves I do U
+Prime and this m move might seem really
+
+278
+00:06:05,550 --> 00:06:05,560
+Prime and this m move might seem really
+ 
+
+279
+00:06:05,560 --> 00:06:07,029
+Prime and this m move might seem really
+difficult but our thumb right now is in
+
+280
+00:06:07,029 --> 00:06:07,039
+difficult but our thumb right now is in
+ 
+
+281
+00:06:07,039 --> 00:06:10,150
+difficult but our thumb right now is in
+a position to just do
+
+282
+00:06:10,150 --> 00:06:10,160
+a position to just do
+ 
+
+283
+00:06:10,160 --> 00:06:12,710
+a position to just do
+this so for number one we have a big bar
+
+284
+00:06:12,710 --> 00:06:12,720
+this so for number one we have a big bar
+ 
+
+285
+00:06:12,720 --> 00:06:15,350
+this so for number one we have a big bar
+right here no bar here and this corner
+
+286
+00:06:15,350 --> 00:06:15,360
+right here no bar here and this corner
+ 
+
+287
+00:06:15,360 --> 00:06:17,309
+right here no bar here and this corner
+is on the right it is basically just a
+
+288
+00:06:17,309 --> 00:06:17,319
+is on the right it is basically just a
+ 
+
+289
+00:06:17,319 --> 00:06:19,150
+is on the right it is basically just a
+hatch and an inverse sexy but we're
+
+290
+00:06:19,150 --> 00:06:19,160
+hatch and an inverse sexy but we're
+ 
+
+291
+00:06:19,160 --> 00:06:20,710
+hatch and an inverse sexy but we're
+going to execute it in this way starting
+
+292
+00:06:20,710 --> 00:06:20,720
+going to execute it in this way starting
+ 
+
+293
+00:06:20,720 --> 00:06:23,909
+going to execute it in this way starting
+with a fat f move so with a pinch
+
+294
+00:06:23,909 --> 00:06:23,919
+with a fat f move so with a pinch
+ 
+
+295
+00:06:23,919 --> 00:06:29,029
+with a fat f move so with a pinch
+move like this F Prime R then simply
+
+296
+00:06:29,029 --> 00:06:29,039
+move like this F Prime R then simply
+ 
+
+297
+00:06:29,039 --> 00:06:31,510
+move like this F Prime R then simply
+inserting the pair and S Prime with our
+
+298
+00:06:31,510 --> 00:06:31,520
+inserting the pair and S Prime with our
+ 
+
+299
+00:06:31,520 --> 00:06:33,710
+inserting the pair and S Prime with our
+left
+
+300
+00:06:33,710 --> 00:06:33,720
+left
+ 
+
+301
+00:06:33,720 --> 00:06:36,150
+left
+hand now the same case but this time the
+
+302
+00:06:36,150 --> 00:06:36,160
+hand now the same case but this time the
+ 
+
+303
+00:06:36,160 --> 00:06:38,350
+hand now the same case but this time the
+corner is on the left facing the bar
+
+304
+00:06:38,350 --> 00:06:38,360
+corner is on the left facing the bar
+ 
+
+305
+00:06:38,360 --> 00:06:39,909
+corner is on the left facing the bar
+we're going to start with a white
+
+306
+00:06:39,909 --> 00:06:39,919
+we're going to start with a white
+ 
+
+307
+00:06:39,919 --> 00:06:43,350
+we're going to start with a white
+f-prime pinch basically a sexy move but
+
+308
+00:06:43,350 --> 00:06:43,360
+f-prime pinch basically a sexy move but
+ 
+
+309
+00:06:43,360 --> 00:06:48,510
+f-prime pinch basically a sexy move but
+white r move so r u r Prime U Prime
+
+310
+00:06:48,510 --> 00:06:48,520
+white r move so r u r Prime U Prime
+ 
+
+311
+00:06:48,520 --> 00:06:53,070
+white r move so r u r Prime U Prime
+white r f r and s with the right hand
+
+312
+00:06:53,070 --> 00:06:53,080
+white r f r and s with the right hand
+ 
+
+313
+00:06:53,080 --> 00:06:55,390
+white r f r and s with the right hand
+now we have four b-shaped
+
+314
+00:06:55,390 --> 00:06:55,400
+now we have four b-shaped
+ 
+
+315
+00:06:55,400 --> 00:06:57,589
+now we have four b-shaped
+olls we're starting with the mirrored
+
+316
+00:06:57,589 --> 00:06:57,599
+olls we're starting with the mirrored
+ 
+
+317
+00:06:57,599 --> 00:07:00,309
+olls we're starting with the mirrored
+b-shape to the left we have a bar right
+
+318
+00:07:00,309 --> 00:07:00,319
+b-shape to the left we have a bar right
+ 
+
+319
+00:07:00,319 --> 00:07:03,350
+b-shape to the left we have a bar right
+here we're simply going to do F inverse
+
+320
+00:07:03,350 --> 00:07:03,360
+here we're simply going to do F inverse
+ 
+
+321
+00:07:03,360 --> 00:07:05,670
+here we're simply going to do F inverse
+sexy F
+
+322
+00:07:05,670 --> 00:07:05,680
+sexy F
+ 
+
+323
+00:07:05,680 --> 00:07:07,830
+sexy F
+Prime now it is such an easy case that
+
+324
+00:07:07,830 --> 00:07:07,840
+Prime now it is such an easy case that
+ 
+
+325
+00:07:07,840 --> 00:07:09,230
+Prime now it is such an easy case that
+you should also know it from this side
+
+326
+00:07:09,230 --> 00:07:09,240
+you should also know it from this side
+ 
+
+327
+00:07:09,240 --> 00:07:11,270
+you should also know it from this side
+we have a bar to the left we can just
+
+328
+00:07:11,270 --> 00:07:11,280
+we have a bar to the left we can just
+ 
+
+329
+00:07:11,280 --> 00:07:16,550
+we have a bar to the left we can just
+regrip white F sexy move white F
+
+330
+00:07:16,550 --> 00:07:16,560
+regrip white F sexy move white F
+ 
+
+331
+00:07:16,560 --> 00:07:18,950
+regrip white F sexy move white F
+Prime so for the mirror case this time
+
+332
+00:07:18,950 --> 00:07:18,960
+Prime so for the mirror case this time
+ 
+
+333
+00:07:18,960 --> 00:07:21,150
+Prime so for the mirror case this time
+we actually do have a p-shaped big bar
+
+334
+00:07:21,150 --> 00:07:21,160
+we actually do have a p-shaped big bar
+ 
+
+335
+00:07:21,160 --> 00:07:22,589
+we actually do have a p-shaped big bar
+right there we actually want to do this
+
+336
+00:07:22,589 --> 00:07:22,599
+right there we actually want to do this
+ 
+
+337
+00:07:22,599 --> 00:07:26,070
+right there we actually want to do this
+with the p in the back RP Prime U Prime
+
+338
+00:07:26,070 --> 00:07:26,080
+with the p in the back RP Prime U Prime
+ 
+
+339
+00:07:26,080 --> 00:07:31,629
+with the p in the back RP Prime U Prime
+thumb fime push f
+
+340
+00:07:31,629 --> 00:07:31,639
+
+ 
+
+341
+00:07:31,639 --> 00:07:34,029
+ 
+r no bar right here but the way to
+
+342
+00:07:34,029 --> 00:07:34,039
+r no bar right here but the way to
+ 
+
+343
+00:07:34,039 --> 00:07:35,430
+r no bar right here but the way to
+recognize it from this angle is that we
+
+344
+00:07:35,430 --> 00:07:35,440
+recognize it from this angle is that we
+ 
+
+345
+00:07:35,440 --> 00:07:37,550
+recognize it from this angle is that we
+do have a bar here the easiest way to do
+
+346
+00:07:37,550 --> 00:07:37,560
+do have a bar here the easiest way to do
+ 
+
+347
+00:07:37,560 --> 00:07:39,430
+do have a bar here the easiest way to do
+the S move is starting with your right
+
+348
+00:07:39,430 --> 00:07:39,440
+the S move is starting with your right
+ 
+
+349
+00:07:39,440 --> 00:07:41,110
+the S move is starting with your right
+hand and if you're starting out I would
+
+350
+00:07:41,110 --> 00:07:41,120
+hand and if you're starting out I would
+ 
+
+351
+00:07:41,120 --> 00:07:42,830
+hand and if you're starting out I would
+advise doing that but if you want to do
+
+352
+00:07:42,830 --> 00:07:42,840
+advise doing that but if you want to do
+ 
+
+353
+00:07:42,840 --> 00:07:44,830
+advise doing that but if you want to do
+the best way you can actually push with
+
+354
+00:07:44,830 --> 00:07:44,840
+the best way you can actually push with
+ 
+
+355
+00:07:44,840 --> 00:07:46,390
+the best way you can actually push with
+your left hand this way you're not
+
+356
+00:07:46,390 --> 00:07:46,400
+your left hand this way you're not
+ 
+
+357
+00:07:46,400 --> 00:07:51,149
+your left hand this way you're not
+overworking your right hand s sexy
+
+358
+00:07:51,149 --> 00:07:51,159
+overworking your right hand s sexy
+ 
+
+359
+00:07:51,159 --> 00:07:57,749
+overworking your right hand s sexy
+move Sledge but ending with a fat
+
+360
+00:07:57,749 --> 00:07:57,759
+
+ 
+
+361
+00:07:57,759 --> 00:08:00,629
+ 
+fpre now we have a pie shape no bar
+
+362
+00:08:00,629 --> 00:08:00,639
+fpre now we have a pie shape no bar
+ 
+
+363
+00:08:00,639 --> 00:08:02,830
+fpre now we have a pie shape no bar
+right here but we have a bar right there
+
+364
+00:08:02,830 --> 00:08:02,840
+right here but we have a bar right there
+ 
+
+365
+00:08:02,840 --> 00:08:04,990
+right here but we have a bar right there
+algorithm really simple and really good
+
+366
+00:08:04,990 --> 00:08:05,000
+algorithm really simple and really good
+ 
+
+367
+00:08:05,000 --> 00:08:10,110
+algorithm really simple and really good
+RP Prime U Prime F Bush r u Prime RP
+
+368
+00:08:10,110 --> 00:08:10,120
+RP Prime U Prime F Bush r u Prime RP
+ 
+
+369
+00:08:10,120 --> 00:08:13,749
+RP Prime U Prime F Bush r u Prime RP
+Prime F Prime R next up two C- shapes
+
+370
+00:08:13,749 --> 00:08:13,759
+Prime F Prime R next up two C- shapes
+ 
+
+371
+00:08:13,759 --> 00:08:16,790
+Prime F Prime R next up two C- shapes
+one of them is really easy the other one
+
+372
+00:08:16,790 --> 00:08:16,800
+one of them is really easy the other one
+ 
+
+373
+00:08:16,800 --> 00:08:19,350
+one of them is really easy the other one
+is for the first one we have a c right
+
+374
+00:08:19,350 --> 00:08:19,360
+is for the first one we have a c right
+ 
+
+375
+00:08:19,360 --> 00:08:21,710
+is for the first one we have a c right
+here and a big bar to the right this
+
+376
+00:08:21,710 --> 00:08:21,720
+here and a big bar to the right this
+ 
+
+377
+00:08:21,720 --> 00:08:23,149
+here and a big bar to the right this
+algorithm is really easy because it has
+
+378
+00:08:23,149 --> 00:08:23,159
+algorithm is really easy because it has
+ 
+
+379
+00:08:23,159 --> 00:08:25,550
+algorithm is really easy because it has
+a sled in it and we're starting with RP
+
+380
+00:08:25,550 --> 00:08:25,560
+a sled in it and we're starting with RP
+ 
+
+381
+00:08:25,560 --> 00:08:28,550
+a sled in it and we're starting with RP
+Prime U Prime regrip during the Urie
+
+382
+00:08:28,550 --> 00:08:28,560
+Prime U Prime regrip during the Urie
+ 
+
+383
+00:08:28,560 --> 00:08:30,309
+Prime U Prime regrip during the Urie
+because if we're doing a sledge right
+
+384
+00:08:30,309 --> 00:08:30,319
+because if we're doing a sledge right
+ 
+
+385
+00:08:30,319 --> 00:08:34,310
+because if we're doing a sledge right
+now using our left index for the f-prime
+
+386
+00:08:34,310 --> 00:08:34,320
+now using our left index for the f-prime
+ 
+
+387
+00:08:34,320 --> 00:08:38,430
+now using our left index for the f-prime
+we can undo the setup moves u
+
+388
+00:08:38,430 --> 00:08:38,440
+we can undo the setup moves u
+ 
+
+389
+00:08:38,440 --> 00:08:41,070
+we can undo the setup moves u
+r now the second C shape doesn't have a
+
+390
+00:08:41,070 --> 00:08:41,080
+r now the second C shape doesn't have a
+ 
+
+391
+00:08:41,080 --> 00:08:43,110
+r now the second C shape doesn't have a
+bar right here we want to hold the C to
+
+392
+00:08:43,110 --> 00:08:43,120
+bar right here we want to hold the C to
+ 
+
+393
+00:08:43,120 --> 00:08:45,190
+bar right here we want to hold the C to
+the right this time now this is one of
+
+394
+00:08:45,190 --> 00:08:45,200
+the right this time now this is one of
+ 
+
+395
+00:08:45,200 --> 00:08:47,829
+the right this time now this is one of
+the most annoying o cases but we have a
+
+396
+00:08:47,829 --> 00:08:47,839
+the most annoying o cases but we have a
+ 
+
+397
+00:08:47,839 --> 00:08:50,110
+the most annoying o cases but we have a
+really fancy algorithm for this we're
+
+398
+00:08:50,110 --> 00:08:50,120
+really fancy algorithm for this we're
+ 
+
+399
+00:08:50,120 --> 00:08:52,430
+really fancy algorithm for this we're
+going to start in pinch grip white fpre
+
+400
+00:08:52,430 --> 00:08:52,440
+going to start in pinch grip white fpre
+ 
+
+401
+00:08:52,440 --> 00:08:54,829
+going to start in pinch grip white fpre
+now we don't let go of the cube so we're
+
+402
+00:08:54,829 --> 00:08:54,839
+now we don't let go of the cube so we're
+ 
+
+403
+00:08:54,839 --> 00:08:55,790
+now we don't let go of the cube so we're
+doing
+
+404
+00:08:55,790 --> 00:08:55,800
+doing
+ 
+
+405
+00:08:55,800 --> 00:08:59,150
+doing
+R white F prime using your thumb and
+
+406
+00:08:59,150 --> 00:08:59,160
+R white F prime using your thumb and
+ 
+
+407
+00:08:59,160 --> 00:09:02,590
+R white F prime using your thumb and
+back two fingers keep holding the cube U
+
+408
+00:09:02,590 --> 00:09:02,600
+back two fingers keep holding the cube U
+ 
+
+409
+00:09:02,600 --> 00:09:06,550
+back two fingers keep holding the cube U
+Prime R Prime U now you can kind of like
+
+410
+00:09:06,550 --> 00:09:06,560
+Prime R Prime U now you can kind of like
+ 
+
+411
+00:09:06,560 --> 00:09:10,509
+Prime R Prime U now you can kind of like
+glide into this grip r u and using your
+
+412
+00:09:10,509 --> 00:09:10,519
+glide into this grip r u and using your
+ 
+
+413
+00:09:10,519 --> 00:09:12,269
+glide into this grip r u and using your
+right or left hand whichever works best
+
+414
+00:09:12,269 --> 00:09:12,279
+right or left hand whichever works best
+ 
+
+415
+00:09:12,279 --> 00:09:15,230
+right or left hand whichever works best
+for you I use my right hand M Prime next
+
+416
+00:09:15,230 --> 00:09:15,240
+for you I use my right hand M Prime next
+ 
+
+417
+00:09:15,240 --> 00:09:17,389
+for you I use my right hand M Prime next
+up we have four fish-shaped 's but you
+
+418
+00:09:17,389 --> 00:09:17,399
+up we have four fish-shaped 's but you
+ 
+
+419
+00:09:17,399 --> 00:09:19,069
+up we have four fish-shaped 's but you
+have to be creative to actually see the
+
+420
+00:09:19,069 --> 00:09:19,079
+have to be creative to actually see the
+ 
+
+421
+00:09:19,079 --> 00:09:20,710
+have to be creative to actually see the
+fishes in
+
+422
+00:09:20,710 --> 00:09:20,720
+fishes in
+ 
+
+423
+00:09:20,720 --> 00:09:22,949
+fishes in
+them for the first fish we have big
+
+424
+00:09:22,949 --> 00:09:22,959
+them for the first fish we have big
+ 
+
+425
+00:09:22,959 --> 00:09:26,230
+them for the first fish we have big
+block here small block here bar bar
+
+426
+00:09:26,230 --> 00:09:26,240
+block here small block here bar bar
+ 
+
+427
+00:09:26,240 --> 00:09:27,790
+block here small block here bar bar
+we're starting with a hedge in pinch
+
+428
+00:09:27,790 --> 00:09:27,800
+we're starting with a hedge in pinch
+ 
+
+429
+00:09:27,800 --> 00:09:30,030
+we're starting with a hedge in pinch
+grip and I use my left hand right here
+
+430
+00:09:30,030 --> 00:09:30,040
+grip and I use my left hand right here
+ 
+
+431
+00:09:30,040 --> 00:09:31,550
+grip and I use my left hand right here
+to brace the middle
+
+432
+00:09:31,550 --> 00:09:31,560
+to brace the middle
+ 
+
+433
+00:09:31,560 --> 00:09:35,150
+to brace the middle
+layer F Prime and then
+
+434
+00:09:35,150 --> 00:09:35,160
+layer F Prime and then
+ 
+
+435
+00:09:35,160 --> 00:09:37,870
+layer F Prime and then
+reinserting the
+
+436
+00:09:37,870 --> 00:09:37,880
+reinserting the
+ 
+
+437
+00:09:37,880 --> 00:09:40,030
+reinserting the
+pair next up we have the same shape
+
+438
+00:09:40,030 --> 00:09:40,040
+pair next up we have the same shape
+ 
+
+439
+00:09:40,040 --> 00:09:41,710
+pair next up we have the same shape
+block here block here but this time no
+
+440
+00:09:41,710 --> 00:09:41,720
+block here block here but this time no
+ 
+
+441
+00:09:41,720 --> 00:09:43,829
+block here block here but this time no
+two bars you want to do the algorithm
+
+442
+00:09:43,829 --> 00:09:43,839
+two bars you want to do the algorithm
+ 
+
+443
+00:09:43,839 --> 00:09:47,350
+two bars you want to do the algorithm
+facing the block we want to start with r
+
+444
+00:09:47,350 --> 00:09:47,360
+facing the block we want to start with r
+ 
+
+445
+00:09:47,360 --> 00:09:50,949
+facing the block we want to start with r
+U2 and then an R2 cancelling into a
+
+446
+00:09:50,949 --> 00:09:50,959
+U2 and then an R2 cancelling into a
+ 
+
+447
+00:09:50,959 --> 00:09:53,990
+U2 and then an R2 cancelling into a
+sledge ending with your thumb and then
+
+448
+00:09:53,990 --> 00:09:54,000
+sledge ending with your thumb and then
+ 
+
+449
+00:09:54,000 --> 00:09:57,710
+sledge ending with your thumb and then
+reinserting the pair by doing R U2 RP
+
+450
+00:09:57,710 --> 00:09:57,720
+reinserting the pair by doing R U2 RP
+ 
+
+451
+00:09:57,720 --> 00:10:00,870
+reinserting the pair by doing R U2 RP
+Prime
+
+452
+00:10:00,870 --> 00:10:00,880
+
+ 
+
+453
+00:10:00,880 --> 00:10:02,829
+ 
+next up we have this squid shape I
+
+454
+00:10:02,829 --> 00:10:02,839
+next up we have this squid shape I
+ 
+
+455
+00:10:02,839 --> 00:10:04,750
+next up we have this squid shape I
+suppose and holding it in this direction
+
+456
+00:10:04,750 --> 00:10:04,760
+suppose and holding it in this direction
+ 
+
+457
+00:10:04,760 --> 00:10:06,870
+suppose and holding it in this direction
+we have a bar right here now the
+
+458
+00:10:06,870 --> 00:10:06,880
+we have a bar right here now the
+ 
+
+459
+00:10:06,880 --> 00:10:08,949
+we have a bar right here now the
+algorithm has a similar star to a t perm
+
+460
+00:10:08,949 --> 00:10:08,959
+algorithm has a similar star to a t perm
+ 
+
+461
+00:10:08,959 --> 00:10:10,630
+algorithm has a similar star to a t perm
+so starting with a pinch grip we're
+
+462
+00:10:10,630 --> 00:10:10,640
+so starting with a pinch grip we're
+ 
+
+463
+00:10:10,640 --> 00:10:16,110
+so starting with a pinch grip we're
+doing sexy move RP Prime F R2 but right
+
+464
+00:10:16,110 --> 00:10:16,120
+doing sexy move RP Prime F R2 but right
+ 
+
+465
+00:10:16,120 --> 00:10:19,069
+doing sexy move RP Prime F R2 but right
+here we're actually pushing the U RP
+
+466
+00:10:19,069 --> 00:10:19,079
+here we're actually pushing the U RP
+ 
+
+467
+00:10:19,079 --> 00:10:23,790
+here we're actually pushing the U RP
+Prime U Prime and then fime with our
+
+468
+00:10:23,790 --> 00:10:23,800
+Prime U Prime and then fime with our
+ 
+
+469
+00:10:23,800 --> 00:10:25,949
+Prime U Prime and then fime with our
+thumb now we have the same squid shape
+
+470
+00:10:25,949 --> 00:10:25,959
+thumb now we have the same squid shape
+ 
+
+471
+00:10:25,959 --> 00:10:27,430
+thumb now we have the same squid shape
+but this time we don't have a bar right
+
+472
+00:10:27,430 --> 00:10:27,440
+but this time we don't have a bar right
+ 
+
+473
+00:10:27,440 --> 00:10:29,310
+but this time we don't have a bar right
+here so we want to hold it with his head
+
+474
+00:10:29,310 --> 00:10:29,320
+here so we want to hold it with his head
+ 
+
+475
+00:10:29,320 --> 00:10:31,509
+here so we want to hold it with his head
+to the top right so the algorithm starts
+
+476
+00:10:31,509 --> 00:10:31,519
+to the top right so the algorithm starts
+ 
+
+477
+00:10:31,519 --> 00:10:36,430
+to the top right so the algorithm starts
+like as soon so R push RP Prime U then
+
+478
+00:10:36,430 --> 00:10:36,440
+like as soon so R push RP Prime U then
+ 
+
+479
+00:10:36,440 --> 00:10:38,269
+like as soon so R push RP Prime U then
+we're doing a
+
+480
+00:10:38,269 --> 00:10:38,279
+we're doing a
+ 
+
+481
+00:10:38,279 --> 00:10:41,710
+we're doing a
+sledge and reinserting the pair with a
+
+482
+00:10:41,710 --> 00:10:41,720
+sledge and reinserting the pair with a
+ 
+
+483
+00:10:41,720 --> 00:10:42,829
+sledge and reinserting the pair with a
+double
+
+484
+00:10:42,829 --> 00:10:42,839
+double
+ 
+
+485
+00:10:42,839 --> 00:10:46,269
+double
+flick next up to W shaped OLS and these
+
+486
+00:10:46,269 --> 00:10:46,279
+flick next up to W shaped OLS and these
+ 
+
+487
+00:10:46,279 --> 00:10:48,350
+flick next up to W shaped OLS and these
+are really really
+
+488
+00:10:48,350 --> 00:10:48,360
+are really really
+ 
+
+489
+00:10:48,360 --> 00:10:51,030
+are really really
+fast for the first one we have a w right
+
+490
+00:10:51,030 --> 00:10:51,040
+fast for the first one we have a w right
+ 
+
+491
+00:10:51,040 --> 00:10:54,150
+fast for the first one we have a w right
+here no bar here but a bar right there
+
+492
+00:10:54,150 --> 00:10:54,160
+here no bar here but a bar right there
+ 
+
+493
+00:10:54,160 --> 00:10:55,710
+here no bar here but a bar right there
+now this algorithm is really similar to
+
+494
+00:10:55,710 --> 00:10:55,720
+now this algorithm is really similar to
+ 
+
+495
+00:10:55,720 --> 00:10:58,430
+now this algorithm is really similar to
+a soon so we're putting the pair in the
+
+496
+00:10:58,430 --> 00:10:58,440
+a soon so we're putting the pair in the
+ 
+
+497
+00:10:58,440 --> 00:10:59,910
+a soon so we're putting the pair in the
+back
+
+498
+00:10:59,910 --> 00:10:59,920
+back
+ 
+
+499
+00:10:59,920 --> 00:11:02,269
+back
+like this we're opening the slot but not
+
+500
+00:11:02,269 --> 00:11:02,279
+like this we're opening the slot but not
+ 
+
+501
+00:11:02,279 --> 00:11:04,230
+like this we're opening the slot but not
+inserting the pair yet but we're
+
+502
+00:11:04,230 --> 00:11:04,240
+inserting the pair yet but we're
+ 
+
+503
+00:11:04,240 --> 00:11:06,550
+inserting the pair yet but we're
+actually sledging in the pair now once
+
+504
+00:11:06,550 --> 00:11:06,560
+actually sledging in the pair now once
+ 
+
+505
+00:11:06,560 --> 00:11:08,590
+actually sledging in the pair now once
+again it is best to use your left hand
+
+506
+00:11:08,590 --> 00:11:08,600
+again it is best to use your left hand
+ 
+
+507
+00:11:08,600 --> 00:11:10,910
+again it is best to use your left hand
+to end the
+
+508
+00:11:10,910 --> 00:11:10,920
+to end the
+ 
+
+509
+00:11:10,920 --> 00:11:13,790
+to end the
+Sledge We have a w shape this time bar
+
+510
+00:11:13,790 --> 00:11:13,800
+Sledge We have a w shape this time bar
+ 
+
+511
+00:11:13,800 --> 00:11:16,030
+Sledge We have a w shape this time bar
+is to the left and we have a DOT right
+
+512
+00:11:16,030 --> 00:11:16,040
+is to the left and we have a DOT right
+ 
+
+513
+00:11:16,040 --> 00:11:18,430
+is to the left and we have a DOT right
+here so execution is exactly the same so
+
+514
+00:11:18,430 --> 00:11:18,440
+here so execution is exactly the same so
+ 
+
+515
+00:11:18,440 --> 00:11:22,350
+here so execution is exactly the same so
+taking out the pair almost inserting it
+
+516
+00:11:22,350 --> 00:11:22,360
+taking out the pair almost inserting it
+ 
+
+517
+00:11:22,360 --> 00:11:27,790
+taking out the pair almost inserting it
+but then white r u Prime white r Prime F
+
+518
+00:11:27,790 --> 00:11:27,800
+but then white r u Prime white r Prime F
+ 
+
+519
+00:11:27,800 --> 00:11:31,110
+but then white r u Prime white r Prime F
+next up we have six o speed hook
+
+520
+00:11:31,110 --> 00:11:31,120
+next up we have six o speed hook
+ 
+
+521
+00:11:31,120 --> 00:11:33,670
+next up we have six o speed hook
+shape the first one is extremely easy we
+
+522
+00:11:33,670 --> 00:11:33,680
+shape the first one is extremely easy we
+ 
+
+523
+00:11:33,680 --> 00:11:35,629
+shape the first one is extremely easy we
+have this hook shape right here and a
+
+524
+00:11:35,629 --> 00:11:35,639
+have this hook shape right here and a
+ 
+
+525
+00:11:35,639 --> 00:11:38,470
+have this hook shape right here and a
+bar right there we're simply regripping
+
+526
+00:11:38,470 --> 00:11:38,480
+bar right there we're simply regripping
+ 
+
+527
+00:11:38,480 --> 00:11:44,030
+bar right there we're simply regripping
+F double sexy F Prime with your
+
+528
+00:11:44,030 --> 00:11:44,040
+F double sexy F Prime with your
+ 
+
+529
+00:11:44,040 --> 00:11:46,230
+F double sexy F Prime with your
+thumb so for the mirror case we have the
+
+530
+00:11:46,230 --> 00:11:46,240
+thumb so for the mirror case we have the
+ 
+
+531
+00:11:46,240 --> 00:11:48,470
+thumb so for the mirror case we have the
+hook right here and the bar right there
+
+532
+00:11:48,470 --> 00:11:48,480
+hook right here and the bar right there
+ 
+
+533
+00:11:48,480 --> 00:11:50,230
+hook right here and the bar right there
+we want to do it from this
+
+534
+00:11:50,230 --> 00:11:50,240
+we want to do it from this
+ 
+
+535
+00:11:50,240 --> 00:11:54,710
+we want to do it from this
+angle starting with a hedge in pinch
+
+536
+00:11:54,710 --> 00:11:54,720
+angle starting with a hedge in pinch
+ 
+
+537
+00:11:54,720 --> 00:11:56,310
+angle starting with a hedge in pinch
+grip
+
+538
+00:11:56,310 --> 00:11:56,320
+grip
+ 
+
+539
+00:11:56,320 --> 00:12:00,230
+grip
+U2 r u Prime R Prime U U and then
+
+540
+00:12:00,230 --> 00:12:00,240
+U2 r u Prime R Prime U U and then
+ 
+
+541
+00:12:00,240 --> 00:12:04,069
+U2 r u Prime R Prime U U and then
+inserting the pair with a
+
+542
+00:12:04,069 --> 00:12:04,079
+
+ 
+
+543
+00:12:04,079 --> 00:12:06,430
+ 
+U2 this time we have a hook in the top
+
+544
+00:12:06,430 --> 00:12:06,440
+U2 this time we have a hook in the top
+ 
+
+545
+00:12:06,440 --> 00:12:08,430
+U2 this time we have a hook in the top
+right corner a big bar on the left and
+
+546
+00:12:08,430 --> 00:12:08,440
+right corner a big bar on the left and
+ 
+
+547
+00:12:08,440 --> 00:12:10,230
+right corner a big bar on the left and
+headlights to the right from home group
+
+548
+00:12:10,230 --> 00:12:10,240
+headlights to the right from home group
+ 
+
+549
+00:12:10,240 --> 00:12:18,030
+headlights to the right from home group
+we're doing white r push R Prime
+
+550
+00:12:18,030 --> 00:12:18,040
+
+ 
+
+551
+00:12:18,040 --> 00:12:22,550
+ 
+U U2 white r
+
+552
+00:12:22,550 --> 00:12:22,560
+U U2 white r
+ 
+
+553
+00:12:22,560 --> 00:12:24,790
+U U2 white r
+Prime for the mirror case we once again
+
+554
+00:12:24,790 --> 00:12:24,800
+Prime for the mirror case we once again
+ 
+
+555
+00:12:24,800 --> 00:12:26,350
+Prime for the mirror case we once again
+have the bar to the left but this time
+
+556
+00:12:26,350 --> 00:12:26,360
+have the bar to the left but this time
+ 
+
+557
+00:12:26,360 --> 00:12:28,189
+have the bar to the left but this time
+the hook is in the front this is almost
+
+558
+00:12:28,189 --> 00:12:28,199
+the hook is in the front this is almost
+ 
+
+559
+00:12:28,199 --> 00:12:29,750
+the hook is in the front this is almost
+exactly the same algorithm but every
+
+560
+00:12:29,750 --> 00:12:29,760
+exactly the same algorithm but every
+ 
+
+561
+00:12:29,760 --> 00:12:32,110
+exactly the same algorithm but every
+turn in a different direction starting
+
+562
+00:12:32,110 --> 00:12:32,120
+turn in a different direction starting
+ 
+
+563
+00:12:32,120 --> 00:12:36,829
+turn in a different direction starting
+with r Prime u r u Prime regripping
+
+564
+00:12:36,829 --> 00:12:36,839
+with r Prime u r u Prime regripping
+ 
+
+565
+00:12:36,839 --> 00:12:40,470
+with r Prime u r u Prime regripping
+during the U
+
+566
+00:12:40,470 --> 00:12:40,480
+
+ 
+
+567
+00:12:40,480 --> 00:12:44,230
+ 
+Prime R Prime double flick and then just
+
+568
+00:12:44,230 --> 00:12:44,240
+Prime R Prime double flick and then just
+ 
+
+569
+00:12:44,240 --> 00:12:46,629
+Prime R Prime double flick and then just
+doing wide R like
+
+570
+00:12:46,629 --> 00:12:46,639
+doing wide R like
+ 
+
+571
+00:12:46,639 --> 00:12:48,870
+doing wide R like
+this to recognize this case we once
+
+572
+00:12:48,870 --> 00:12:48,880
+this to recognize this case we once
+ 
+
+573
+00:12:48,880 --> 00:12:51,069
+this to recognize this case we once
+again have a bar right here a hook shape
+
+574
+00:12:51,069 --> 00:12:51,079
+again have a bar right here a hook shape
+ 
+
+575
+00:12:51,079 --> 00:12:52,629
+again have a bar right here a hook shape
+right here but the corner is facing
+
+576
+00:12:52,629 --> 00:12:52,639
+right here but the corner is facing
+ 
+
+577
+00:12:52,639 --> 00:12:54,750
+right here but the corner is facing
+outwards which creates a small barall
+
+578
+00:12:54,750 --> 00:12:54,760
+outwards which creates a small barall
+ 
+
+579
+00:12:54,760 --> 00:12:56,790
+outwards which creates a small barall
+right here so we're starting with a wide
+
+580
+00:12:56,790 --> 00:12:56,800
+right here so we're starting with a wide
+ 
+
+581
+00:12:56,800 --> 00:13:00,230
+right here so we're starting with a wide
+R move U Prime
+
+582
+00:13:00,230 --> 00:13:00,240
+R move U Prime
+ 
+
+583
+00:13:00,240 --> 00:13:01,910
+R move U Prime
+R2
+
+584
+00:13:01,910 --> 00:13:01,920
+R2
+ 
+
+585
+00:13:01,920 --> 00:13:09,870
+R2
+drag R2 pinch you R2 flick white
+
+586
+00:13:09,870 --> 00:13:09,880
+drag R2 pinch you R2 flick white
+ 
+
+587
+00:13:09,880 --> 00:13:12,269
+drag R2 pinch you R2 flick white
+r for the mirror case we have the bar to
+
+588
+00:13:12,269 --> 00:13:12,279
+r for the mirror case we have the bar to
+ 
+
+589
+00:13:12,279 --> 00:13:14,269
+r for the mirror case we have the bar to
+the left corner facing outwards but the
+
+590
+00:13:14,269 --> 00:13:14,279
+the left corner facing outwards but the
+ 
+
+591
+00:13:14,279 --> 00:13:15,829
+the left corner facing outwards but the
+hook is in the front it is the same
+
+592
+00:13:15,829 --> 00:13:15,839
+hook is in the front it is the same
+ 
+
+593
+00:13:15,839 --> 00:13:17,470
+hook is in the front it is the same
+algorithm but every turn in a different
+
+594
+00:13:17,470 --> 00:13:17,480
+algorithm but every turn in a different
+ 
+
+595
+00:13:17,480 --> 00:13:19,870
+algorithm but every turn in a different
+direction so starting with a white RP
+
+596
+00:13:19,870 --> 00:13:19,880
+direction so starting with a white RP
+ 
+
+597
+00:13:19,880 --> 00:13:23,550
+direction so starting with a white RP
+Prime now you want to drag the first U
+
+598
+00:13:23,550 --> 00:13:23,560
+Prime now you want to drag the first U
+ 
+
+599
+00:13:23,560 --> 00:13:29,910
+Prime now you want to drag the first U
+R2 U Prime R2 U Prime R2
+
+600
+00:13:29,910 --> 00:13:29,920
+R2 U Prime R2 U Prime R2
+ 
+
+601
+00:13:29,920 --> 00:13:34,870
+R2 U Prime R2 U Prime R2
+pinch R Prime next up we have four line
+
+602
+00:13:34,870 --> 00:13:34,880
+pinch R Prime next up we have four line
+ 
+
+603
+00:13:34,880 --> 00:13:36,910
+pinch R Prime next up we have four line
+shapes so for the first one we have a
+
+604
+00:13:36,910 --> 00:13:36,920
+shapes so for the first one we have a
+ 
+
+605
+00:13:36,920 --> 00:13:39,870
+shapes so for the first one we have a
+line right here and two bars right here
+
+606
+00:13:39,870 --> 00:13:39,880
+line right here and two bars right here
+ 
+
+607
+00:13:39,880 --> 00:13:41,509
+line right here and two bars right here
+headlights right there we want to hold
+
+608
+00:13:41,509 --> 00:13:41,519
+headlights right there we want to hold
+ 
+
+609
+00:13:41,519 --> 00:13:42,910
+headlights right there we want to hold
+the bars to the left and we're simply
+
+610
+00:13:42,910 --> 00:13:42,920
+the bars to the left and we're simply
+ 
+
+611
+00:13:42,920 --> 00:13:47,150
+the bars to the left and we're simply
+going to do F two inverse
+
+612
+00:13:47,150 --> 00:13:47,160
+going to do F two inverse
+ 
+
+613
+00:13:47,160 --> 00:13:51,629
+going to do F two inverse
+sexis and fime using your
+
+614
+00:13:51,629 --> 00:13:51,639
+sexis and fime using your
+ 
+
+615
+00:13:51,639 --> 00:13:53,790
+sexis and fime using your
+thumb now you should know this case from
+
+616
+00:13:53,790 --> 00:13:53,800
+thumb now you should know this case from
+ 
+
+617
+00:13:53,800 --> 00:13:55,509
+thumb now you should know this case from
+the other angle as well so bars to the
+
+618
+00:13:55,509 --> 00:13:55,519
+the other angle as well so bars to the
+ 
+
+619
+00:13:55,519 --> 00:14:00,069
+the other angle as well so bars to the
+right this time it is regrip wide f move
+
+620
+00:14:00,069 --> 00:14:00,079
+right this time it is regrip wide f move
+ 
+
+621
+00:14:00,079 --> 00:14:02,870
+right this time it is regrip wide f move
+two sexy moves and using your thumb for
+
+622
+00:14:02,870 --> 00:14:02,880
+two sexy moves and using your thumb for
+ 
+
+623
+00:14:02,880 --> 00:14:05,509
+two sexy moves and using your thumb for
+the wide F
+
+624
+00:14:05,509 --> 00:14:05,519
+the wide F
+ 
+
+625
+00:14:05,519 --> 00:14:09,910
+the wide F
+Prime next up line bar these two face
+
+626
+00:14:09,910 --> 00:14:09,920
+Prime next up line bar these two face
+ 
+
+627
+00:14:09,920 --> 00:14:11,550
+Prime next up line bar these two face
+outwards we want to hold this with the
+
+628
+00:14:11,550 --> 00:14:11,560
+outwards we want to hold this with the
+ 
+
+629
+00:14:11,560 --> 00:14:14,069
+outwards we want to hold this with the
+line to the left starting with an RP
+
+630
+00:14:14,069 --> 00:14:14,079
+line to the left starting with an RP
+ 
+
+631
+00:14:14,079 --> 00:14:17,189
+line to the left starting with an RP
+Prime
+
+632
+00:14:17,189 --> 00:14:17,199
+
+ 
+
+633
+00:14:17,199 --> 00:14:19,470
+ 
+push and then inserting this pair by
+
+634
+00:14:19,470 --> 00:14:19,480
+push and then inserting this pair by
+ 
+
+635
+00:14:19,480 --> 00:14:25,389
+push and then inserting this pair by
+doing r u RP Prime drag
+
+636
+00:14:25,389 --> 00:14:25,399
+doing r u RP Prime drag
+ 
+
+637
+00:14:25,399 --> 00:14:27,509
+doing r u RP Prime drag
+R next up we have one of the most
+
+638
+00:14:27,509 --> 00:14:27,519
+R next up we have one of the most
+ 
+
+639
+00:14:27,519 --> 00:14:29,710
+R next up we have one of the most
+annoying o cases so we have bar right
+
+640
+00:14:29,710 --> 00:14:29,720
+annoying o cases so we have bar right
+ 
+
+641
+00:14:29,720 --> 00:14:31,670
+annoying o cases so we have bar right
+here headlights to the left and to the
+
+642
+00:14:31,670 --> 00:14:31,680
+here headlights to the left and to the
+ 
+
+643
+00:14:31,680 --> 00:14:34,350
+here headlights to the left and to the
+right starting with white
+
+644
+00:14:34,350 --> 00:14:34,360
+right starting with white
+ 
+
+645
+00:14:34,360 --> 00:14:38,550
+right starting with white
+r pushing the u r Prime now it is two
+
+646
+00:14:38,550 --> 00:14:38,560
+r pushing the u r Prime now it is two
+ 
+
+647
+00:14:38,560 --> 00:14:40,870
+r pushing the u r Prime now it is two
+inverse
+
+648
+00:14:40,870 --> 00:14:40,880
+inverse
+ 
+
+649
+00:14:40,880 --> 00:14:43,350
+inverse
+sexis and then reinserting this block by
+
+650
+00:14:43,350 --> 00:14:43,360
+sexis and then reinserting this block by
+ 
+
+651
+00:14:43,360 --> 00:14:47,180
+sexis and then reinserting this block by
+doing white r u Prime R
+
+652
+00:14:47,180 --> 00:14:47,190
+doing white r u Prime R
+ 
+
+653
+00:14:47,190 --> 00:14:48,350
+doing white r u Prime R
+[Music]
+
+654
+00:14:48,350 --> 00:14:48,360
+[Music]
+ 
+
+655
+00:14:48,360 --> 00:14:50,870
+[Music]
+Prime now this o ALK is really easy to
+
+656
+00:14:50,870 --> 00:14:50,880
+Prime now this o ALK is really easy to
+ 
+
+657
+00:14:50,880 --> 00:14:54,350
+Prime now this o ALK is really easy to
+recognize Bar Bar Bar now this algorithm
+
+658
+00:14:54,350 --> 00:14:54,360
+recognize Bar Bar Bar now this algorithm
+ 
+
+659
+00:14:54,360 --> 00:14:56,430
+recognize Bar Bar Bar now this algorithm
+is also called the Colin Burns algorithm
+
+660
+00:14:56,430 --> 00:14:56,440
+is also called the Colin Burns algorithm
+ 
+
+661
+00:14:56,440 --> 00:14:58,710
+is also called the Colin Burns algorithm
+it is really long but it is so reliable
+
+662
+00:14:58,710 --> 00:14:58,720
+it is really long but it is so reliable
+ 
+
+663
+00:14:58,720 --> 00:15:02,230
+it is really long but it is so reliable
+and fast execution is really basic so R
+
+664
+00:15:02,230 --> 00:15:02,240
+and fast execution is really basic so R
+ 
+
+665
+00:15:02,240 --> 00:15:06,430
+and fast execution is really basic so R
+Prime
+
+666
+00:15:06,430 --> 00:15:06,440
+
+ 
+
+667
+00:15:06,440 --> 00:15:09,389
+ 
+f using your left
+
+668
+00:15:09,389 --> 00:15:09,399
+f using your left
+ 
+
+669
+00:15:09,399 --> 00:15:12,269
+f using your left
+hand left hand once
+
+670
+00:15:12,269 --> 00:15:12,279
+hand left hand once
+ 
+
+671
+00:15:12,279 --> 00:15:16,509
+hand left hand once
+again and pushing the insert like that
+
+672
+00:15:16,509 --> 00:15:16,519
+again and pushing the insert like that
+ 
+
+673
+00:15:16,519 --> 00:15:18,910
+again and pushing the insert like that
+next up we have four L-shaped OLS none
+
+674
+00:15:18,910 --> 00:15:18,920
+next up we have four L-shaped OLS none
+ 
+
+675
+00:15:18,920 --> 00:15:22,110
+next up we have four L-shaped OLS none
+of these are great none of these are
+
+676
+00:15:22,110 --> 00:15:22,120
+of these are great none of these are
+ 
+
+677
+00:15:22,120 --> 00:15:24,470
+of these are great none of these are
+bad first off you have this bar right
+
+678
+00:15:24,470 --> 00:15:24,480
+bad first off you have this bar right
+ 
+
+679
+00:15:24,480 --> 00:15:26,189
+bad first off you have this bar right
+here so you can recognize it from this
+
+680
+00:15:26,189 --> 00:15:26,199
+here so you can recognize it from this
+ 
+
+681
+00:15:26,199 --> 00:15:28,389
+here so you can recognize it from this
+angle by seeing that this bar is not on
+
+682
+00:15:28,389 --> 00:15:28,399
+angle by seeing that this bar is not on
+ 
+
+683
+00:15:28,399 --> 00:15:30,269
+angle by seeing that this bar is not on
+the same side as the hook or from this
+
+684
+00:15:30,269 --> 00:15:30,279
+the same side as the hook or from this
+ 
+
+685
+00:15:30,279 --> 00:15:32,350
+the same side as the hook or from this
+side we don't have a bar right here
+
+686
+00:15:32,350 --> 00:15:32,360
+side we don't have a bar right here
+ 
+
+687
+00:15:32,360 --> 00:15:34,430
+side we don't have a bar right here
+we're going to start in pinch grip white
+
+688
+00:15:34,430 --> 00:15:34,440
+we're going to start in pinch grip white
+ 
+
+689
+00:15:34,440 --> 00:15:39,230
+we're going to start in pinch grip white
+r u white r Prime sexy move and then
+
+690
+00:15:39,230 --> 00:15:39,240
+r u white r Prime sexy move and then
+ 
+
+691
+00:15:39,240 --> 00:15:41,710
+r u white r Prime sexy move and then
+reinserting this block by doing white r
+
+692
+00:15:41,710 --> 00:15:41,720
+reinserting this block by doing white r
+ 
+
+693
+00:15:41,720 --> 00:15:44,670
+reinserting this block by doing white r
+u Prime RP
+
+694
+00:15:44,670 --> 00:15:44,680
+u Prime RP
+ 
+
+695
+00:15:44,680 --> 00:15:46,990
+u Prime RP
+Prime now we have the mirror case so
+
+696
+00:15:46,990 --> 00:15:47,000
+Prime now we have the mirror case so
+ 
+
+697
+00:15:47,000 --> 00:15:48,990
+Prime now we have the mirror case so
+this time the L is on the left no bar
+
+698
+00:15:48,990 --> 00:15:49,000
+this time the L is on the left no bar
+ 
+
+699
+00:15:49,000 --> 00:15:50,590
+this time the L is on the left no bar
+right here it is basically just the
+
+700
+00:15:50,590 --> 00:15:50,600
+right here it is basically just the
+ 
+
+701
+00:15:50,600 --> 00:15:52,509
+right here it is basically just the
+Lefty algorithm but I wrote it down in a
+
+702
+00:15:52,509 --> 00:15:52,519
+Lefty algorithm but I wrote it down in a
+ 
+
+703
+00:15:52,519 --> 00:15:54,189
+Lefty algorithm but I wrote it down in a
+way that it is easier to finger trick so
+
+704
+00:15:54,189 --> 00:15:54,199
+way that it is easier to finger trick so
+ 
+
+705
+00:15:54,199 --> 00:15:59,030
+way that it is easier to finger trick so
+starting with RP Prime push R Lefty sex
+
+706
+00:15:59,030 --> 00:15:59,040
+starting with RP Prime push R Lefty sex
+ 
+
+707
+00:15:59,040 --> 00:16:00,910
+starting with RP Prime push R Lefty sex
+see and then reinserting this bar by
+
+708
+00:16:00,910 --> 00:16:00,920
+see and then reinserting this bar by
+ 
+
+709
+00:16:00,920 --> 00:16:04,790
+see and then reinserting this bar by
+doing RP Prime f
+
+710
+00:16:04,790 --> 00:16:04,800
+doing RP Prime f
+ 
+
+711
+00:16:04,800 --> 00:16:07,189
+doing RP Prime f
+r and now we have this L shape but this
+
+712
+00:16:07,189 --> 00:16:07,199
+r and now we have this L shape but this
+ 
+
+713
+00:16:07,199 --> 00:16:09,629
+r and now we have this L shape but this
+time we do have a bar here or on this
+
+714
+00:16:09,629 --> 00:16:09,639
+time we do have a bar here or on this
+ 
+
+715
+00:16:09,639 --> 00:16:11,749
+time we do have a bar here or on this
+side this bar is on the same side as the
+
+716
+00:16:11,749 --> 00:16:11,759
+side this bar is on the same side as the
+ 
+
+717
+00:16:11,759 --> 00:16:13,990
+side this bar is on the same side as the
+hook the way we start this is by using
+
+718
+00:16:13,990 --> 00:16:14,000
+hook the way we start this is by using
+ 
+
+719
+00:16:14,000 --> 00:16:17,470
+hook the way we start this is by using
+our thumb for the f move and the rest is
+
+720
+00:16:17,470 --> 00:16:17,480
+our thumb for the f move and the rest is
+ 
+
+721
+00:16:17,480 --> 00:16:20,749
+our thumb for the f move and the rest is
+pretty basic left hand and then
+
+722
+00:16:20,749 --> 00:16:20,759
+pretty basic left hand and then
+ 
+
+723
+00:16:20,759 --> 00:16:23,590
+pretty basic left hand and then
+reinserting the
+
+724
+00:16:23,590 --> 00:16:23,600
+reinserting the
+ 
+
+725
+00:16:23,600 --> 00:16:26,350
+reinserting the
+bear and now the mirror case so facing
+
+726
+00:16:26,350 --> 00:16:26,360
+bear and now the mirror case so facing
+ 
+
+727
+00:16:26,360 --> 00:16:28,389
+bear and now the mirror case so facing
+the bar algorithm is really basic so
+
+728
+00:16:28,389 --> 00:16:28,399
+the bar algorithm is really basic so
+ 
+
+729
+00:16:28,399 --> 00:16:31,790
+the bar algorithm is really basic so
+we're starting with with RP Prime
+
+730
+00:16:31,790 --> 00:16:31,800
+we're starting with with RP Prime
+ 
+
+731
+00:16:31,800 --> 00:16:36,670
+we're starting with with RP Prime
+f using your left hand for the fime r
+
+732
+00:16:36,670 --> 00:16:36,680
+f using your left hand for the fime r
+ 
+
+733
+00:16:36,680 --> 00:16:40,110
+f using your left hand for the fime r
+regrip to do the f u Prime and then
+
+734
+00:16:40,110 --> 00:16:40,120
+regrip to do the f u Prime and then
+ 
+
+735
+00:16:40,120 --> 00:16:43,030
+regrip to do the f u Prime and then
+thumb for f Prime next up we have four
+
+736
+00:16:43,030 --> 00:16:43,040
+thumb for f Prime next up we have four
+ 
+
+737
+00:16:43,040 --> 00:16:46,790
+thumb for f Prime next up we have four
+what we call awkward shaped
+
+738
+00:16:46,790 --> 00:16:46,800
+
+ 
+
+739
+00:16:46,800 --> 00:16:49,189
+ 
+OLS we have this lightning pattern here
+
+740
+00:16:49,189 --> 00:16:49,199
+OLS we have this lightning pattern here
+ 
+
+741
+00:16:49,199 --> 00:16:51,350
+OLS we have this lightning pattern here
+but a dot in the top right corner and
+
+742
+00:16:51,350 --> 00:16:51,360
+but a dot in the top right corner and
+ 
+
+743
+00:16:51,360 --> 00:16:53,189
+but a dot in the top right corner and
+these two corners face outwards or we
+
+744
+00:16:53,189 --> 00:16:53,199
+these two corners face outwards or we
+ 
+
+745
+00:16:53,199 --> 00:16:54,949
+these two corners face outwards or we
+have a bar right there we're starting
+
+746
+00:16:54,949 --> 00:16:54,959
+have a bar right there we're starting
+ 
+
+747
+00:16:54,959 --> 00:17:01,389
+have a bar right there we're starting
+with a regrip white R2 push r u r Prime
+
+748
+00:17:01,389 --> 00:17:01,399
+with a regrip white R2 push r u r Prime
+ 
+
+749
+00:17:01,399 --> 00:17:07,029
+with a regrip white R2 push r u r Prime
+D R2 Urie R Prime Urie
+
+750
+00:17:07,029 --> 00:17:07,039
+D R2 Urie R Prime Urie
+ 
+
+751
+00:17:07,039 --> 00:17:09,230
+D R2 Urie R Prime Urie
+R so for the mirror case we have a
+
+752
+00:17:09,230 --> 00:17:09,240
+R so for the mirror case we have a
+ 
+
+753
+00:17:09,240 --> 00:17:11,150
+R so for the mirror case we have a
+lightning the dot is on the different
+
+754
+00:17:11,150 --> 00:17:11,160
+lightning the dot is on the different
+ 
+
+755
+00:17:11,160 --> 00:17:12,829
+lightning the dot is on the different
+side we want to do it from this side so
+
+756
+00:17:12,829 --> 00:17:12,839
+side we want to do it from this side so
+ 
+
+757
+00:17:12,839 --> 00:17:14,590
+side we want to do it from this side so
+the dot is to the right we're starting
+
+758
+00:17:14,590 --> 00:17:14,600
+the dot is to the right we're starting
+ 
+
+759
+00:17:14,600 --> 00:17:17,990
+the dot is to the right we're starting
+with a regrip F push and now we're doing
+
+760
+00:17:17,990 --> 00:17:18,000
+with a regrip F push and now we're doing
+ 
+
+761
+00:17:18,000 --> 00:17:21,110
+with a regrip F push and now we're doing
+the same moves twice so r u Prime RP
+
+762
+00:17:21,110 --> 00:17:21,120
+the same moves twice so r u Prime RP
+ 
+
+763
+00:17:21,120 --> 00:17:24,110
+the same moves twice so r u Prime RP
+Prime U Prime
+
+764
+00:17:24,110 --> 00:17:24,120
+Prime U Prime
+ 
+
+765
+00:17:24,120 --> 00:17:27,510
+Prime U Prime
+again and then ending with our
+
+766
+00:17:27,510 --> 00:17:27,520
+again and then ending with our
+ 
+
+767
+00:17:27,520 --> 00:17:30,070
+again and then ending with our
+thumb next we have the exact same case
+
+768
+00:17:30,070 --> 00:17:30,080
+thumb next we have the exact same case
+ 
+
+769
+00:17:30,080 --> 00:17:31,750
+thumb next we have the exact same case
+but this time we don't have a bar right
+
+770
+00:17:31,750 --> 00:17:31,760
+but this time we don't have a bar right
+ 
+
+771
+00:17:31,760 --> 00:17:33,549
+but this time we don't have a bar right
+here or we have headlights right there
+
+772
+00:17:33,549 --> 00:17:33,559
+here or we have headlights right there
+ 
+
+773
+00:17:33,559 --> 00:17:34,909
+here or we have headlights right there
+the algorithm is really simple because
+
+774
+00:17:34,909 --> 00:17:34,919
+the algorithm is really simple because
+ 
+
+775
+00:17:34,919 --> 00:17:36,990
+the algorithm is really simple because
+it is basically a soon into the easiest
+
+776
+00:17:36,990 --> 00:17:37,000
+it is basically a soon into the easiest
+ 
+
+777
+00:17:37,000 --> 00:17:39,190
+it is basically a soon into the easiest
+D case but we execute it slightly
+
+778
+00:17:39,190 --> 00:17:39,200
+D case but we execute it slightly
+ 
+
+779
+00:17:39,200 --> 00:17:41,150
+D case but we execute it slightly
+different though so we start by doing a
+
+780
+00:17:41,150 --> 00:17:41,160
+different though so we start by doing a
+ 
+
+781
+00:17:41,160 --> 00:17:42,510
+different though so we start by doing a
+normal
+
+782
+00:17:42,510 --> 00:17:42,520
+normal
+ 
+
+783
+00:17:42,520 --> 00:17:45,830
+normal
+soon but we want to roll this R right
+
+784
+00:17:45,830 --> 00:17:45,840
+soon but we want to roll this R right
+ 
+
+785
+00:17:45,840 --> 00:17:48,390
+soon but we want to roll this R right
+here so that we're in the grip to
+
+786
+00:17:48,390 --> 00:17:48,400
+here so that we're in the grip to
+ 
+
+787
+00:17:48,400 --> 00:17:50,810
+here so that we're in the grip to
+immediately do this
+
+788
+00:17:50,810 --> 00:17:50,820
+immediately do this
+ 
+
+789
+00:17:50,820 --> 00:17:52,430
+immediately do this
+[Music]
+
+790
+00:17:52,430 --> 00:17:52,440
+[Music]
+ 
+
+791
+00:17:52,440 --> 00:17:54,590
+[Music]
+o now for the mirror case we're going to
+
+792
+00:17:54,590 --> 00:17:54,600
+o now for the mirror case we're going to
+ 
+
+793
+00:17:54,600 --> 00:17:56,590
+o now for the mirror case we're going to
+do it from this side so headlights to
+
+794
+00:17:56,590 --> 00:17:56,600
+do it from this side so headlights to
+ 
+
+795
+00:17:56,600 --> 00:17:58,270
+do it from this side so headlights to
+the left the algorithm looks really
+
+796
+00:17:58,270 --> 00:17:58,280
+the left the algorithm looks really
+ 
+
+797
+00:17:58,280 --> 00:17:59,990
+the left the algorithm looks really
+complex but is actually really easy
+
+798
+00:17:59,990 --> 00:18:00,000
+complex but is actually really easy
+ 
+
+799
+00:18:00,000 --> 00:18:01,590
+complex but is actually really easy
+we're not letting go of the cube and it
+
+800
+00:18:01,590 --> 00:18:01,600
+we're not letting go of the cube and it
+ 
+
+801
+00:18:01,600 --> 00:18:04,350
+we're not letting go of the cube and it
+is so much fun once you know it RP Prime
+
+802
+00:18:04,350 --> 00:18:04,360
+is so much fun once you know it RP Prime
+ 
+
+803
+00:18:04,360 --> 00:18:07,350
+is so much fun once you know it RP Prime
+U Prime F2 Now using our middle finger
+
+804
+00:18:07,350 --> 00:18:07,360
+U Prime F2 Now using our middle finger
+ 
+
+805
+00:18:07,360 --> 00:18:10,549
+U Prime F2 Now using our middle finger
+of the left hand we can do a wide U Move
+
+806
+00:18:10,549 --> 00:18:10,559
+of the left hand we can do a wide U Move
+ 
+
+807
+00:18:10,559 --> 00:18:16,310
+of the left hand we can do a wide U Move
+r u Prime R Prime D R2 and our index
+
+808
+00:18:16,310 --> 00:18:16,320
+r u Prime R Prime D R2 and our index
+ 
+
+809
+00:18:16,320 --> 00:18:18,630
+r u Prime R Prime D R2 and our index
+finger is in position to do a b move
+
+810
+00:18:18,630 --> 00:18:18,640
+finger is in position to do a b move
+ 
+
+811
+00:18:18,640 --> 00:18:20,990
+finger is in position to do a b move
+just like that onto the dot cases these
+
+812
+00:18:20,990 --> 00:18:21,000
+just like that onto the dot cases these
+ 
+
+813
+00:18:21,000 --> 00:18:22,669
+just like that onto the dot cases these
+are the longest algorithms you pretty
+
+814
+00:18:22,669 --> 00:18:22,679
+are the longest algorithms you pretty
+ 
+
+815
+00:18:22,679 --> 00:18:24,310
+are the longest algorithms you pretty
+much want to avoid them but the
+
+816
+00:18:24,310 --> 00:18:24,320
+much want to avoid them but the
+ 
+
+817
+00:18:24,320 --> 00:18:25,870
+much want to avoid them but the
+algorithms I'm going to propose to you
+
+818
+00:18:25,870 --> 00:18:25,880
+algorithms I'm going to propose to you
+ 
+
+819
+00:18:25,880 --> 00:18:29,310
+algorithms I'm going to propose to you
+are pretty simple to learn
+
+820
+00:18:29,310 --> 00:18:29,320
+are pretty simple to learn
+ 
+
+821
+00:18:29,320 --> 00:18:30,750
+are pretty simple to learn
+starting with the first one we have bar
+
+822
+00:18:30,750 --> 00:18:30,760
+starting with the first one we have bar
+ 
+
+823
+00:18:30,760 --> 00:18:32,950
+starting with the first one we have bar
+to the right and bar to the left we're
+
+824
+00:18:32,950 --> 00:18:32,960
+to the right and bar to the left we're
+ 
+
+825
+00:18:32,960 --> 00:18:34,590
+to the right and bar to the left we're
+starting from home grip simply taking
+
+826
+00:18:34,590 --> 00:18:34,600
+starting from home grip simply taking
+ 
+
+827
+00:18:34,600 --> 00:18:38,830
+starting from home grip simply taking
+out the pair canceling into a sledge use
+
+828
+00:18:38,830 --> 00:18:38,840
+out the pair canceling into a sledge use
+ 
+
+829
+00:18:38,840 --> 00:18:42,310
+out the pair canceling into a sledge use
+ending with our thumb U2 and another
+
+830
+00:18:42,310 --> 00:18:42,320
+ending with our thumb U2 and another
+ 
+
+831
+00:18:42,320 --> 00:18:46,750
+ending with our thumb U2 and another
+Sledge preferably left index
+
+832
+00:18:46,750 --> 00:18:46,760
+Sledge preferably left index
+ 
+
+833
+00:18:46,760 --> 00:18:48,990
+Sledge preferably left index
+finger so for this case we have a bar to
+
+834
+00:18:48,990 --> 00:18:49,000
+finger so for this case we have a bar to
+ 
+
+835
+00:18:49,000 --> 00:18:51,110
+finger so for this case we have a bar to
+the right and two smaller bars right
+
+836
+00:18:51,110 --> 00:18:51,120
+the right and two smaller bars right
+ 
+
+837
+00:18:51,120 --> 00:18:52,909
+the right and two smaller bars right
+there starting from Pinch group we can
+
+838
+00:18:52,909 --> 00:18:52,919
+there starting from Pinch group we can
+ 
+
+839
+00:18:52,919 --> 00:18:55,710
+there starting from Pinch group we can
+do a wide f move now doing an inverse
+
+840
+00:18:55,710 --> 00:18:55,720
+do a wide f move now doing an inverse
+ 
+
+841
+00:18:55,720 --> 00:18:58,789
+do a wide f move now doing an inverse
+sexy starting with our middle finger and
+
+842
+00:18:58,789 --> 00:18:58,799
+sexy starting with our middle finger and
+ 
+
+843
+00:18:58,799 --> 00:19:01,590
+sexy starting with our middle finger and
+S Prime with the left hand another
+
+844
+00:19:01,590 --> 00:19:01,600
+S Prime with the left hand another
+ 
+
+845
+00:19:01,600 --> 00:19:05,310
+S Prime with the left hand another
+inverse sexy F
+
+846
+00:19:05,310 --> 00:19:05,320
+inverse sexy F
+ 
+
+847
+00:19:05,320 --> 00:19:07,870
+inverse sexy F
+Prime for this o we have this diagonal
+
+848
+00:19:07,870 --> 00:19:07,880
+Prime for this o we have this diagonal
+ 
+
+849
+00:19:07,880 --> 00:19:10,950
+Prime for this o we have this diagonal
+line over here bar here and here the
+
+850
+00:19:10,950 --> 00:19:10,960
+line over here bar here and here the
+ 
+
+851
+00:19:10,960 --> 00:19:13,070
+line over here bar here and here the
+algorithm is basically a
+
+852
+00:19:13,070 --> 00:19:13,080
+algorithm is basically a
+ 
+
+853
+00:19:13,080 --> 00:19:16,149
+algorithm is basically a
+hedge putting the pair right there Then
+
+854
+00:19:16,149 --> 00:19:16,159
+hedge putting the pair right there Then
+ 
+
+855
+00:19:16,159 --> 00:19:22,029
+hedge putting the pair right there Then
+doing S Prime inserting this pair
+
+856
+00:19:22,029 --> 00:19:22,039
+doing S Prime inserting this pair
+ 
+
+857
+00:19:22,039 --> 00:19:24,669
+doing S Prime inserting this pair
+S next up we have this Mickey Mouse case
+
+858
+00:19:24,669 --> 00:19:24,679
+S next up we have this Mickey Mouse case
+ 
+
+859
+00:19:24,679 --> 00:19:26,950
+S next up we have this Mickey Mouse case
+with two bars right there there's two
+
+860
+00:19:26,950 --> 00:19:26,960
+with two bars right there there's two
+ 
+
+861
+00:19:26,960 --> 00:19:28,390
+with two bars right there there's two
+ways to finger trick it the most
+
+862
+00:19:28,390 --> 00:19:28,400
+ways to finger trick it the most
+ 
+
+863
+00:19:28,400 --> 00:19:29,590
+ways to finger trick it the most
+difficult one one but probably the best
+
+864
+00:19:29,590 --> 00:19:29,600
+difficult one one but probably the best
+ 
+
+865
+00:19:29,600 --> 00:19:34,149
+difficult one one but probably the best
+one is by starting with a push R push R
+
+866
+00:19:34,149 --> 00:19:34,159
+one is by starting with a push R push R
+ 
+
+867
+00:19:34,159 --> 00:19:37,669
+one is by starting with a push R push R
+Prime s and then inserting the pair with
+
+868
+00:19:37,669 --> 00:19:37,679
+Prime s and then inserting the pair with
+ 
+
+869
+00:19:37,679 --> 00:19:39,830
+Prime s and then inserting the pair with
+a sledge but for a lot of people this
+
+870
+00:19:39,830 --> 00:19:39,840
+a sledge but for a lot of people this
+ 
+
+871
+00:19:39,840 --> 00:19:41,149
+a sledge but for a lot of people this
+will be way too difficult so you can
+
+872
+00:19:41,149 --> 00:19:41,159
+will be way too difficult so you can
+ 
+
+873
+00:19:41,159 --> 00:19:44,950
+will be way too difficult so you can
+also do S Prime taking out the pair S
+
+874
+00:19:44,950 --> 00:19:44,960
+also do S Prime taking out the pair S
+ 
+
+875
+00:19:44,960 --> 00:19:48,350
+also do S Prime taking out the pair S
+and then just sledging in the
+
+876
+00:19:48,350 --> 00:19:48,360
+and then just sledging in the
+ 
+
+877
+00:19:48,360 --> 00:19:50,669
+and then just sledging in the
+pair then we have the other Mickey Mouse
+
+878
+00:19:50,669 --> 00:19:50,679
+pair then we have the other Mickey Mouse
+ 
+
+879
+00:19:50,679 --> 00:19:53,070
+pair then we have the other Mickey Mouse
+case this time we have a bar right here
+
+880
+00:19:53,070 --> 00:19:53,080
+case this time we have a bar right here
+ 
+
+881
+00:19:53,080 --> 00:19:55,750
+case this time we have a bar right here
+starting with a fat
+
+882
+00:19:55,750 --> 00:19:55,760
+starting with a fat
+ 
+
+883
+00:19:55,760 --> 00:20:03,470
+starting with a fat
+soon cancelling into a fat anti
+
+884
+00:20:03,470 --> 00:20:03,480
+
+ 
+
+885
+00:20:03,480 --> 00:20:05,950
+ 
+soon next up we have a DOT with one
+
+886
+00:20:05,950 --> 00:20:05,960
+soon next up we have a DOT with one
+ 
+
+887
+00:20:05,960 --> 00:20:08,669
+soon next up we have a DOT with one
+corner facing up and we have a bar here
+
+888
+00:20:08,669 --> 00:20:08,679
+corner facing up and we have a bar here
+ 
+
+889
+00:20:08,679 --> 00:20:10,669
+corner facing up and we have a bar here
+and here the algorithm is pretty long
+
+890
+00:20:10,669 --> 00:20:10,679
+and here the algorithm is pretty long
+ 
+
+891
+00:20:10,679 --> 00:20:12,470
+and here the algorithm is pretty long
+but it is super easy to learn and the
+
+892
+00:20:12,470 --> 00:20:12,480
+but it is super easy to learn and the
+ 
+
+893
+00:20:12,480 --> 00:20:15,510
+but it is super easy to learn and the
+next case is only one move different
+
+894
+00:20:15,510 --> 00:20:15,520
+next case is only one move different
+ 
+
+895
+00:20:15,520 --> 00:20:20,029
+next case is only one move different
+starting from home grip RP Prime F2 R2
+
+896
+00:20:20,029 --> 00:20:20,039
+starting from home grip RP Prime F2 R2
+ 
+
+897
+00:20:20,039 --> 00:20:24,029
+starting from home grip RP Prime F2 R2
+U2 R Prime we're doing an fime with
+
+898
+00:20:24,029 --> 00:20:24,039
+U2 R Prime we're doing an fime with
+ 
+
+899
+00:20:24,039 --> 00:20:25,470
+U2 R Prime we're doing an fime with
+thumb and now we're just doing the
+
+900
+00:20:25,470 --> 00:20:25,480
+thumb and now we're just doing the
+ 
+
+901
+00:20:25,480 --> 00:20:26,710
+thumb and now we're just doing the
+reverse of the beginning of the
+
+902
+00:20:26,710 --> 00:20:26,720
+reverse of the beginning of the
+ 
+
+903
+00:20:26,720 --> 00:20:34,029
+reverse of the beginning of the
+algorithm so r u Q2 R2 FS2
+
+904
+00:20:34,029 --> 00:20:34,039
+
+ 
+
+905
+00:20:34,039 --> 00:20:36,789
+ 
+R now we have the mirror so corner faes
+
+906
+00:20:36,789 --> 00:20:36,799
+R now we have the mirror so corner faes
+ 
+
+907
+00:20:36,799 --> 00:20:39,310
+R now we have the mirror so corner faes
+to the left this time bar here and bar
+
+908
+00:20:39,310 --> 00:20:39,320
+to the left this time bar here and bar
+ 
+
+909
+00:20:39,320 --> 00:20:41,789
+to the left this time bar here and bar
+here the algorithm is exactly the same
+
+910
+00:20:41,789 --> 00:20:41,799
+here the algorithm is exactly the same
+ 
+
+911
+00:20:41,799 --> 00:20:43,710
+here the algorithm is exactly the same
+only the F Prime in the middle right now
+
+912
+00:20:43,710 --> 00:20:43,720
+only the F Prime in the middle right now
+ 
+
+913
+00:20:43,720 --> 00:20:47,710
+only the F Prime in the middle right now
+is an f
+
+914
+00:20:47,710 --> 00:20:47,720
+
+ 
+
+915
+00:20:47,720 --> 00:20:54,870
+ 
+move pinching this f
+
+916
+00:20:54,870 --> 00:20:54,880
+
+ 
+
+917
+00:20:54,880 --> 00:20:58,710
+ 
+move and lastly we have the rarest o and
+
+918
+00:20:58,710 --> 00:20:58,720
+move and lastly we have the rarest o and
+ 
+
+919
+00:20:58,720 --> 00:21:00,070
+move and lastly we have the rarest o and
+also one that is really interesting
+
+920
+00:21:00,070 --> 00:21:00,080
+also one that is really interesting
+ 
+
+921
+00:21:00,080 --> 00:21:01,990
+also one that is really interesting
+because you can do it from any angle you
+
+922
+00:21:01,990 --> 00:21:02,000
+because you can do it from any angle you
+ 
+
+923
+00:21:02,000 --> 00:21:04,190
+because you can do it from any angle you
+have all of the corners facing up none
+
+924
+00:21:04,190 --> 00:21:04,200
+have all of the corners facing up none
+ 
+
+925
+00:21:04,200 --> 00:21:06,909
+have all of the corners facing up none
+of the edges algorithm is so simple I do
+
+926
+00:21:06,909 --> 00:21:06,919
+of the edges algorithm is so simple I do
+ 
+
+927
+00:21:06,919 --> 00:21:08,789
+of the edges algorithm is so simple I do
+not understand why not everyone is using
+
+928
+00:21:08,789 --> 00:21:08,799
+not understand why not everyone is using
+ 
+
+929
+00:21:08,799 --> 00:21:13,750
+not understand why not everyone is using
+it it starts with an S move R Prime u r
+
+930
+00:21:13,750 --> 00:21:13,760
+it it starts with an S move R Prime u r
+ 
+
+931
+00:21:13,760 --> 00:21:16,590
+it it starts with an S move R Prime u r
+now for this U Move You Can Do U and
+
+932
+00:21:16,590 --> 00:21:16,600
+now for this U Move You Can Do U and
+ 
+
+933
+00:21:16,600 --> 00:21:18,990
+now for this U Move You Can Do U and
+kind of roll into the next r or you can
+
+934
+00:21:18,990 --> 00:21:19,000
+kind of roll into the next r or you can
+ 
+
+935
+00:21:19,000 --> 00:21:25,789
+kind of roll into the next r or you can
+also push while regrip r u r u Prime R
+
+936
+00:21:25,789 --> 00:21:25,799
+also push while regrip r u r u Prime R
+ 
+
+937
+00:21:25,799 --> 00:21:28,590
+also push while regrip r u r u Prime R
+Prime S Prime now don't forget something
+
+938
+00:21:28,590 --> 00:21:28,600
+Prime S Prime now don't forget something
+ 
+
+939
+00:21:28,600 --> 00:21:29,990
+Prime S Prime now don't forget something
+your tricks may be really tricky in the
+
+940
+00:21:29,990 --> 00:21:30,000
+your tricks may be really tricky in the
+ 
+
+941
+00:21:30,000 --> 00:21:31,750
+your tricks may be really tricky in the
+beginning but just trust that you'll get
+
+942
+00:21:31,750 --> 00:21:31,760
+beginning but just trust that you'll get
+ 
+
+943
+00:21:31,760 --> 00:21:36,789
+beginning but just trust that you'll get
+used to them most of the
+
+944
+00:21:36,789 --> 00:21:36,799
+
+ 
+
+945
+00:21:36,799 --> 00:21:40,799
+ 
+times no
+

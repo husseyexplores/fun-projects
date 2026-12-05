@@ -1,0 +1,660 @@
+1
+00:00:00,000 --> 00:00:02,960
+this is what it looks like if you've
+
+2
+00:00:01,199 --> 00:00:04,960
+learned an algorithm but not trained it
+
+3
+00:00:02,960 --> 00:00:07,759
+for speed solving
+
+4
+00:00:04,960 --> 00:00:10,080
+and here's if you did
+
+5
+00:00:07,759 --> 00:00:12,960
+learning algorithms or learning anything
+
+6
+00:00:10,080 --> 00:00:14,240
+is a matter of information and recall if
+
+7
+00:00:12,960 --> 00:00:16,000
+you're more of a beginner you'll be
+
+8
+00:00:14,240 --> 00:00:17,760
+focusing more on the information parts
+
+9
+00:00:16,000 --> 00:00:19,840
+or how to get an algorithm into your
+
+10
+00:00:17,760 --> 00:00:21,600
+head recall is about retrieving that
+
+11
+00:00:19,840 --> 00:00:23,279
+information from your head quickly so
+
+12
+00:00:21,600 --> 00:00:24,960
+let's start with information or how to
+
+13
+00:00:23,279 --> 00:00:26,320
+memorize the algorithm so you want to
+
+14
+00:00:24,960 --> 00:00:28,480
+start by breaking down the algorithm
+
+15
+00:00:26,320 --> 00:00:30,720
+into smaller or more memorable pieces of
+
+16
+00:00:28,480 --> 00:00:32,800
+information for example these r moves
+
+17
+00:00:30,720 --> 00:00:36,800
+always go up followed by down then up
+
+18
+00:00:32,800 --> 00:00:38,480
+then down and the u moves go u u u2 so
+
+19
+00:00:36,800 --> 00:00:40,480
+we've condensed the information and now
+
+20
+00:00:38,480 --> 00:00:42,559
+it's a lot easier to go through it
+
+21
+00:00:40,480 --> 00:00:44,559
+without messing up
+
+22
+00:00:42,559 --> 00:00:46,160
+now for this pll case you can't condense
+
+23
+00:00:44,559 --> 00:00:47,680
+the information the same way but you can
+
+24
+00:00:46,160 --> 00:00:49,840
+do it a different way instead we can
+
+25
+00:00:47,680 --> 00:00:52,079
+visually watch what this pair does as we
+
+26
+00:00:49,840 --> 00:00:53,520
+go so we start with an f move put the
+
+27
+00:00:52,079 --> 00:00:55,360
+pair here
+
+28
+00:00:53,520 --> 00:00:57,360
+remember just u prime and then put the
+
+29
+00:00:55,360 --> 00:00:59,120
+pair back
+
+30
+00:00:57,360 --> 00:01:01,199
+and next we focus on this pair we take
+
+31
+00:00:59,120 --> 00:01:03,440
+it out like this
+
+32
+00:01:01,199 --> 00:01:05,119
+and then we put it back in and fix that
+
+33
+00:01:03,440 --> 00:01:06,560
+block
+
+34
+00:01:05,119 --> 00:01:08,320
+you can also try and remember what your
+
+35
+00:01:06,560 --> 00:01:10,080
+fingers do so in this algorithm these
+
+36
+00:01:08,320 --> 00:01:11,920
+four moves in the middle that's a
+
+37
+00:01:10,080 --> 00:01:13,680
+sequence known as the sexy move now the
+
+38
+00:01:11,920 --> 00:01:15,600
+four moves right before it are actually
+
+39
+00:01:13,680 --> 00:01:17,439
+the same thing except for instead of a u
+
+40
+00:01:15,600 --> 00:01:19,040
+prime you do an f prime like this
+
+41
+00:01:17,439 --> 00:01:20,240
+instead so how you can think about it is
+
+42
+00:01:19,040 --> 00:01:21,600
+you're starting with the same four move
+
+43
+00:01:20,240 --> 00:01:23,680
+sequence except one of them ends with
+
+44
+00:01:21,600 --> 00:01:25,439
+the left hand doing this and one ends of
+
+45
+00:01:23,680 --> 00:01:27,680
+the left hand doing this and you can
+
+46
+00:01:25,439 --> 00:01:28,720
+remember the next part as down right
+
+47
+00:01:27,680 --> 00:01:30,960
+hand
+
+48
+00:01:28,720 --> 00:01:32,640
+up left hand
+
+49
+00:01:30,960 --> 00:01:34,400
+but once the algorithm is in your brain
+
+50
+00:01:32,640 --> 00:01:35,920
+you want it to just be muscle memory the
+
+51
+00:01:34,400 --> 00:01:37,520
+slower you turn the harder it is to
+
+52
+00:01:35,920 --> 00:01:39,520
+build up muscle memory so try to turn
+
+53
+00:01:37,520 --> 00:01:41,200
+fast as you practice the next part is
+
+54
+00:01:39,520 --> 00:01:43,439
+recall and that's the difference between
+
+55
+00:01:41,200 --> 00:01:43,439
+this
+
+56
+00:01:46,720 --> 00:01:49,360
+and this
+
+57
+00:01:49,759 --> 00:01:52,880
+so there are two main differences
+
+58
+00:01:51,200 --> 00:01:54,720
+between these two the first algorithm
+
+59
+00:01:52,880 --> 00:01:56,560
+had a choppy execution but the second
+
+60
+00:01:54,720 --> 00:01:58,159
+one was really smooth all the way
+
+61
+00:01:56,560 --> 00:01:59,360
+through we've all been in this scenario
+
+62
+00:01:58,159 --> 00:02:01,360
+before where you're practicing an
+
+63
+00:01:59,360 --> 00:02:03,119
+algorithm it's going really well and you
+
+64
+00:02:01,360 --> 00:02:04,479
+just keep doing it over and over and
+
+65
+00:02:03,119 --> 00:02:06,560
+even though you're really confident you
+
+66
+00:02:04,479 --> 00:02:08,399
+come back to it later and you kind of
+
+67
+00:02:06,560 --> 00:02:09,679
+stumble on the parts when you're
+
+68
+00:02:08,399 --> 00:02:11,440
+practicing an algorithm through
+
+69
+00:02:09,679 --> 00:02:13,520
+repetition when you get to the point
+
+70
+00:02:11,440 --> 00:02:15,200
+where each time you can do it perfectly
+
+71
+00:02:13,520 --> 00:02:17,120
+then you're not really being productive
+
+72
+00:02:15,200 --> 00:02:18,959
+every time you do it perfectly again and
+
+73
+00:02:17,120 --> 00:02:20,800
+again the better next step is to put the
+
+74
+00:02:18,959 --> 00:02:22,160
+cube down and come back to it later
+
+75
+00:02:20,800 --> 00:02:23,440
+you'll still be pretty good at it but
+
+76
+00:02:22,160 --> 00:02:25,599
+you'll notice some parts that you're
+
+77
+00:02:23,440 --> 00:02:27,120
+very obviously bad at then you can focus
+
+78
+00:02:25,599 --> 00:02:29,280
+all your energy into that part come back
+
+79
+00:02:27,120 --> 00:02:30,800
+to it later and repeat doing an
+
+80
+00:02:29,280 --> 00:02:32,239
+algorithm over and over doesn't force
+
+81
+00:02:30,800 --> 00:02:34,080
+you to recall it because your brain just
+
+82
+00:02:32,239 --> 00:02:35,920
+holds on to that information and keeps
+
+83
+00:02:34,080 --> 00:02:38,080
+using it you need your brain to put that
+
+84
+00:02:35,920 --> 00:02:40,080
+away and then come back to it later and
+
+85
+00:02:38,080 --> 00:02:41,440
+ask your brain to look for it again so
+
+86
+00:02:40,080 --> 00:02:43,200
+if you have 10 minutes to practice an
+
+87
+00:02:41,440 --> 00:02:44,400
+algorithm i guarantee you the worst
+
+88
+00:02:43,200 --> 00:02:46,080
+thing you can do is just do the
+
+89
+00:02:44,400 --> 00:02:47,920
+algorithm for 10 minutes straight if you
+
+90
+00:02:46,080 --> 00:02:49,840
+practice it till you're good stop for a
+
+91
+00:02:47,920 --> 00:02:51,280
+while and go again and repeat then
+
+92
+00:02:49,840 --> 00:02:52,800
+you'll also be training your recall
+
+93
+00:02:51,280 --> 00:02:54,480
+which makes your algorithm smoother in
+
+94
+00:02:52,800 --> 00:02:56,879
+the future now the other difference in
+
+95
+00:02:54,480 --> 00:02:59,040
+these two examples is the first one had
+
+96
+00:02:56,879 --> 00:03:01,040
+a really slow recognition of what i was
+
+97
+00:02:59,040 --> 00:03:03,519
+supposed to do before i started in the
+
+98
+00:03:01,040 --> 00:03:05,519
+second one i saw it reacted and went in
+
+99
+00:03:03,519 --> 00:03:07,680
+right away for each case you have to
+
+100
+00:03:05,519 --> 00:03:09,440
+practice associating the visual with the
+
+101
+00:03:07,680 --> 00:03:11,120
+algorithm so you might be thinking to
+
+102
+00:03:09,440 --> 00:03:13,200
+practice that association i could just
+
+103
+00:03:11,120 --> 00:03:14,560
+set up the case let's think about how
+
+104
+00:03:13,200 --> 00:03:15,519
+i'm going to do that
+
+105
+00:03:14,560 --> 00:03:18,080
+and then
+
+106
+00:03:15,519 --> 00:03:20,480
+i see the case i do the algorithm i've
+
+107
+00:03:18,080 --> 00:03:22,239
+practiced the visual association well
+
+108
+00:03:20,480 --> 00:03:24,239
+kind of if you're trying to set up a
+
+109
+00:03:22,239 --> 00:03:26,239
+specific case you probably already have
+
+110
+00:03:24,239 --> 00:03:27,760
+the algorithm in mind but in a solve it
+
+111
+00:03:26,239 --> 00:03:29,360
+goes the other way around so you're
+
+112
+00:03:27,760 --> 00:03:31,360
+practicing the wrong thing which means
+
+113
+00:03:29,360 --> 00:03:33,280
+it's not actually a visual that triggers
+
+114
+00:03:31,360 --> 00:03:34,720
+your memory so you need a way for a case
+
+115
+00:03:33,280 --> 00:03:36,720
+to just show up in front of you be
+
+116
+00:03:34,720 --> 00:03:38,239
+surprised and then go straight into it
+
+117
+00:03:36,720 --> 00:03:40,640
+and that's one of the main reasons why i
+
+118
+00:03:38,239 --> 00:03:42,239
+made the jperm.net algorithm trainer and
+
+119
+00:03:40,640 --> 00:03:43,760
+you can trust that this is legitimate
+
+120
+00:03:42,239 --> 00:03:45,760
+advice because i don't make money from
+
+121
+00:03:43,760 --> 00:03:47,360
+this website so briefly how the website
+
+122
+00:03:45,760 --> 00:03:48,879
+works is there are algorithms and you
+
+123
+00:03:47,360 --> 00:03:50,319
+don't have to like those ones you can
+
+124
+00:03:48,879 --> 00:03:51,760
+change them yourself and then you can
+
+125
+00:03:50,319 --> 00:03:53,360
+also click on the pictures to choose
+
+126
+00:03:51,760 --> 00:03:54,879
+which ones are ones you're learning and
+
+127
+00:03:53,360 --> 00:03:56,159
+which ones you have finished learning
+
+128
+00:03:54,879 --> 00:03:57,599
+then you can head over to the trainer
+
+129
+00:03:56,159 --> 00:03:59,360
+which by default can show you any
+
+130
+00:03:57,599 --> 00:04:01,599
+algorithm in this category so we are in
+
+131
+00:03:59,360 --> 00:04:03,280
+pll so it could give me any pll as my
+
+132
+00:04:01,599 --> 00:04:04,480
+next one but you can customize this to
+
+133
+00:04:03,280 --> 00:04:06,239
+be only certain groups that you've
+
+134
+00:04:04,480 --> 00:04:07,680
+learned or only the yellow cases which
+
+135
+00:04:06,239 --> 00:04:09,040
+are the ones you are working on or the
+
+136
+00:04:07,680 --> 00:04:10,560
+ones you're working on and the ones
+
+137
+00:04:09,040 --> 00:04:11,920
+you've finished that way you can mix
+
+138
+00:04:10,560 --> 00:04:13,280
+them all together and see if you still
+
+139
+00:04:11,920 --> 00:04:14,799
+remember them then you just follow the
+
+140
+00:04:13,280 --> 00:04:16,560
+scramble you get a case and you're
+
+141
+00:04:14,799 --> 00:04:18,000
+forced to look at it to recall the
+
+142
+00:04:16,560 --> 00:04:19,600
+algorithm and if you've forgotten an
+
+143
+00:04:18,000 --> 00:04:21,120
+algorithm you can click the right arrow
+
+144
+00:04:19,600 --> 00:04:22,400
+key and it shows you what the first move
+
+145
+00:04:21,120 --> 00:04:23,680
+should be or if you've forgotten the
+
+146
+00:04:22,400 --> 00:04:25,280
+whole thing you can keep pressing right
+
+147
+00:04:23,680 --> 00:04:26,720
+and it shows you the whole thing also as
+
+148
+00:04:25,280 --> 00:04:28,320
+long as you use the same browser and
+
+149
+00:04:26,720 --> 00:04:29,759
+don't clear your browser storage then
+
+150
+00:04:28,320 --> 00:04:31,840
+all your custom algorithms and your
+
+151
+00:04:29,759 --> 00:04:33,199
+times will stay on the page so what i
+
+152
+00:04:31,840 --> 00:04:35,120
+like to do is learn maybe three
+
+153
+00:04:33,199 --> 00:04:36,800
+algorithms at once start training all of
+
+154
+00:04:35,120 --> 00:04:38,240
+them and then start mixing it in with
+
+155
+00:04:36,800 --> 00:04:39,680
+other groups and then eventually with
+
+156
+00:04:38,240 --> 00:04:41,280
+the whole group so i know training
+
+157
+00:04:39,680 --> 00:04:43,120
+algorithms kind of sounds like hard work
+
+158
+00:04:41,280 --> 00:04:44,639
+maybe not as fun as doing actual solves
+
+159
+00:04:43,120 --> 00:04:46,880
+but then again how are you going to get
+
+160
+00:04:44,639 --> 00:04:48,720
+faster without putting in hard work also
+
+161
+00:04:46,880 --> 00:04:50,479
+besides repetition you need good finger
+
+162
+00:04:48,720 --> 00:04:51,919
+tricks to make the algorithms fast so
+
+163
+00:04:50,479 --> 00:04:53,360
+you can check out the videos on the end
+
+164
+00:04:51,919 --> 00:04:57,720
+screen to help you with that thanks for
+
+165
+00:04:53,360 --> 00:04:57,720
+watching and i'll see you guys next time
+

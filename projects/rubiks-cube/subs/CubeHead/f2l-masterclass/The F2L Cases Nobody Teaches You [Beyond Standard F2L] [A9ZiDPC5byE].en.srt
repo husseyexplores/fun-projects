@@ -1,0 +1,737 @@
+1
+00:00:00,080 --> 00:00:04,960
+By now, you've probably noticed that there are\h
+way more F2L cases than just the standard 41.
+
+2
+00:00:04,960 --> 00:00:10,960
+Sometimes, one of the pieces is just\h
+chilling in a slot that isn't its own.
+
+3
+00:00:10,960 --> 00:00:15,760
+Now, these are the cases beyond standard\h
+F2L and are often called the advanced cases.
+
+4
+00:00:15,760 --> 00:00:18,640
+The cool part, though, is that\h
+instead of taking both pieces\h\h
+
+5
+00:00:18,640 --> 00:00:21,120
+out and then working with the pair you have left,
+
+6
+00:00:21,120 --> 00:00:25,280
+we can actually use the same intuition\h
+we built for standard F2L to take out\h\h
+
+7
+00:00:25,280 --> 00:00:29,440
+the stuck piece in such a way that we\h
+immediately set it up into an easy insert.
+
+8
+00:00:29,440 --> 00:00:32,400
+Now, some of these solutions\h
+are ridiculously fast, making\h\h
+
+9
+00:00:32,400 --> 00:00:35,200
+them just as important as the standard cases.
+
+10
+00:00:35,200 --> 00:00:39,680
+In this video, I'm going to give you a system\h
+to easily identify and solve these cases.
+
+11
+00:00:39,680 --> 00:00:42,960
+But because it is that easy, I\h
+want you to promise me one thing:\h\h
+
+12
+00:00:42,960 --> 00:00:47,280
+don't just memorize the information\h
+but truly understand what you're doing.
+
+13
+00:00:47,280 --> 00:00:52,240
+But yeah, if you haven't even learned the standard\h
+cases yet, watch that video first, will you?
+
+14
+00:00:52,240 --> 00:00:56,880
+Now, to make it easy for you, this entire\h
+video I will only be solving the blue-red pair.
+
+15
+00:00:56,880 --> 00:01:01,440
+I'm first going to talk about the cases where\h
+an edge is stuck in a slot it doesn't belong to.
+
+16
+00:01:01,440 --> 00:01:04,640
+It doesn't matter what slot that\h
+is, as long as it's not its own.
+
+17
+00:01:04,640 --> 00:01:08,560
+When white is facing to the side, you want\h
+to compare the front color of the edge (or,\h\h
+
+18
+00:01:08,560 --> 00:01:13,360
+when the edge is in the back, the back\h
+color) to the top color of the corner.
+
+19
+00:01:13,360 --> 00:01:16,720
+So, if they do not match, like in\h
+this case right here—we have red\h\h
+
+20
+00:01:16,720 --> 00:01:22,000
+and blue—we want to set it up into this easy\h
+insert, where also the colors do not match.
+
+21
+00:01:22,000 --> 00:01:23,120
+And there are two ways to do this.
+
+22
+00:01:23,120 --> 00:01:26,400
+We can either have the corner in the position\h
+where, if we bring the edge to the top layer,\h\h
+
+23
+00:01:26,400 --> 00:01:29,520
+we have a three-move insert,\h
+and then take it out like this.
+
+24
+00:01:29,520 --> 00:01:33,200
+Or, alternatively, we can hide the\h
+corner by putting the edge in the top\h\h
+
+25
+00:01:33,200 --> 00:01:36,320
+layer, and then just bring it to\h
+the position where it needs to go;\h\h
+
+26
+00:01:36,320 --> 00:01:38,800
+this also sets up a three-move\h
+insert in the top layer.
+
+27
+00:01:38,800 --> 00:01:41,200
+Now, after setting up all of these easy inserts,\h\h
+
+28
+00:01:41,200 --> 00:01:45,520
+we just want to continue and solve them into\h
+the correct slot like we learned before.
+
+29
+00:01:45,520 --> 00:01:51,040
+However, if the front color of the edge matches\h
+the top color, we obviously want to build a pair.
+
+30
+00:01:51,040 --> 00:01:52,560
+The way to do this is really easy:\h\h
+
+31
+00:01:52,560 --> 00:01:55,760
+we just want to hide the corner by\h
+bringing the edge to the top layer.
+
+32
+00:01:55,760 --> 00:01:58,240
+Now we can just move the edge next to the corner,\h\h
+
+33
+00:01:58,240 --> 00:02:01,920
+which forms a pair, and we can\h
+insert that as seen before.
+
+34
+00:02:01,920 --> 00:02:06,240
+However, there's one exception: when both\h
+colors match and you hide the corner,\h\h
+
+35
+00:02:06,240 --> 00:02:10,400
+but now white is facing to the bottom, you\h
+cannot form a pair this way, because if I\h\h
+
+36
+00:02:10,400 --> 00:02:15,200
+bring the edge next to the corner, we don't form\h
+a pair but instead set up this horrible case.
+
+37
+00:02:15,200 --> 00:02:19,440
+So, for those cases, I would say to\h
+just rotate and work with this case,\h\h
+
+38
+00:02:19,440 --> 00:02:21,200
+and now both colors do not match.
+
+39
+00:02:21,200 --> 00:02:26,320
+So, in this case, we can just set up a three-move\h
+insert and straight up insert it into the back.
+
+40
+00:02:26,320 --> 00:02:29,600
+Now we're going to look at the cases where\h
+the edge is stuck but white faces to the top.
+
+41
+00:02:29,600 --> 00:02:31,920
+To see what case we have, we\h
+just want to see if we can\h\h
+
+42
+00:02:31,920 --> 00:02:34,720
+form a pair by bringing the corner over the edge.
+
+43
+00:02:34,720 --> 00:02:38,400
+This is a pair right here, and if you\h
+have a pair, it's really easy because\h\h
+
+44
+00:02:38,400 --> 00:02:43,280
+you just want to take out the pair and then\h
+insert it into the slot where it belongs.
+
+45
+00:02:43,280 --> 00:02:48,240
+For the other cases where the colors do\h
+not match, you have this triple sexy case.
+
+46
+00:02:48,240 --> 00:02:51,840
+And if you have a good edge—meaning that\h
+the colors of the edge are opposite to the\h\h
+
+47
+00:02:51,840 --> 00:02:55,360
+center colors—you can just treat\h
+this as a triple sexy insert.
+
+48
+00:02:55,360 --> 00:02:59,360
+So, just putting the corner there and\h
+doing two inverse sexies sets up a pair,\h\h
+
+49
+00:02:59,360 --> 00:03:01,920
+and you can just solve it into\h
+the slot where it belongs.
+
+50
+00:03:02,640 --> 00:03:04,800
+However, when you have a bad\h
+edge, I want you to move the\h\h
+
+51
+00:03:04,800 --> 00:03:07,920
+corner away but make sure it's not\h
+in the back but still in the front.
+
+52
+00:03:07,920 --> 00:03:11,200
+And because the edge is to the right,\h
+I'm going to do a righty sledgehammer,\h\h
+
+53
+00:03:11,200 --> 00:03:15,760
+which sets up a three-move insert, and we\h
+can just solve that into the slot it belongs.
+
+54
+00:03:15,760 --> 00:03:17,840
+Now, I'll give you a few examples for whenever an\h\h
+
+55
+00:03:17,840 --> 00:03:20,960
+edge is stuck and applying all\h
+of the rules that I showed you.
+
+56
+00:03:20,960 --> 00:03:23,600
+First off, we have this case\h
+right here, so this forms a pair,\h\h
+
+57
+00:03:23,600 --> 00:03:28,080
+so we can just take out the pair and then\h
+solve it in the slot where it belongs.
+
+58
+00:03:28,880 --> 00:03:32,640
+However, from this angle right here,\h
+once again we have a pair, so we can\h\h
+
+59
+00:03:32,640 --> 00:03:38,160
+just take it out from this angle and straight-up\h
+cancel into solving it in the front like that.
+
+60
+00:03:38,160 --> 00:03:39,840
+Next up, we have this pair right here.
+
+61
+00:03:39,840 --> 00:03:43,520
+Notice that the front color is\h
+red, top color is red as well.
+
+62
+00:03:43,520 --> 00:03:46,880
+However, if I want to hide the\h
+corner and bring the edge up,\h\h
+
+63
+00:03:46,880 --> 00:03:50,800
+I would have to bring white down, so\h
+we cannot form a pair from this angle.
+
+64
+00:03:50,800 --> 00:03:57,520
+However, what we can do is either rotate, which\h
+allows me to set up a three-move insert like that,\h\h
+
+65
+00:03:57,520 --> 00:04:01,600
+or alternatively—and this is the\h
+better option actually—using F moves.
+
+66
+00:04:01,600 --> 00:04:05,680
+Hiding the corner right now brings blue\h
+to the top layer, place it right here,\h\h
+
+67
+00:04:05,680 --> 00:04:08,880
+and if I bring the corner back,\h
+we also form a three-move insert.
+
+68
+00:04:08,880 --> 00:04:12,000
+This solution is better because, as\h
+you saw, we don't have to rotate.
+
+69
+00:04:13,120 --> 00:04:16,880
+So now we have this case in the back right\h
+here, and notice that we have a good edge.
+
+70
+00:04:16,880 --> 00:04:19,600
+We just want to treat it like a triple sexy case.
+
+71
+00:04:19,600 --> 00:04:26,080
+I'm going to do two back sexies, which sets up an\h
+easy insert that we can solve in the front left.
+
+72
+00:04:26,080 --> 00:04:28,000
+Next up, we have this case right here.
+
+73
+00:04:28,000 --> 00:04:30,640
+We have a bad edge right here, so\h
+we want to move the corner right\h\h
+
+74
+00:04:30,640 --> 00:04:34,160
+here, and because the edge is to the\h
+left, you want to do a lefty sledge.
+
+75
+00:04:34,160 --> 00:04:38,880
+This sets up a three-move insert\h
+above the slot we're solving into.
+
+76
+00:04:38,880 --> 00:04:40,160
+Finally, we have this case right here.
+
+77
+00:04:40,160 --> 00:04:42,240
+We have blue on front, red on top.
+
+78
+00:04:42,800 --> 00:04:45,280
+We can either set up a\h
+three-move insert like this,\h\h
+
+79
+00:04:45,280 --> 00:04:48,880
+or with the corner right here,\h
+we can also do this right here.
+
+80
+00:04:48,880 --> 00:04:53,440
+Alternatively, the last solution is\h
+to drag the corner next to the edge,\h\h
+
+81
+00:04:53,440 --> 00:04:56,000
+forming a pair which you can\h
+insert in the front right.
+
+82
+00:04:56,000 --> 00:05:00,240
+Now, if you want to see all of the cases and\h
+their solutions, you can check out the F2L PDF,\h\h
+
+83
+00:05:00,240 --> 00:05:03,920
+which lets you set up each case and\h
+try out my recommended solutions.
+
+84
+00:05:03,920 --> 00:05:06,240
+It is honestly the best\h
+way to practice this stuff.
+
+85
+00:05:06,240 --> 00:05:09,040
+Now, a quick tip whenever you have\h
+a corner-stuck case is that this\h\h
+
+86
+00:05:09,040 --> 00:05:13,360
+time the edge is in the top layer, so\h
+rotating does affect edge orientation.
+
+87
+00:05:13,360 --> 00:05:18,560
+Whenever you have a bad edge, it's usually better\h
+to first rotate, which now gives you a good edge,\h\h
+
+88
+00:05:18,560 --> 00:05:22,560
+and you can work with a rotational\h
+solution that usually flows way better.
+
+89
+00:05:22,560 --> 00:05:23,760
+When you have a flipped corner,\h\h
+
+90
+00:05:23,760 --> 00:05:27,360
+you want to compare the top color of the\h
+edge to the side color of the corner.
+
+91
+00:05:27,360 --> 00:05:29,520
+If these colors match, we want to build a pair.
+
+92
+00:05:29,520 --> 00:05:32,800
+If you're facing white, it's really easy\h
+because we just want to hide the edge\h\h
+
+93
+00:05:32,800 --> 00:05:38,000
+and bring the corner over the edge, forming a\h
+pair, which you can solve in the correct slot.
+
+94
+00:05:38,000 --> 00:05:41,520
+However, if you're facing the color, we\h
+can just bring the color next to the edge\h\h
+
+95
+00:05:41,520 --> 00:05:46,160
+and take it out as a pair, then proceed\h
+to solve it in the slot it belongs to.
+
+96
+00:05:46,160 --> 00:05:50,480
+Now, if the top color of the edge doesn't match\h
+the side color of the corner when facing white,\h\h
+
+97
+00:05:50,480 --> 00:05:52,480
+we simply want to put the edge in the back.
+
+98
+00:05:52,480 --> 00:05:57,360
+If we now take out the corner,\h
+we set up a three-move insert.
+
+99
+00:05:57,360 --> 00:06:01,600
+And if we're facing the color of the corner,\h
+we just want to bring the edge over the corner,\h\h
+
+100
+00:06:01,600 --> 00:06:06,960
+and if we now take out the corner, we\h
+once again set up a three-move insert.
+
+101
+00:06:06,960 --> 00:06:10,480
+For the last set of cases, we have the\h
+corner stuck with white facing to the bottom.
+
+102
+00:06:10,480 --> 00:06:15,520
+Now we want to once again compare the front\h
+color of the corner to the top color of the edge.
+
+103
+00:06:15,520 --> 00:06:17,440
+If these colors are not matching,\h\h
+
+104
+00:06:17,440 --> 00:06:21,360
+you know the deal by now: we want\h
+to set up into this easy insert.
+
+105
+00:06:21,360 --> 00:06:22,560
+We can do this in two ways.
+
+106
+00:06:22,560 --> 00:06:25,520
+We can just hide the edge, which\h
+brings the corner in the top layer,\h\h
+
+107
+00:06:25,520 --> 00:06:30,960
+so we can bring it in position, and if you bring\h
+back the edge, we now have a three-move insert.
+
+108
+00:06:30,960 --> 00:06:34,960
+Or, with the edge right here, notice\h
+that if I take out the corner right here,\h\h
+
+109
+00:06:34,960 --> 00:06:38,160
+we also have a three-move insert,\h
+and we can insert that right away.
+
+110
+00:06:38,160 --> 00:06:42,320
+But when the colors are matching (like\h
+blue-blue), you can just treat the case\h\h
+
+111
+00:06:42,320 --> 00:06:47,680
+like this insert right here, where we would\h
+do a sledge that forms a three-move insert.
+
+112
+00:06:47,680 --> 00:06:50,720
+We have matching colors right here, so\h
+putting the edge in the back and doing\h\h
+
+113
+00:06:50,720 --> 00:06:55,600
+a sledge sets up a three-move insert,\h
+and we can just solve it like so.
+
+114
+00:06:55,600 --> 00:07:00,720
+However, when we have this case in the back,\h
+it is actually better to start with an F move,\h\h
+
+115
+00:07:00,720 --> 00:07:05,520
+which sets up a three-move insert and pushes\h
+the corner next to the edge, forming a pair.
+
+116
+00:07:06,160 --> 00:07:12,160
+The reason being is that we can now just insert\h
+this pair with a U2 insert, which is fewer moves.
+
+117
+00:07:12,160 --> 00:07:14,480
+Now I'm going to give you\h
+some corner-stuck examples.
+
+118
+00:07:14,480 --> 00:07:16,720
+For the first case, we have\h
+different colors on top,\h\h
+
+119
+00:07:16,720 --> 00:07:24,000
+so I can just hide the edge, putting the corner\h
+in this position, forming a three-move insert.
+
+120
+00:07:24,000 --> 00:07:28,480
+An alternative solution with the edge right\h
+here is taking out the corner like this,\h\h
+
+121
+00:07:28,480 --> 00:07:30,720
+forming a pair you can just solve.
+
+122
+00:07:31,360 --> 00:07:33,600
+Then, for this case, we have\h
+matching colors right here.
+
+123
+00:07:33,600 --> 00:07:38,480
+With the edge in the back, I could do a lefty\h
+sledge, which sets up this three-move insert.
+
+124
+00:07:38,480 --> 00:07:43,120
+However, a better solution, as we've\h
+seen, is starting with an F move,\h\h
+
+125
+00:07:43,840 --> 00:07:49,200
+building a three-move insert, creating a pair,\h
+and then solving it straight in the back.
+
+126
+00:07:49,920 --> 00:07:51,200
+Then we have this case right here.
+
+127
+00:07:51,200 --> 00:07:53,520
+We have red on the side, red on top.
+
+128
+00:07:53,520 --> 00:07:56,560
+I can hide the edge, bring the corner over it,\h\h
+
+129
+00:07:56,560 --> 00:08:00,160
+forming this pair, and we\h
+can insert it in the back.
+
+130
+00:08:00,160 --> 00:08:01,840
+Then we have different colors right here.
+
+131
+00:08:01,840 --> 00:08:03,760
+For this one, because we have a bad edge,\h\h
+
+132
+00:08:03,760 --> 00:08:06,880
+I would suggest just rotating first\h
+and then dealing with this case.
+
+133
+00:08:07,440 --> 00:08:10,240
+We can hide the edge, take out the corner,\h\h
+
+134
+00:08:10,240 --> 00:08:14,960
+forming this three-move insert,\h
+and then insert it in the back.
+
+135
+00:08:14,960 --> 00:08:17,360
+Finally, there's one more group of cases:\h\h
+
+136
+00:08:17,360 --> 00:08:20,640
+when both pieces are stuck in\h
+slots that aren't their own.
+
+137
+00:08:20,640 --> 00:08:25,200
+Good news, though—you don't really need to\h
+learn them because they honestly kind of suck.
+
+138
+00:08:25,200 --> 00:08:31,120
+In most cases, when you have two pieces stuck,\h
+you're better off doing something else first,\h\h
+
+139
+00:08:31,120 --> 00:08:35,280
+hopefully bringing out both pieces, and\h
+then you can just work with them from there.
+
+140
+00:08:35,280 --> 00:08:40,160
+But if you ever find yourself stuck with one of\h
+these bad cases, just remember these two things:
+
+141
+00:08:40,160 --> 00:08:44,400
+If both pieces are stuck in the\h
+same slot, just take them both out,\h\h
+
+142
+00:08:44,400 --> 00:08:47,840
+ensuring they're separated, and\h
+then you can work from there.
+
+143
+00:08:48,960 --> 00:08:54,240
+However, if both pieces are in different slots,\h
+you're super unlucky if this is the only option\h\h
+
+144
+00:08:54,240 --> 00:08:59,680
+you have, but just take out one of the pieces, and\h
+you can work with the case you're presented with.
+
+145
+00:08:59,680 --> 00:09:05,360
+For example, right here, doing that is two\h
+steps and one of the worst cases you can get.
+
+146
+00:09:05,360 --> 00:09:09,520
+And that's it, guys! Now you know how\h
+to solve every F2L case intuitively.
+
+147
+00:09:09,520 --> 00:09:14,640
+In the next video, we're diving into the\h
+fundamentals—the real-world decision-making\h\h
+
+148
+00:09:14,640 --> 00:09:18,960
+that ties everything together: which\h
+pair to solve first, how to rotate,\h\h
+
+149
+00:09:18,960 --> 00:09:23,680
+when to solve in the back—all the habits\h
+that make the biggest difference long-term.
+
+150
+00:09:23,680 --> 00:09:27,440
+You'll find that video in the\h
+F2L playlist on screen right now,\h\h
+
+151
+00:09:27,440 --> 00:09:34,000
+together with a link to the best cube on the\h
+best cube store on this earth, thecubicle.com.
+
+152
+00:09:34,000 --> 00:09:38,640
+And the best discount code of\h
+all time is, of course, CubeHead.
+
+153
+00:09:38,640 --> 00:09:40,640
+I'll see you in the next video—ciao!
+

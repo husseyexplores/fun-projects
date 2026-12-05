@@ -1,0 +1,421 @@
+1
+00:00:00,120 --> 00:00:05,080
+Yo guys, today I have an exercise for you to\h
+see how good you are at solving the cross, the\h\h
+
+2
+00:00:05,080 --> 00:00:10,160
+first step of the CFOP method. I'll be giving you\h
+scrambles that progressively get harder, and your\h\h
+
+3
+00:00:10,160 --> 00:00:15,200
+challenge is to predict the optimal cross solution\h
+within 15 seconds of inspection time. You'll score\h\h
+
+4
+00:00:15,200 --> 00:00:20,400
+one point if you can predict the entire cross and\h
+two points if you do it in the optimal amount of\h\h
+
+5
+00:00:20,400 --> 00:00:25,680
+moves. At the end of the video, you'll find out\h
+your skill level based on your total score for all\h\h
+
+6
+00:00:25,680 --> 00:00:34,400
+of the scrambles. Make sure you hold white on top,\h
+green on front. Let's start with level number one.
+
+7
+00:00:34,400 --> 00:00:55,920
+Make sure you scrambled your Cube. 3, 2, 1,\h
+Let's go! 3, 2, 1, Stop. Were you able to\h\h
+
+8
+00:00:55,920 --> 00:01:02,440
+find a two-move solution for this cross? We have\h
+these two cross pieces solved in their positions.\h\h
+
+9
+00:01:02,440 --> 00:01:07,400
+This one is aligned to the correct center,\h
+but this is aligned to the opposite center.\h\h
+
+10
+00:01:07,400 --> 00:01:13,320
+Notice that if we insert the red cross piece,\h
+green gets aligned to the green cross piece,\h\h
+
+11
+00:01:13,320 --> 00:01:23,400
+and we can solve it in two moves. Make sure you\h
+keep track of your score onto level number two.
+
+12
+00:01:23,400 --> 00:01:29,920
+You guys scrambled your Cube. 3, 2, 1, Here we go!
+
+13
+00:01:40,640 --> 00:01:45,680
+3, 2, 1, Stop the timer. Were you able to\h
+find the three-move solution? Once again,\h\h
+
+14
+00:01:45,680 --> 00:01:48,440
+we have two cross pieces solved\h
+in their correct positions,\h\h
+
+15
+00:01:48,440 --> 00:01:52,240
+and the other cross pieces are here,\h
+connected to the opposite center and\h\h
+
+16
+00:01:52,240 --> 00:01:57,200
+right here. Key for this solution is the\h
+correct order of solving the pieces. If\h\h
+
+17
+00:01:57,200 --> 00:02:02,800
+we start with the green piece by aligning it\h
+to the correct center, inserting that one,\h\h
+
+18
+00:02:02,800 --> 00:02:11,000
+we can insert the orange cross piece. That was\h
+a three-move solution. Onto level number three.
+
+19
+00:02:11,000 --> 00:02:30,000
+Did you guys scramble the\h
+cube? 3, 2, 1, Here we go!
+
+20
+00:02:30,000 --> 00:02:35,080
+3, 2, 1, Stop the timer. This cross has\h
+a four-move solution. Were you able to\h\h
+
+21
+00:02:35,080 --> 00:02:39,480
+figure it out? We have one cross piece in\h
+its correct position. This one is opposite,\h\h
+
+22
+00:02:39,480 --> 00:02:45,360
+and we have these two pieces right here. For this\h
+solution, we need to make sure to get this cross\h\h
+
+23
+00:02:45,360 --> 00:02:51,600
+piece next to the red center. The way we do that\h
+is by first inserting the orange cross piece,\h\h
+
+24
+00:02:51,600 --> 00:02:57,160
+aligning it, and then solving that one\h
+by inserting the green cross piece.\h\h
+
+25
+00:02:57,160 --> 00:03:01,200
+It will get aligned to the red center\h
+piece, and we can solve it in one move,\h\h
+
+26
+00:03:01,200 --> 00:03:09,520
+which makes this a four-move solution. I hope\h
+you guys are doing great so far. Onto level four.
+
+27
+00:03:09,520 --> 00:03:27,880
+And we're going to start the\h
+timer in 3, 2, 1. Let's go!
+
+28
+00:03:27,880 --> 00:03:33,320
+And stop the timer. Now, this cross has a\h
+five-move optimal solution. Were you able\h\h
+
+29
+00:03:33,320 --> 00:03:39,080
+to figure it out? We have cross pieces here,\h
+here, here, and right here. The tough thing\h\h
+
+30
+00:03:39,080 --> 00:03:44,320
+with this cross is that these two pieces are in\h
+the bottom layer but not solved relative to each\h\h
+
+31
+00:03:44,320 --> 00:03:49,320
+other. The way to solve this solution, though, is\h
+to kind of ignore this piece for now and insert\h\h
+
+32
+00:03:49,320 --> 00:03:54,520
+the orange piece relative to the red piece. If\h
+we then solve this piece by putting the red and\h\h
+
+33
+00:03:54,520 --> 00:03:59,880
+orange pieces to the opposite centers, and we can\h
+insert blue so everything is solved relative to\h\h
+
+34
+00:03:59,880 --> 00:04:05,720
+each other. We can realign the cross and solve\h
+the green piece in one move, which makes this a\h\h
+
+35
+00:04:05,720 --> 00:04:11,960
+five-move solution. Let's start making this\h
+a bit challenging with level number five.
+
+36
+00:04:11,960 --> 00:04:28,480
+You guys scrambled your cube? Start the timer.
+
+37
+00:04:28,480 --> 00:04:29,720
+And stop the timer.
+
+38
+00:04:30,280 --> 00:04:37,560
+This cross had an optimal six-move solution. Did\h
+you find it? Cross pieces are here, here, here,\h\h
+
+39
+00:04:37,560 --> 00:04:41,760
+and right here. The important thing with\h
+finding this optimal solution is dealing\h\h
+
+40
+00:04:41,760 --> 00:04:46,320
+with this edge in the back from the beginning\h
+because if we don't, you'll never end up with\h\h
+
+41
+00:04:46,320 --> 00:04:51,040
+a six-move solution. The way we can do that\h
+is solve this piece relative to this orange\h\h
+
+42
+00:04:51,040 --> 00:04:57,800
+piece by doing something like B L' which solves\h
+these two pieces relative to each other. And if\h\h
+
+43
+00:04:57,800 --> 00:05:03,280
+you now finish off the rest by aligning these two\h
+pieces to the opposite centers so we can insert\h\h
+
+44
+00:05:03,280 --> 00:05:10,640
+these two pieces and realign the cross, this was\h
+a six-move solution. Still too easy you're saying?
+
+45
+00:05:10,640 --> 00:05:15,160
+Well, let's see if you'll\h
+figure out level number six.
+
+46
+00:05:15,160 --> 00:05:29,640
+3, 2, 1, Let's go!
+
+47
+00:05:31,880 --> 00:05:37,560
+And stop the timer. Now, believe it or not, but\h
+you can solve the white cross in five moves. We\h\h
+
+48
+00:05:37,560 --> 00:05:42,880
+have cross pieces here, here, here, and right\h
+here. The difficult thing about finding this\h\h
+
+49
+00:05:42,880 --> 00:05:47,840
+five-mover is that you have to deal with these\h
+two flipped edges in the bottom layer at the end\h\h
+
+50
+00:05:47,840 --> 00:05:53,200
+of the solution. Now, the way we do that is\h
+by first aligning blue to its correct center\h\h
+
+51
+00:05:53,200 --> 00:05:58,920
+piece. If you insert that one in the back, orange\h
+gets aligned to its correct center piece. And by\h\h
+
+52
+00:05:58,920 --> 00:06:05,920
+solving that one, everything gets aligned just\h
+like that. Now, I was pretty easy on you so far,\h\h
+
+53
+00:06:05,920 --> 00:06:12,240
+but level seven is going to be really difficult.\h
+Good luck to you guys, ready your cubes,\h\h
+
+54
+00:06:12,240 --> 00:06:33,120
+and start the timer and stop the timer.\h
+You guys find the six-move solution. So,\h\h
+
+55
+00:06:33,120 --> 00:06:38,920
+we have cross pieces here, here, here, and\h
+right here. Especially this cross piece right\h\h
+
+56
+00:06:38,920 --> 00:06:44,680
+here is going to be pretty tough. But notice\h
+that if we would insert this opposite piece\h\h
+
+57
+00:06:44,680 --> 00:06:50,880
+at first like this and then solve these two\h
+pieces by putting the green opposite of blue,\h\h
+
+58
+00:06:50,880 --> 00:06:55,920
+and then we can insert those two pieces,\h
+red gets attached to the correct center. So\h\h
+
+59
+00:06:55,920 --> 00:07:01,160
+if we align the cross and insert that one,\h
+we found the six-move solution. So let's\h\h
+
+60
+00:07:01,160 --> 00:07:24,040
+see if you're a real cuber with level number\h
+eight and start the timer and stop the timer.
+
+61
+00:07:24,040 --> 00:07:28,880
+Level number eight has a seven-move cross\h
+solution. Were you able to figure it out?\h\h
+
+62
+00:07:28,880 --> 00:07:33,640
+We have three cross pieces in the bottom\h
+layer flipped and one edge right here\h\h
+
+63
+00:07:33,640 --> 00:07:37,560
+opposite to the center. Now, one way to do\h
+a seven-mover is first solving these two\h\h
+
+64
+00:07:37,560 --> 00:07:42,560
+pieces by aligning orange to the opposite\h
+center as well. But before inserting them,\h\h
+
+65
+00:07:42,560 --> 00:07:48,320
+do a D move so that if we insert both pieces,\h
+green also gets attached to the opposite\h\h
+
+66
+00:07:48,320 --> 00:07:54,040
+center. And if you do a D2, we can insert the\h
+last cross piece, which makes it seven moves.
+
+67
+00:07:54,040 --> 00:08:01,840
+Now let's throw something really difficult at\h
+you with level number nine. Ready your cubes. 3,\h\h
+
+68
+00:08:01,840 --> 00:08:23,960
+2, 1, Go! And stop the timer. Did you find the\h
+seven-move solution? We have cross pieces here,\h\h
+
+69
+00:08:23,960 --> 00:08:28,400
+here, here, and here. And I thought this was\h
+a pretty deceiving cross because I wanted to\h\h
+
+70
+00:08:28,400 --> 00:08:33,600
+work with these two pieces first. But if you do\h
+that, you'll end up with an eight-move solution.\h\h
+
+71
+00:08:33,600 --> 00:08:38,200
+Instead you want to insert all of the edges\h
+using the right side. So we're going to start\h\h
+
+72
+00:08:38,200 --> 00:08:44,280
+with this piece right here, and if we put\h
+that opposite, we can insert the blue piece,\h\h
+
+73
+00:08:44,280 --> 00:08:50,000
+which sets up these two pieces to be\h
+inserted in the correct place just like that,\h\h
+
+74
+00:08:50,000 --> 00:08:55,000
+which makes it a seven-move solution. Pretty\h
+tough, right? Now you have the last scramble,\h\h
+
+75
+00:08:55,000 --> 00:09:20,520
+level 10. I hope you're mentally prepared for this\h
+one. 3, 2, 1, Start the timer and stop the timer.
+
+76
+00:09:20,520 --> 00:09:25,840
+So what you're witnessing is probably the most\h
+difficult cross solution. It is an eight-mover,\h\h
+
+77
+00:09:25,840 --> 00:09:31,400
+and even I, the Cross Master, wasn't able to\h
+figure out the eight-move solution within 15\h\h
+
+78
+00:09:31,400 --> 00:09:38,120
+seconds. So if you did, you're a genius. So all\h
+of the cross pieces are above the opposite center,\h\h
+
+79
+00:09:38,120 --> 00:09:43,760
+flipped in the top layer, one way to work with\h
+this is by solving, for example, these two pieces\h\h
+
+80
+00:09:43,760 --> 00:09:49,640
+in their correct place. I can do this by putting\h
+the edge right here, aligning it to the correct\h\h
+
+81
+00:09:49,640 --> 00:09:56,320
+center piece, bringing blue to its correct center\h
+piece, solving both pieces which puts this piece\h\h
+
+82
+00:09:56,320 --> 00:10:02,080
+opposite to the center. But if you align it to\h
+the correct center, this piece is in place to\h\h
+
+83
+00:10:02,080 --> 00:10:07,480
+be inserted just like that. So let me know in\h
+the comments, guys, what level you are now. If\h\h
+
+84
+00:10:07,480 --> 00:10:11,200
+you're not satisfied with your level yet, you\h
+might want to check out these two videos which\h\h
+
+85
+00:10:11,200 --> 00:10:21,880
+help you find the optimal cross solution. Thanks\h
+for watching, and I will see you in the next one.
+

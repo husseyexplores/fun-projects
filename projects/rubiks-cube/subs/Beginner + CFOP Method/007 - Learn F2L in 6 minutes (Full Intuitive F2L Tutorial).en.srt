@@ -1,0 +1,904 @@
+1
+00:00:02,159 --> 00:00:05,400
+normally for a beginner method you would
+
+2
+00:00:03,840 --> 00:00:07,520
+start by solving the white cross and
+
+3
+00:00:05,400 --> 00:00:09,840
+then solve one layer at a time layer by
+
+4
+00:00:07,520 --> 00:00:11,599
+layer but if you do what's called f2l
+
+5
+00:00:09,840 --> 00:00:13,759
+you can solve the first two layers
+
+6
+00:00:11,599 --> 00:00:15,360
+simultaneously so that involves solving
+
+7
+00:00:13,759 --> 00:00:17,320
+this corner and this Edge which is a
+
+8
+00:00:15,360 --> 00:00:18,920
+corner Edge pair and then this corner
+
+9
+00:00:17,320 --> 00:00:21,199
+Edge pair this corner Edge pair for a
+
+10
+00:00:18,920 --> 00:00:22,640
+total of four corner Edge pairs so the
+
+11
+00:00:21,199 --> 00:00:24,920
+first thing you need to know is a couple
+
+12
+00:00:22,640 --> 00:00:27,400
+of extremely simple algorithms so to
+
+13
+00:00:24,920 --> 00:00:30,720
+insert this corner Edge pair into here
+
+14
+00:00:27,400 --> 00:00:32,079
+what you can do is r u Prime RP Prime
+
+15
+00:00:30,720 --> 00:00:33,280
+but instead of remembering the moves you
+
+16
+00:00:32,079 --> 00:00:35,920
+can just remember what to do with your
+
+17
+00:00:33,280 --> 00:00:38,079
+fingers now similarly to insert this
+
+18
+00:00:35,920 --> 00:00:39,520
+corner Edge pair into here you can just
+
+19
+00:00:38,079 --> 00:00:42,800
+do the same thing on the left side which
+
+20
+00:00:39,520 --> 00:00:45,440
+is L Prime u l now if you have the
+
+21
+00:00:42,800 --> 00:00:47,840
+corner over here and the edge back here
+
+22
+00:00:45,440 --> 00:00:51,840
+and the top colors do not match then
+
+23
+00:00:47,840 --> 00:00:53,199
+what you can do is r u r Prime and then
+
+24
+00:00:51,840 --> 00:00:55,199
+lastly we just have the same thing on
+
+25
+00:00:53,199 --> 00:00:57,640
+the left side so in this case corner
+
+26
+00:00:55,199 --> 00:00:59,640
+here Edge back here the top colors do
+
+27
+00:00:57,640 --> 00:01:03,640
+not match and you can insert with LP
+
+28
+00:00:59,640 --> 00:01:06,600
+Prime Urie l so let's start by looking
+
+29
+00:01:03,640 --> 00:01:09,439
+at the orange and green pair so here is
+
+30
+00:01:06,600 --> 00:01:11,560
+the corner piece here is the edge piece
+
+31
+00:01:09,439 --> 00:01:13,360
+and together they will go into this slot
+
+32
+00:01:11,560 --> 00:01:14,680
+between the orange and green centers so
+
+33
+00:01:13,360 --> 00:01:16,920
+the first step is to make sure that both
+
+34
+00:01:14,680 --> 00:01:18,400
+of these pieces are in the top layer now
+
+35
+00:01:16,920 --> 00:01:20,600
+we have the edge here in the top layer
+
+36
+00:01:18,400 --> 00:01:22,400
+but the corner is not so anytime one of
+
+37
+00:01:20,600 --> 00:01:24,000
+them is not in the top layer what you
+
+38
+00:01:22,400 --> 00:01:26,159
+can do is just move it into the top
+
+39
+00:01:24,000 --> 00:01:28,600
+layer and then uh we want to move this
+
+40
+00:01:26,159 --> 00:01:30,720
+cross piece back so move this away and
+
+41
+00:01:28,600 --> 00:01:33,200
+get the cross piece back and now you can
+
+42
+00:01:30,720 --> 00:01:35,840
+run into one of two cases either the
+
+43
+00:01:33,200 --> 00:01:38,079
+corner piece white sticker faces the top
+
+44
+00:01:35,840 --> 00:01:39,680
+or it does not in this case it does not
+
+45
+00:01:38,079 --> 00:01:42,399
+and if it does not then what you want to
+
+46
+00:01:39,680 --> 00:01:45,560
+do is put it on top of the slot it needs
+
+47
+00:01:42,399 --> 00:01:47,280
+to go into next facing the slot turn the
+
+48
+00:01:45,560 --> 00:01:49,719
+top once so that the white sticker can
+
+49
+00:01:47,280 --> 00:01:51,360
+still be seen so that would be over here
+
+50
+00:01:49,719 --> 00:01:53,240
+if you put it over here then you would
+
+51
+00:01:51,360 --> 00:01:56,119
+not be able to see the white sticker
+
+52
+00:01:53,240 --> 00:01:58,640
+anymore next check if the top colors are
+
+53
+00:01:56,119 --> 00:02:01,000
+the same so the corner piece and the
+
+54
+00:01:58,640 --> 00:02:03,960
+edge piece both have orange on the top
+
+55
+00:02:01,000 --> 00:02:06,079
+so they do match and just keep that in
+
+56
+00:02:03,960 --> 00:02:08,000
+mind for now now the edge piece can
+
+57
+00:02:06,079 --> 00:02:09,640
+either go here or here that's where you
+
+58
+00:02:08,000 --> 00:02:11,560
+want it to be not in one of these two
+
+59
+00:02:09,640 --> 00:02:13,560
+spots now if it helps to remember you
+
+60
+00:02:11,560 --> 00:02:15,239
+can place your index finger on the top
+
+61
+00:02:13,560 --> 00:02:17,160
+parallel to the white sticker and the
+
+62
+00:02:15,239 --> 00:02:19,400
+two Edge pieces that you touch are where
+
+63
+00:02:17,160 --> 00:02:21,560
+this Edge could go now since the top
+
+64
+00:02:19,400 --> 00:02:23,280
+colors match you want them to go
+
+65
+00:02:21,560 --> 00:02:25,680
+together so you want these two pieces to
+
+66
+00:02:23,280 --> 00:02:27,280
+be together like this if the top colors
+
+67
+00:02:25,680 --> 00:02:30,200
+did not match you would want them to be
+
+68
+00:02:27,280 --> 00:02:32,239
+apart like this so now knowing that we
+
+69
+00:02:30,200 --> 00:02:34,040
+want the edge over here we could move it
+
+70
+00:02:32,239 --> 00:02:35,200
+over there in one move like this but
+
+71
+00:02:34,040 --> 00:02:37,560
+that would move the corner out of the
+
+72
+00:02:35,200 --> 00:02:39,519
+way so instead what we're going to do is
+
+73
+00:02:37,560 --> 00:02:41,599
+since the corner is in the green face we
+
+74
+00:02:39,519 --> 00:02:45,080
+can turn the green face away then move
+
+75
+00:02:41,599 --> 00:02:46,599
+it over then bring the green face back
+
+76
+00:02:45,080 --> 00:02:48,959
+now what you'll notice is they are
+
+77
+00:02:46,599 --> 00:02:50,959
+paired together so once they are paired
+
+78
+00:02:48,959 --> 00:02:52,080
+together you can insert using one of the
+
+79
+00:02:50,959 --> 00:02:55,959
+algorithms that I taught in the
+
+80
+00:02:52,080 --> 00:02:58,040
+beginning L Prime u l all right so this
+
+81
+00:02:55,959 --> 00:02:59,599
+time we have this Edge piece here and
+
+82
+00:02:58,040 --> 00:03:01,879
+this corner piece here again both green
+
+83
+00:02:59,599 --> 00:03:03,360
+and orange so they need to go into here
+
+84
+00:03:01,879 --> 00:03:05,200
+since the white sticker does not face
+
+85
+00:03:03,360 --> 00:03:07,360
+the top we have the same case and we can
+
+86
+00:03:05,200 --> 00:03:09,480
+move the white sticker to be on top of
+
+87
+00:03:07,360 --> 00:03:11,040
+the slot it needs to go into then turn
+
+88
+00:03:09,480 --> 00:03:12,920
+the top layer once so that we can still
+
+89
+00:03:11,040 --> 00:03:14,640
+see the white sticker so that would be
+
+90
+00:03:12,920 --> 00:03:16,680
+this way now take a look at the top
+
+91
+00:03:14,640 --> 00:03:19,200
+colors just like before and this time
+
+92
+00:03:16,680 --> 00:03:20,840
+they do not match so follow the same
+
+93
+00:03:19,200 --> 00:03:22,640
+rule to see where we want this Edge to
+
+94
+00:03:20,840 --> 00:03:24,440
+go and the rule is to look at the white
+
+95
+00:03:22,640 --> 00:03:26,040
+sticker place your finger parallel to
+
+96
+00:03:24,440 --> 00:03:27,640
+that white sticker and the two edges
+
+97
+00:03:26,040 --> 00:03:29,799
+that you touch are where this Edge could
+
+98
+00:03:27,640 --> 00:03:31,640
+go now if they went over here these
+
+99
+00:03:29,799 --> 00:03:33,280
+would be together but that's not what we
+
+100
+00:03:31,640 --> 00:03:36,280
+want this time since they don't match we
+
+101
+00:03:33,280 --> 00:03:37,799
+want them to be separate like this so we
+
+102
+00:03:36,280 --> 00:03:39,239
+could move the edge over here in one
+
+103
+00:03:37,799 --> 00:03:41,400
+move but that would move the corner out
+
+104
+00:03:39,239 --> 00:03:42,959
+of the way instead since the corner is
+
+105
+00:03:41,400 --> 00:03:45,879
+in the orange side we can move the
+
+106
+00:03:42,959 --> 00:03:49,280
+orange side like this away move the edge
+
+107
+00:03:45,879 --> 00:03:50,920
+over here then go back now these two
+
+108
+00:03:49,280 --> 00:03:52,480
+pieces don't look like they paired up
+
+109
+00:03:50,920 --> 00:03:55,000
+but if you remember from before one of
+
+110
+00:03:52,480 --> 00:03:58,360
+the easy algorithms you can do this
+
+111
+00:03:55,000 --> 00:04:00,400
+happens to be L Prime Urie L and that
+
+112
+00:03:58,360 --> 00:04:02,400
+inserts them all right so now we're
+
+113
+00:04:00,400 --> 00:04:05,599
+going to look at the orange and blue f2l
+
+114
+00:04:02,400 --> 00:04:06,879
+pair so we want to insert them into here
+
+115
+00:04:05,599 --> 00:04:08,840
+and we have the orange and blue edge
+
+116
+00:04:06,879 --> 00:04:11,120
+over here and the orange and blue Corner
+
+117
+00:04:08,840 --> 00:04:13,120
+over here so this time the white sticker
+
+118
+00:04:11,120 --> 00:04:15,480
+faces upwards so we have to do something
+
+119
+00:04:13,120 --> 00:04:17,680
+different this case is a lot easier and
+
+120
+00:04:15,480 --> 00:04:20,359
+all you have to do is get the edge to
+
+121
+00:04:17,680 --> 00:04:22,479
+match a center face the slot and turn
+
+122
+00:04:20,359 --> 00:04:24,960
+that Center away so that the edge piece
+
+123
+00:04:22,479 --> 00:04:28,280
+goes to the back move the corner on top
+
+124
+00:04:24,960 --> 00:04:29,560
+of the edge and then come back all right
+
+125
+00:04:28,280 --> 00:04:31,520
+now we have them paired together and
+
+126
+00:04:29,560 --> 00:04:35,039
+then then you can just insert like this
+
+127
+00:04:31,520 --> 00:04:36,479
+r u Prime R Prime so that's actually all
+
+128
+00:04:35,039 --> 00:04:38,759
+of the concepts that you need to know in
+
+129
+00:04:36,479 --> 00:04:40,520
+order to do f2l however there are
+
+130
+00:04:38,759 --> 00:04:42,400
+special cases that will not fall into
+
+131
+00:04:40,520 --> 00:04:44,720
+those categories so I will show you how
+
+132
+00:04:42,400 --> 00:04:46,360
+to deal with those special cases so here
+
+133
+00:04:44,720 --> 00:04:48,479
+let's take a look at the red and blue
+
+134
+00:04:46,360 --> 00:04:50,440
+pair they need to go into here so if we
+
+135
+00:04:48,479 --> 00:04:52,639
+follow our normal rules the white
+
+136
+00:04:50,440 --> 00:04:54,880
+sticker faces up so we want to match
+
+137
+00:04:52,639 --> 00:04:57,800
+this to the center The Edge piece turn
+
+138
+00:04:54,880 --> 00:04:59,280
+it away and this time the corner ended
+
+139
+00:04:57,800 --> 00:05:01,160
+up in the bottom layer but we need to
+
+140
+00:04:59,280 --> 00:05:03,120
+put the corner on top of the edge if we
+
+141
+00:05:01,160 --> 00:05:04,919
+follow the normal rules so that would be
+
+142
+00:05:03,120 --> 00:05:06,400
+impossible so that's how you know that
+
+143
+00:05:04,919 --> 00:05:08,880
+you have a special case when they're
+
+144
+00:05:06,400 --> 00:05:10,840
+attached in a way so that you cannot do
+
+145
+00:05:08,880 --> 00:05:13,000
+what you would normally do so one option
+
+146
+00:05:10,840 --> 00:05:14,440
+you have for solving special cases is to
+
+147
+00:05:13,000 --> 00:05:16,080
+find an algorithm for each of them and
+
+148
+00:05:14,440 --> 00:05:17,880
+just memorize it so if you really want
+
+149
+00:05:16,080 --> 00:05:19,840
+to do that I will have a link in the
+
+150
+00:05:17,880 --> 00:05:21,680
+description for how to find all those
+
+151
+00:05:19,840 --> 00:05:23,680
+algorithms but you don't have to learn
+
+152
+00:05:21,680 --> 00:05:25,479
+an algorithm I will show you how to deal
+
+153
+00:05:23,680 --> 00:05:27,479
+with special cases here and there's only
+
+154
+00:05:25,479 --> 00:05:29,720
+one thing you really have to do find a
+
+155
+00:05:27,479 --> 00:05:31,600
+move that can split up these pieces so
+
+156
+00:05:29,720 --> 00:05:34,680
+so you want to get the corner into the
+
+157
+00:05:31,600 --> 00:05:36,720
+bottom layer so like this and then you
+
+158
+00:05:34,680 --> 00:05:38,919
+just have to move the edge piece away
+
+159
+00:05:36,720 --> 00:05:40,639
+and then move the corner back up now you
+
+160
+00:05:38,919 --> 00:05:42,400
+have a normal case that you can deal
+
+161
+00:05:40,639 --> 00:05:44,120
+with with regular rules one thing that's
+
+162
+00:05:42,400 --> 00:05:46,319
+important for dealing with special cases
+
+163
+00:05:44,120 --> 00:05:48,600
+is that you don't break up another slot
+
+164
+00:05:46,319 --> 00:05:50,080
+you've already solved so let's take a
+
+165
+00:05:48,600 --> 00:05:52,680
+look at what would happen here we have a
+
+166
+00:05:50,080 --> 00:05:54,440
+solved slot back here and what we're
+
+167
+00:05:52,680 --> 00:05:56,600
+going to do is split them up like this
+
+168
+00:05:54,440 --> 00:05:59,240
+move the corner down here move the edge
+
+169
+00:05:56,600 --> 00:06:01,400
+away and move the corner back up now
+
+170
+00:05:59,240 --> 00:06:03,120
+you'll notice that we broke this slot so
+
+171
+00:06:01,400 --> 00:06:05,800
+coming back to here when the slot was
+
+172
+00:06:03,120 --> 00:06:07,880
+still solved you'll notice that when we
+
+173
+00:06:05,800 --> 00:06:10,080
+move the corner down this slot came up
+
+174
+00:06:07,880 --> 00:06:11,280
+to the top so when a slot comes up to
+
+175
+00:06:10,080 --> 00:06:14,280
+the top you want to make sure it's an
+
+176
+00:06:11,280 --> 00:06:17,000
+unsolved slot such as this one or this
+
+177
+00:06:14,280 --> 00:06:19,240
+one so if we put this one at the back
+
+178
+00:06:17,000 --> 00:06:21,479
+then now we can do it just
+
+179
+00:06:19,240 --> 00:06:23,319
+fine all right here is an example for
+
+180
+00:06:21,479 --> 00:06:25,960
+those two layers so the cross is already
+
+181
+00:06:23,319 --> 00:06:28,240
+done and I will try to solve the red and
+
+182
+00:06:25,960 --> 00:06:30,199
+green pair first so here's the corner
+
+183
+00:06:28,240 --> 00:06:31,560
+and here's the edge so the edge is not
+
+184
+00:06:30,199 --> 00:06:33,160
+in the top layer so I want to move it
+
+185
+00:06:31,560 --> 00:06:36,319
+into the top which I can do like this
+
+186
+00:06:33,160 --> 00:06:39,080
+move it up move it away then bring the
+
+187
+00:06:36,319 --> 00:06:41,880
+this cross piece back down
+
+188
+00:06:39,080 --> 00:06:43,440
+now since this white sticker is not
+
+189
+00:06:41,880 --> 00:06:45,599
+facing the top then I want to put it on
+
+190
+00:06:43,440 --> 00:06:48,160
+top of the slot move it so I can still
+
+191
+00:06:45,599 --> 00:06:51,000
+see the white sticker and then see that
+
+192
+00:06:48,160 --> 00:06:54,319
+these two colors on the top match so I
+
+193
+00:06:51,000 --> 00:06:57,120
+want the edge piece to be over here move
+
+194
+00:06:54,319 --> 00:07:00,360
+this away move the edge piece over and
+
+195
+00:06:57,120 --> 00:07:04,319
+move it back now I can insert this with
+
+196
+00:07:00,360 --> 00:07:06,160
+r u Prime R Prime all right now we have
+
+197
+00:07:04,319 --> 00:07:09,120
+this pair which happens to already be
+
+198
+00:07:06,160 --> 00:07:10,759
+paired up and we can insert this with r
+
+199
+00:07:09,120 --> 00:07:15,199
+Urie RP
+
+200
+00:07:10,759 --> 00:07:18,440
+Prime now we have this corner and this
+
+201
+00:07:15,199 --> 00:07:21,879
+Edge over here move it up move it out
+
+202
+00:07:18,440 --> 00:07:24,280
+and move this Edge piece back now these
+
+203
+00:07:21,879 --> 00:07:26,800
+two since the white sticker is facing up
+
+204
+00:07:24,280 --> 00:07:29,319
+we can match red with red here turn the
+
+205
+00:07:26,800 --> 00:07:32,599
+red face away put the white sticker on
+
+206
+00:07:29,319 --> 00:07:35,639
+top top of the edge and then come back
+
+207
+00:07:32,599 --> 00:07:38,720
+now we can insert this with r Urie RP
+
+208
+00:07:35,639 --> 00:07:41,840
+Prime and lastly we have this one and
+
+209
+00:07:38,720 --> 00:07:44,560
+this one so since Again The Edge is not
+
+210
+00:07:41,840 --> 00:07:46,960
+in the top layer we can move it out like
+
+211
+00:07:44,560 --> 00:07:48,639
+this and then the white sticker is not
+
+212
+00:07:46,960 --> 00:07:50,560
+facing the top so we can put it on top
+
+213
+00:07:48,639 --> 00:07:52,840
+of the slot move it in a way so we can
+
+214
+00:07:50,560 --> 00:07:55,599
+still see the white sticker now these
+
+215
+00:07:52,840 --> 00:07:57,400
+two do not match so we want the edge
+
+216
+00:07:55,599 --> 00:07:59,879
+piece over here so they're a split up
+
+217
+00:07:57,400 --> 00:08:01,560
+pair now take the white sticker in the
+
+218
+00:07:59,879 --> 00:08:03,840
+blue face Move It Away by turning the
+
+219
+00:08:01,560 --> 00:08:05,720
+blue face move the edge over here where
+
+220
+00:08:03,840 --> 00:08:09,120
+we want it to be and move the blue face
+
+221
+00:08:05,720 --> 00:08:12,840
+back now this case we can insert with L
+
+222
+00:08:09,120 --> 00:08:14,080
+Prime Urie L thanks for watching and if
+
+223
+00:08:12,840 --> 00:08:15,360
+you have a question of course you can
+
+224
+00:08:14,080 --> 00:08:17,199
+leave it in the comments and I will be
+
+225
+00:08:15,360 --> 00:08:20,400
+happy to answer you see you all in my
+
+226
+00:08:17,199 --> 00:08:20,400
+next videos
+

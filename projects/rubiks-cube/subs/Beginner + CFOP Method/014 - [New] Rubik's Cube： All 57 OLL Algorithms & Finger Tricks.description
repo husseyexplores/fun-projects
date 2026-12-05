@@ -1,0 +1,140 @@
+OLL stands for Orientation of the Last Layer. You do an OLL algorithm after solving F2L, and afterwards you do a PLL algorithm to solve the cube.
+
+All 21 PLL Algorithms ► https://youtu.be/JvqGU0UZPcE
+6 Beginner PLL Algorithms ► https://youtu.be/f_Yor-ydZjs
+Beginner OLL (10 algorithms) ► https://youtu.be/GhmYBgLoQQg
+
+Rubik's Cube Notation ► https://www.youtube.com/watch?v=24eHm4ri8WM
+
+Cube ► JPerm 356 XS: https://speedcubeshop.com/products/jperm-356-xs-magnetic-3x3
+
+SpeedCubeShop ► https://speedcubeshop.com
+Using the code "JPERM" supports my channel and also gives you a discount on your order.
+
+Beginner:
+2x2 Tutorial ► https://youtu.be/GANnG5a19kg
+3x3 Tutorial ► https://www.youtube.com/watch?v=7Ron6MN45LY
+4x4 Tutorial ► https://www.youtube.com/watch?v=KWOZHbDdOeo
+5x5 Tutorial ► https://www.youtube.com/watch?v=d1I-jJlVwB4
+
+Special Tutorials:
+3x3 One Handed ► https://www.youtube.com/watch?v=mUF3aPDTO-4
+3x3 Blindfolded ► https://www.youtube.com/watch?v=ZZ41gWvltT8
+
+Advanced Tutorials:
+2x2 ► https://www.youtube.com/playlist?list=PLI24ciRbl8BX6l1lmnY2wpWOpgRXRkE3w
+3x3 ► https://www.youtube.com/playlist?list=PLI24ciRbl8BUHEeOBaLXY4GpaVXSULYp4
+4x4 ► https://www.youtube.com/playlist?list=PLI24ciRbl8BXS--dBZmQJv1aYOGFzOXkP
+5x5+ ► https://www.youtube.com/playlist?list=PLI24ciRbl8BW3ZW2TV3arVNgVWsHOM6Ox
+
+Facebook ► http://facebook.com/jpermcubing
+F2L Algs ► http://bit.ly/bestf2l
+Patreon ► http://patreon.com/jperm
+Merch ► https://teespring.com/stores/jperm
+Algorithm Trainer ► https://jperm.net
+Written Tutorials ► https://jperm.net
+
+
+Q: Are these the best algorithms?
+For many OLL cases there is no "best algorithm", as everyone has their own preferences with finger tricks. But make sure you don't confuse your "preferences" with "which finger tricks you have learned so far". Always make an effort to learn better finger tricks to gain access to more great algorithms!
+
+Q: What is the "I" move?
+The lower case L (not capital i) means to turn the 2 left layers.
+
+Q: Why are there brackets like (R' F R F')?
+They are for grouping moves together to help you memorize.
+
+Q: Where can I learn the necessary finger tricks?
+Most important finger tricks: https://www.youtube.com/watch?v=wLuVF9Dk3AQ
+Advanced finger tricks: https://www.youtube.com/watch?v=b-qDVHUA-Wc
+
+Q: How can I turn faster?
+In short, learn good finger tricks and then practice turning.
+How to turn faster: https://www.youtube.com/watch?v=VCz6zq2iyRM
+
+Q: When should I learn the 57 OLL algorithms?
+After learning full PLL.
+Here's a great way to progress through learning CFOP: https://www.youtube.com/watch?v=MS5jByTX_pk
+
+Q: How should I learn the OLL algorithms when there are so many?
+Start with the 10 beginner OLL algorithms. Then, learn 1 category at a time (the time stamps below), and the order shown is approximately from easiest to hardest category. Many of the OLLs have similar patterns, so it gets easier as you go!
+
+Intro: 0:00
+All Edges Oriented: 0:08
+All Corners Oriented: 1:35
+T Shapes: 2:00
+W shapes: 2:23
+Square Shapes: 2:52
+P Shapes: 3:13
+Fish Shapes: 3:56
+C Shapes: 4:48
+Small Lightning Bolts: 5:15
+Big Lightning Bolts: 6:02
+Small L Shapes: 6:30
+Knight Move Shapes: 7:52
+I Shapes: 8:48
+Cactus/Awkward Shapes: 9:48
+No Edges Oriented: 10:53
+
+OLLs in numerical order:
+
+1: R U2' R2' F R F' U2' R' F R F'
+2: L F L' U2 R U2' R' U2 L F' L'
+3: r' R2 U R' U r U2' r' U M'
+4: l L2' U' L U' l' U2 l U' M'
+5: l' U2 L U L' U l
+6: r U2' R' U' R U' r'
+7: r U R' U R U2' r'
+8: l' U' L U' L' U2 l
+9: R U R' U' R' F R2 U R' U' F'
+10: r R2' U2 R U R' U R U R r'
+11: S' U2 R U R' U R U2' R' S 
+12: M' R' U' R U' R' U2 R U' R r'
+13: F U R U' R2' F' R U R U' R'
+14: R' F R U R' F' R F U' F'
+15: l' U' l L' U' L U l' U l 
+16: r U r' R U R' U' r U' r'
+17: F R' F' R2 r' U R U' R' U' M' 
+18: r U R' U R U2' r2 U' R U' R' U2' r 
+19: r' R U R U R' U' M' R' F R F'
+20: r U R' U' M2 U R U' R' U' M'
+21: R U R' U R U' R' U R U2' R'
+22: R U2' R2' U' R2 U' R2' U2' R
+23: R2 D R' U2 R D' R' U2 R'
+24: r U R' U' r' F R F' 
+25: F R' F' r U R U' r'
+26: R U2' R' U' R U' R'
+27: R U R' U R U2 R' 
+28: r U R' U' r' R U R U' R'
+29: l D l' U l D' l2' U l U' l' U' l
+30: r' D' r U' r' D r2 U' r' U r U r'
+31: R' U' F U R U' R' F' R
+32: L U F' U' L' U L F L'
+33: R U R' U' R' F R F'
+34: f R f' U' r' U' R U M'
+35: R U2' R2' F R F' R U2' R'
+36: L' U' L U' L' U L U L F' L' F
+37: F R' F' R U R U' R'
+38: R U R' U R U' R' U' R' F R F'
+39: f' L F L' U' L' U L S 
+40: f R' F' R U R U' R' S'
+41: R U R' U R U2 R' F R U R' U' F'
+42: R' F R F' R' F R F' R U R' U' R U R' 
+43: R' U' F' U F R
+44: F U R U' R' F' 
+45: F R U R' U' F' 
+46: R' U' R' F R F' U R 
+47: F R' F' R U2 R U' R' U R U2 R'
+48: F R U R' U' R U R' U' F' 
+49: r U' r2' U r2 U r2' U' r
+50: l' U l2 U' l2' U' l2 U l'
+51: F U R U' R' U R U' R' F' 
+52: R' F' U' F U' R U R' U R
+53: l' U' L U' L' U L U' L' U2 l
+54: r U R' U R U' R' U R U2 r'
+55: R' F U R U' R2' F' R2 U R' U' R
+56: r U r' U R U' R' U R U' M' U' r'
+57: R U R' U' M' U R U' r'
+
+
+No room for patrons :(

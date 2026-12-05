@@ -1,0 +1,980 @@
+1
+00:00:00,160 --> 00:00:03,199
+so here are the basic tips of how you
+
+2
+00:00:01,680 --> 00:00:04,720
+should turn a rubik's cube if you're
+
+3
+00:00:03,199 --> 00:00:06,319
+ever turning the left and right sides
+
+4
+00:00:04,720 --> 00:00:08,000
+then you use your entire wrist and do
+
+5
+00:00:06,319 --> 00:00:09,440
+not try to do any sorts of fancy flicks
+
+6
+00:00:08,000 --> 00:00:11,040
+like that now anytime you're turning the
+
+7
+00:00:09,440 --> 00:00:12,480
+top layer if you want to go clockwise
+
+8
+00:00:11,040 --> 00:00:14,559
+use your right hand like this your right
+
+9
+00:00:12,480 --> 00:00:16,560
+index finger and counterclockwise is
+
+10
+00:00:14,559 --> 00:00:18,000
+just your left index finger so those are
+
+11
+00:00:16,560 --> 00:00:19,520
+the most basic finger tricks and here
+
+12
+00:00:18,000 --> 00:00:22,080
+are some examples of algorithms that we
+
+13
+00:00:19,520 --> 00:00:22,080
+could do with it
+
+14
+00:00:27,920 --> 00:00:30,560
+and then for youtube you can do youtube
+
+15
+00:00:29,359 --> 00:00:31,840
+with either hand because it's the same
+
+16
+00:00:30,560 --> 00:00:33,840
+thing either way so i'll just do it with
+
+17
+00:00:31,840 --> 00:00:36,320
+my left hand
+
+18
+00:00:33,840 --> 00:00:37,600
+so that only covers the rl and u layers
+
+19
+00:00:36,320 --> 00:00:39,440
+now we'll be talking about the other
+
+20
+00:00:37,600 --> 00:00:41,040
+layers as well for the f layer there's a
+
+21
+00:00:39,440 --> 00:00:42,480
+few things you can do typically you'll
+
+22
+00:00:41,040 --> 00:00:44,160
+just have to re-grip your hand and do it
+
+23
+00:00:42,480 --> 00:00:45,520
+the same way you would do you now there
+
+24
+00:00:44,160 --> 00:00:46,960
+are other ways you can do f that don't
+
+25
+00:00:45,520 --> 00:00:48,719
+require re-gripping your hand and that's
+
+26
+00:00:46,960 --> 00:00:50,239
+just by using your thumbs now to do an f
+
+27
+00:00:48,719 --> 00:00:51,920
+turn clockwise depending on which thumb
+
+28
+00:00:50,239 --> 00:00:55,039
+is more favorable in that position you
+
+29
+00:00:51,920 --> 00:00:56,559
+can either do thumb like this
+
+30
+00:00:55,039 --> 00:00:58,239
+or you can use your left thumb and push
+
+31
+00:00:56,559 --> 00:01:00,000
+up from here now which of these you
+
+32
+00:00:58,239 --> 00:01:01,760
+choose usually depends on the algorithm
+
+33
+00:01:00,000 --> 00:01:05,199
+so for example for the t permutation
+
+34
+00:01:01,760 --> 00:01:05,199
+algorithm you can do it like this
+
+35
+00:01:05,600 --> 00:01:09,520
+so here there's an f move and we're
+
+36
+00:01:06,960 --> 00:01:09,520
+going to do this
+
+37
+00:01:11,040 --> 00:01:16,159
+and here for the f prime move you can do
+
+38
+00:01:12,799 --> 00:01:16,159
+it with your right thumb like that
+
+39
+00:01:16,320 --> 00:01:19,040
+for this oll case you can start with
+
+40
+00:01:17,840 --> 00:01:20,960
+your right thumb like this so you don't
+
+41
+00:01:19,040 --> 00:01:22,159
+have to re-grip your whole hand then do
+
+42
+00:01:20,960 --> 00:01:25,680
+this
+
+43
+00:01:22,159 --> 00:01:25,680
+and undo with your thumb as well
+
+44
+00:01:25,759 --> 00:01:28,880
+now for turning the d layer you will
+
+45
+00:01:27,200 --> 00:01:30,400
+just use one of your ring fingers so
+
+46
+00:01:28,880 --> 00:01:33,040
+that's either going to be like this for
+
+47
+00:01:30,400 --> 00:01:36,159
+d or this for d prime an example is the
+
+48
+00:01:33,040 --> 00:01:39,920
+a permutation you rotate down and do r2
+
+49
+00:01:36,159 --> 00:01:39,920
+d2 which can be done with d d
+
+50
+00:01:40,079 --> 00:01:43,920
+d
+
+51
+00:01:41,600 --> 00:01:45,920
+so i didn't talk about the b layer but b
+
+52
+00:01:43,920 --> 00:01:47,920
+essentially works either like d
+
+53
+00:01:45,920 --> 00:01:49,680
+or like u just depending on how you're
+
+54
+00:01:47,920 --> 00:01:51,920
+holding the cube so if your hand happens
+
+55
+00:01:49,680 --> 00:01:53,280
+to be here you can do it like you and if
+
+56
+00:01:51,920 --> 00:01:55,040
+your hands happen to be lower then you
+
+57
+00:01:53,280 --> 00:01:56,479
+can do it like you would do d so now
+
+58
+00:01:55,040 --> 00:01:58,399
+we'll do more advanced finger tricks and
+
+59
+00:01:56,479 --> 00:01:59,920
+this is to help when you have a specific
+
+60
+00:01:58,399 --> 00:02:02,240
+grip and you can't do the standard
+
+61
+00:01:59,920 --> 00:02:03,439
+finger trick for example for you you can
+
+62
+00:02:02,240 --> 00:02:04,799
+only do that when you write them as on
+
+63
+00:02:03,439 --> 00:02:06,479
+the front so if your right thumb's on
+
+64
+00:02:04,799 --> 00:02:08,080
+top then what you can do is pull with
+
+65
+00:02:06,479 --> 00:02:10,000
+you just like before except this is
+
+66
+00:02:08,080 --> 00:02:11,200
+gonna feel a little bit awkward at first
+
+67
+00:02:10,000 --> 00:02:11,920
+it is something you'll have to get used
+
+68
+00:02:11,200 --> 00:02:13,599
+to
+
+69
+00:02:11,920 --> 00:02:15,040
+another way you can do you is by pushing
+
+70
+00:02:13,599 --> 00:02:16,800
+with your left hand like this through
+
+71
+00:02:15,040 --> 00:02:18,560
+the back now this is especially hard and
+
+72
+00:02:16,800 --> 00:02:20,000
+requires a little bit more strength but
+
+73
+00:02:18,560 --> 00:02:21,920
+if you get used to it it's a really good
+
+74
+00:02:20,000 --> 00:02:23,360
+way to do it and one last way is similar
+
+75
+00:02:21,920 --> 00:02:24,959
+to how you turn one handed which is by
+
+76
+00:02:23,360 --> 00:02:26,720
+moving your left hand here which is
+
+77
+00:02:24,959 --> 00:02:28,319
+quite a big distance to move and then do
+
+78
+00:02:26,720 --> 00:02:30,239
+this so this might be a little bit
+
+79
+00:02:28,319 --> 00:02:32,640
+easier in the beginning but moving your
+
+80
+00:02:30,239 --> 00:02:34,879
+hand thus far usually is not a good idea
+
+81
+00:02:32,640 --> 00:02:37,040
+so it's good in some cases but generally
+
+82
+00:02:34,879 --> 00:02:39,120
+the best way to do it is either this way
+
+83
+00:02:37,040 --> 00:02:40,800
+or this way now if you're left on the
+
+84
+00:02:39,120 --> 00:02:42,800
+top and you want to do a u prime again
+
+85
+00:02:40,800 --> 00:02:43,920
+you have the same options as before if
+
+86
+00:02:42,800 --> 00:02:45,599
+your right thumbs on the bottom and you
+
+87
+00:02:43,920 --> 00:02:47,840
+want to do u again you can use your left
+
+88
+00:02:45,599 --> 00:02:49,599
+hand in either of these ways or you can
+
+89
+00:02:47,840 --> 00:02:51,680
+drag along with your ring or pinky
+
+90
+00:02:49,599 --> 00:02:53,760
+finger whichever you prefer like that
+
+91
+00:02:51,680 --> 00:02:55,599
+which should not be used very often but
+
+92
+00:02:53,760 --> 00:02:56,879
+it can be used situationally so here's
+
+93
+00:02:55,599 --> 00:02:58,480
+an example of how you can use these
+
+94
+00:02:56,879 --> 00:03:00,480
+finger tricks we have the cross done and
+
+95
+00:02:58,480 --> 00:03:02,560
+we want to insert this corner and this
+
+96
+00:03:00,480 --> 00:03:04,080
+edge so instead of re-gripping like this
+
+97
+00:03:02,560 --> 00:03:06,319
+every single time you want to do this to
+
+98
+00:03:04,080 --> 00:03:07,360
+do r u r prime so it's better to keep
+
+99
+00:03:06,319 --> 00:03:10,800
+your thumbs on the front and don't
+
+100
+00:03:07,360 --> 00:03:13,360
+regrip so r u r prime or you can do it
+
+101
+00:03:10,800 --> 00:03:15,280
+with your left hand r u r prime so
+
+102
+00:03:13,360 --> 00:03:16,640
+faster would look something like this
+
+103
+00:03:15,280 --> 00:03:18,319
+now the reason this is good is because
+
+104
+00:03:16,640 --> 00:03:20,319
+if you did this and wanted to transition
+
+105
+00:03:18,319 --> 00:03:21,440
+into this pair your right thumb being
+
+106
+00:03:20,319 --> 00:03:22,959
+here would be a little bit awkward and
+
+107
+00:03:21,440 --> 00:03:24,000
+you have to regrip again so you might as
+
+108
+00:03:22,959 --> 00:03:25,680
+well just keep your right thumb on the
+
+109
+00:03:24,000 --> 00:03:27,040
+front the whole time so if you wanted to
+
+110
+00:03:25,680 --> 00:03:29,599
+do this one followed by this one you
+
+111
+00:03:27,040 --> 00:03:31,599
+could do it very smoothly like this
+
+112
+00:03:29,599 --> 00:03:33,519
+which avoids re-grips next is different
+
+113
+00:03:31,599 --> 00:03:36,239
+ways of doing d moves so i said that you
+
+114
+00:03:33,519 --> 00:03:38,080
+can do d like this but only if your
+
+115
+00:03:36,239 --> 00:03:39,599
+thumbs are on the front now what if you
+
+116
+00:03:38,080 --> 00:03:41,519
+wanted to do d prime with your right
+
+117
+00:03:39,599 --> 00:03:43,760
+hand but your thumb was not on the front
+
+118
+00:03:41,519 --> 00:03:45,440
+then instead you can use your other hand
+
+119
+00:03:43,760 --> 00:03:47,200
+and do a reverse push now this is a
+
+120
+00:03:45,440 --> 00:03:49,120
+really important one it is hard to learn
+
+121
+00:03:47,200 --> 00:03:52,560
+as well but it's when you put your ring
+
+122
+00:03:49,120 --> 00:03:53,840
+finger here and push backwards like that
+
+123
+00:03:52,560 --> 00:03:54,799
+and with right hand it would look like
+
+124
+00:03:53,840 --> 00:03:56,400
+this
+
+125
+00:03:54,799 --> 00:03:59,040
+so this is important for algorithms such
+
+126
+00:03:56,400 --> 00:04:02,080
+as oll with d moves so this oll with the
+
+127
+00:03:59,040 --> 00:04:04,159
+headlights here would go like this r2 d
+
+128
+00:04:02,080 --> 00:04:05,840
+and then here
+
+129
+00:04:04,159 --> 00:04:07,840
+we would do d prime the other way
+
+130
+00:04:05,840 --> 00:04:09,200
+because your right hand right thumb is
+
+131
+00:04:07,840 --> 00:04:10,879
+not on the front so you would have to do
+
+132
+00:04:09,200 --> 00:04:13,959
+it with your other hand and then finish
+
+133
+00:04:10,879 --> 00:04:13,959
+the algorithm
+
+134
+00:04:14,080 --> 00:04:17,519
+another example is for the e permutation
+
+135
+00:04:16,160 --> 00:04:19,840
+where these two corners and these two
+
+136
+00:04:17,519 --> 00:04:21,840
+corners swap what you want to do is like
+
+137
+00:04:19,840 --> 00:04:23,919
+this
+
+138
+00:04:21,840 --> 00:04:25,280
+ring finger like that then for the next
+
+139
+00:04:23,919 --> 00:04:26,639
+d move you want to go back with your
+
+140
+00:04:25,280 --> 00:04:27,759
+ring finger the other way because your
+
+141
+00:04:26,639 --> 00:04:29,759
+right thumb's on the bottom and it
+
+142
+00:04:27,759 --> 00:04:32,880
+cannot do this without re-gripping
+
+143
+00:04:29,759 --> 00:04:35,919
+then followed with ring finger here
+
+144
+00:04:32,880 --> 00:04:37,280
+and then ring finger back
+
+145
+00:04:35,919 --> 00:04:39,520
+and lastly we have moves that don't
+
+146
+00:04:37,280 --> 00:04:41,840
+affect grip but just make things faster
+
+147
+00:04:39,520 --> 00:04:44,080
+so the first one is u2 which is done
+
+148
+00:04:41,840 --> 00:04:45,280
+with index finger and then middle finger
+
+149
+00:04:44,080 --> 00:04:47,040
+the middle finger parts a little bit
+
+150
+00:04:45,280 --> 00:04:48,479
+hard to time when you're doing it really
+
+151
+00:04:47,040 --> 00:04:50,080
+fast but this will take a lot of
+
+152
+00:04:48,479 --> 00:04:52,479
+practice and also you should be able to
+
+153
+00:04:50,080 --> 00:04:54,080
+do youtube with your other hand as well
+
+154
+00:04:52,479 --> 00:04:55,440
+there are other ways to do youtube which
+
+155
+00:04:54,080 --> 00:04:57,199
+is like pushing with your index finger
+
+156
+00:04:55,440 --> 00:04:59,280
+all the way here but again that requires
+
+157
+00:04:57,199 --> 00:05:00,880
+a large amount of distance to travel so
+
+158
+00:04:59,280 --> 00:05:02,800
+it's usually better to just do it with
+
+159
+00:05:00,880 --> 00:05:04,639
+two fingers and then with d2 we have a
+
+160
+00:05:02,800 --> 00:05:07,919
+similar idea you can use your pinky
+
+161
+00:05:04,639 --> 00:05:09,120
+finger followed by your ring finger
+
+162
+00:05:07,919 --> 00:05:11,120
+and another way which i personally
+
+163
+00:05:09,120 --> 00:05:13,440
+prefer is ring finger followed by pinky
+
+164
+00:05:11,120 --> 00:05:15,680
+finger so for a permutations like this
+
+165
+00:05:13,440 --> 00:05:17,360
+when you have to do d2 twice it can save
+
+166
+00:05:15,680 --> 00:05:20,080
+a lot of time to do double flex so with
+
+167
+00:05:17,360 --> 00:05:21,520
+single flicks it would look like this
+
+168
+00:05:20,080 --> 00:05:21,860
+and with double flicks it can look like
+
+169
+00:05:21,520 --> 00:05:23,360
+this
+
+170
+00:05:21,860 --> 00:05:24,960
+[Applause]
+
+171
+00:05:23,360 --> 00:05:26,479
+now for m moves they're not that common
+
+172
+00:05:24,960 --> 00:05:28,000
+but some plls use it so you should
+
+173
+00:05:26,479 --> 00:05:30,240
+definitely know how to do them quickly
+
+174
+00:05:28,000 --> 00:05:32,160
+so for m prime which goes upwards you
+
+175
+00:05:30,240 --> 00:05:34,400
+use your ring finger
+
+176
+00:05:32,160 --> 00:05:36,240
+now for m this is not a very common move
+
+177
+00:05:34,400 --> 00:05:37,600
+to do but if you have algorithms that
+
+178
+00:05:36,240 --> 00:05:40,000
+use it then you should learn it and
+
+179
+00:05:37,600 --> 00:05:42,160
+that's with your middle finger go down
+
+180
+00:05:40,000 --> 00:05:45,440
+like this from the back so go from here
+
+181
+00:05:42,160 --> 00:05:47,280
+and push all the way up to the back here
+
+182
+00:05:45,440 --> 00:05:49,360
+and then for m2 which is very important
+
+183
+00:05:47,280 --> 00:05:51,360
+is ring finger followed by middle finger
+
+184
+00:05:49,360 --> 00:05:52,960
+so ring like this and then middle like
+
+185
+00:05:51,360 --> 00:05:54,720
+this
+
+186
+00:05:52,960 --> 00:05:56,319
+so an example of using mu moves is for
+
+187
+00:05:54,720 --> 00:05:58,479
+this pll which some people prefer to do
+
+188
+00:05:56,319 --> 00:06:00,400
+rnu moves but some people prefer to do m
+
+189
+00:05:58,479 --> 00:06:02,639
+and u moves so the mu version would go
+
+190
+00:06:00,400 --> 00:06:03,680
+like this m2
+
+191
+00:06:02,639 --> 00:06:06,319
+u prime
+
+192
+00:06:03,680 --> 00:06:08,319
+m by pushing over to the back like this
+
+193
+00:06:06,319 --> 00:06:10,400
+u2 m prime
+
+194
+00:06:08,319 --> 00:06:12,000
+u prime m2
+
+195
+00:06:10,400 --> 00:06:13,039
+if you're not already doing m and u
+
+196
+00:06:12,000 --> 00:06:15,440
+moves then you should not do that
+
+197
+00:06:13,039 --> 00:06:17,440
+special m finger trick instead we just
+
+198
+00:06:15,440 --> 00:06:20,319
+started off for this m move you should
+
+199
+00:06:17,440 --> 00:06:22,240
+do it like this y r prime r so do it as
+
+200
+00:06:20,319 --> 00:06:23,680
+two moves because it's faster to do that
+
+201
+00:06:22,240 --> 00:06:25,520
+than it is to re-grip your whole hand
+
+202
+00:06:23,680 --> 00:06:26,960
+and do this and then try to reset it so
+
+203
+00:06:25,520 --> 00:06:28,720
+this algorithm faster would look like
+
+204
+00:06:26,960 --> 00:06:30,240
+this
+
+205
+00:06:28,720 --> 00:06:31,919
+however for something like this oll
+
+206
+00:06:30,240 --> 00:06:34,080
+where there's an m prime in the middle
+
+207
+00:06:31,919 --> 00:06:35,680
+typically for m prime it's fine to do
+
+208
+00:06:34,080 --> 00:06:38,319
+the ring finger finger trick so that
+
+209
+00:06:35,680 --> 00:06:38,319
+would be like this
+
+210
+00:06:40,479 --> 00:06:45,039
+similar to m for m2 it requires you to
+
+211
+00:06:43,280 --> 00:06:46,479
+regrip your whole hand so for an
+
+212
+00:06:45,039 --> 00:06:48,160
+algorithm like this where there's an m2
+
+213
+00:06:46,479 --> 00:06:49,919
+in the middle then what you should do is
+
+214
+00:06:48,160 --> 00:06:51,520
+a different sort of m2 which is just m
+
+215
+00:06:49,919 --> 00:06:53,840
+prime m prime with two different hands
+
+216
+00:06:51,520 --> 00:06:57,560
+so m prime and prime
+
+217
+00:06:53,840 --> 00:06:57,560
+so that goes like this
+
+218
+00:07:00,570 --> 00:07:03,280
+[Applause]
+
+219
+00:07:02,160 --> 00:07:04,720
+so here i'm going to show a few more
+
+220
+00:07:03,280 --> 00:07:06,080
+finger tricks and in general you just
+
+221
+00:07:04,720 --> 00:07:07,759
+have to be creative with how you do
+
+222
+00:07:06,080 --> 00:07:09,919
+algorithms try to reduce the amount of
+
+223
+00:07:07,759 --> 00:07:11,440
+regrips you do and in f2l try to keep
+
+224
+00:07:09,919 --> 00:07:12,720
+your thumbs on the front those are the
+
+225
+00:07:11,440 --> 00:07:14,240
+most important things and if you're
+
+226
+00:07:12,720 --> 00:07:15,680
+doing those then you're probably doing
+
+227
+00:07:14,240 --> 00:07:17,120
+the right finger tricks now if you're
+
+228
+00:07:15,680 --> 00:07:18,479
+learning a brand new finger trick like
+
+229
+00:07:17,120 --> 00:07:21,280
+how to do youtube or how to do a
+
+230
+00:07:18,479 --> 00:07:23,919
+specific type of like push move then my
+
+231
+00:07:21,280 --> 00:07:25,520
+recommendation is that when you scramble
+
+232
+00:07:23,919 --> 00:07:27,919
+don't use what the computer gives you
+
+233
+00:07:25,520 --> 00:07:29,440
+but instead just hand scramble randomly
+
+234
+00:07:27,919 --> 00:07:30,960
+and when you hand scramble try to
+
+235
+00:07:29,440 --> 00:07:32,560
+incorporate the new finger trick that
+
+236
+00:07:30,960 --> 00:07:34,639
+you're learning just use it in a whole
+
+237
+00:07:32,560 --> 00:07:36,319
+bunch of situations and try to get used
+
+238
+00:07:34,639 --> 00:07:37,680
+to it that way so that's it for my tips
+
+239
+00:07:36,319 --> 00:07:39,039
+on finger tricks and if you want to just
+
+240
+00:07:37,680 --> 00:07:41,520
+see all the finger tricks i use you can
+
+241
+00:07:39,039 --> 00:07:43,120
+go check out my oll and pll algorithm
+
+242
+00:07:41,520 --> 00:07:44,639
+videos thanks for watching leave a
+
+243
+00:07:43,120 --> 00:07:48,520
+comment if you have any questions and
+
+244
+00:07:44,639 --> 00:07:48,520
+i'll see you guys next time
+
+245
+00:08:03,199 --> 00:08:05,280
+you
+

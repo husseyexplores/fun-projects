@@ -1,0 +1,1232 @@
+1
+00:00:00,000 --> 00:00:04,170
+learning to become a speed cuber can be
+
+2
+00:00:02,310 --> 00:00:06,000
+very overwhelming as there's so much
+
+3
+00:00:04,170 --> 00:00:09,269
+knowledge and it's hard to know how to
+
+4
+00:00:06,000 --> 00:00:12,059
+approach this for the SI fob method the
+
+5
+00:00:09,269 --> 00:00:14,700
+four main steps are the cross f - L o L
+
+6
+00:00:12,059 --> 00:00:16,619
+L and PLL and to make the transition
+
+7
+00:00:14,700 --> 00:00:18,600
+easier there are beginner versions of
+
+8
+00:00:16,619 --> 00:00:20,070
+these steps this doesn't just apply to C
+
+9
+00:00:18,600 --> 00:00:22,050
+flop if you look at a method like ruh
+
+10
+00:00:20,070 --> 00:00:24,180
+it's very similar but this video will be
+
+11
+00:00:22,050 --> 00:00:25,920
+focused on C flop of course you could
+
+12
+00:00:24,180 --> 00:00:27,359
+learn these in any order you want and
+
+13
+00:00:25,920 --> 00:00:29,820
+you'll end up in the same place I
+
+14
+00:00:27,359 --> 00:00:32,070
+learned in a really stupid order and I'm
+
+15
+00:00:29,820 --> 00:00:34,260
+fine so don't worry too much about
+
+16
+00:00:32,070 --> 00:00:35,820
+sticking to any order but having all
+
+17
+00:00:34,260 --> 00:00:37,559
+this is overwhelming and it's good to
+
+18
+00:00:35,820 --> 00:00:38,879
+have at least somewhat of a structure
+
+19
+00:00:37,559 --> 00:00:41,190
+that you can stick to if you're unsure
+
+20
+00:00:38,879 --> 00:00:42,989
+in this video I'll go over an order of
+
+21
+00:00:41,190 --> 00:00:44,670
+steps that I recommend and also show you
+
+22
+00:00:42,989 --> 00:00:46,530
+the basic idea of what each of these
+
+23
+00:00:44,670 --> 00:00:47,910
+steps are if you've never seen them the
+
+24
+00:00:46,530 --> 00:00:50,219
+first thing I recommend learning is
+
+25
+00:00:47,910 --> 00:00:51,870
+beginner f2l after you make the cross
+
+26
+00:00:50,219 --> 00:00:53,640
+and flip the cube over in the beginner
+
+27
+00:00:51,870 --> 00:00:55,350
+method you would insert a corner into
+
+28
+00:00:53,640 --> 00:00:56,820
+the first layer and then an edge into
+
+29
+00:00:55,350 --> 00:00:58,620
+the second layer once your first layer
+
+30
+00:00:56,820 --> 00:00:59,969
+is done but with f2 well you could do
+
+31
+00:00:58,620 --> 00:01:02,609
+those at the same time and that would
+
+32
+00:00:59,969 --> 00:01:04,080
+look like this the basic idea for how
+
+33
+00:01:02,609 --> 00:01:05,339
+this works is there are a few ways of
+
+34
+00:01:04,080 --> 00:01:07,020
+putting this corner in here but we'll
+
+35
+00:01:05,339 --> 00:01:09,630
+just look at one of them and that is if
+
+36
+00:01:07,020 --> 00:01:11,369
+you put it in like this when I do that
+
+37
+00:01:09,630 --> 00:01:13,530
+pay attention to the edge here how it
+
+38
+00:01:11,369 --> 00:01:16,560
+goes away and a different edge replaces
+
+39
+00:01:13,530 --> 00:01:17,790
+it so the edge that came in with it look
+
+40
+00:01:16,560 --> 00:01:19,560
+where it came from and came from right
+
+41
+00:01:17,790 --> 00:01:21,030
+here so if we just make sure that the
+
+42
+00:01:19,560 --> 00:01:23,580
+correct edge the or the green that
+
+43
+00:01:21,030 --> 00:01:25,530
+belongs here is the one over here then
+
+44
+00:01:23,580 --> 00:01:26,939
+they'll go in together so in this case I
+
+45
+00:01:25,530 --> 00:01:30,270
+can add a few moves to make sure the
+
+46
+00:01:26,939 --> 00:01:32,729
+edge ends up here and then when I insert
+
+47
+00:01:30,270 --> 00:01:34,710
+this corner normally now I get them
+
+48
+00:01:32,729 --> 00:01:36,420
+together so the concept is not too bad
+
+49
+00:01:34,710 --> 00:01:38,009
+but to be able to actually use this in
+
+50
+00:01:36,420 --> 00:01:39,780
+solves is very hard which is why I
+
+51
+00:01:38,009 --> 00:01:41,460
+recommend learning it first because you
+
+52
+00:01:39,780 --> 00:01:43,350
+need the most amount of time to get used
+
+53
+00:01:41,460 --> 00:01:45,509
+to this after this you can start doing
+
+54
+00:01:43,350 --> 00:01:47,009
+cross on the bottom if you make the
+
+55
+00:01:45,509 --> 00:01:48,390
+cross on top it's easier to see the
+
+56
+00:01:47,009 --> 00:01:50,159
+cross but then you have to flip the cube
+
+57
+00:01:48,390 --> 00:01:52,049
+over and it's faster to make it on the
+
+58
+00:01:50,159 --> 00:01:53,369
+bottom making the cross efficiently can
+
+59
+00:01:52,049 --> 00:01:54,960
+get pretty complicated if you've never
+
+60
+00:01:53,369 --> 00:01:56,729
+done this before so I'll just show you
+
+61
+00:01:54,960 --> 00:01:58,409
+some of the most basic ideas to help you
+
+62
+00:01:56,729 --> 00:02:00,270
+with cross on bottom so first if you
+
+63
+00:01:58,409 --> 00:02:02,280
+have a piece like red here what you can
+
+64
+00:02:00,270 --> 00:02:04,560
+do instead of attaching it to its Center
+
+65
+00:02:02,280 --> 00:02:06,119
+and then moving it in what you can do is
+
+66
+00:02:04,560 --> 00:02:07,469
+just immediately put it into the cross
+
+67
+00:02:06,119 --> 00:02:09,660
+and then align it to the centre
+
+68
+00:02:07,469 --> 00:02:11,510
+afterwards here we have orange already
+
+69
+00:02:09,660 --> 00:02:13,370
+ready to go and then we have blue
+
+70
+00:02:11,510 --> 00:02:15,170
+again instead of moving it out and then
+
+71
+00:02:13,370 --> 00:02:17,000
+putting it to blue what we can do is
+
+72
+00:02:15,170 --> 00:02:19,040
+just get the blue spot which if it's
+
+73
+00:02:17,000 --> 00:02:21,590
+right here we can get that one right
+
+74
+00:02:19,040 --> 00:02:24,739
+over here then put blue in that spot and
+
+75
+00:02:21,590 --> 00:02:26,599
+move this all back then another
+
+76
+00:02:24,739 --> 00:02:28,220
+important idea is if you have this on
+
+77
+00:02:26,599 --> 00:02:30,079
+top in a way where if you just put it in
+
+78
+00:02:28,220 --> 00:02:34,250
+it would be flipped and you can move it
+
+79
+00:02:30,079 --> 00:02:35,480
+to the side and do our prime F R once
+
+80
+00:02:34,250 --> 00:02:37,099
+you can do the cross on the bottom the
+
+81
+00:02:35,480 --> 00:02:39,079
+way I've shown one piece at a time
+
+82
+00:02:37,099 --> 00:02:41,090
+you can gradually start to pick up more
+
+83
+00:02:39,079 --> 00:02:42,920
+tricks from the videos that I have next
+
+84
+00:02:41,090 --> 00:02:45,859
+I recommend learning beginner Olo and
+
+85
+00:02:42,920 --> 00:02:47,540
+beginner PLL beginner ll uses two steps
+
+86
+00:02:45,859 --> 00:02:49,959
+to make the top all the same color the
+
+87
+00:02:47,540 --> 00:02:52,519
+first one would just make the cross and
+
+88
+00:02:49,959 --> 00:02:56,930
+the second step would finish off the
+
+89
+00:02:52,519 --> 00:02:58,639
+corners beginner PLL uses two steps to
+
+90
+00:02:56,930 --> 00:03:00,950
+solve the rest the first step would
+
+91
+00:02:58,639 --> 00:03:03,049
+solve all of the corner pieces so these
+
+92
+00:03:00,950 --> 00:03:04,670
+two right now can be solved and these
+
+93
+00:03:03,049 --> 00:03:07,790
+two are not so you would do one
+
+94
+00:03:04,670 --> 00:03:09,379
+algorithm that solves those and then you
+
+95
+00:03:07,790 --> 00:03:13,760
+would do one more algorithm that solved
+
+96
+00:03:09,379 --> 00:03:15,560
+it all of the edges this is where a lot
+
+97
+00:03:13,760 --> 00:03:17,419
+of newer cubes get discouraged learning
+
+98
+00:03:15,560 --> 00:03:18,949
+algorithms is not that fun that's kind
+
+99
+00:03:17,419 --> 00:03:20,389
+of true at first but if you didn't learn
+
+100
+00:03:18,949 --> 00:03:22,879
+algorithm as you wouldn't be able to do
+
+101
+00:03:20,389 --> 00:03:24,889
+stuff like this so at least two
+
+102
+00:03:22,879 --> 00:03:26,900
+spectators the coolest part about cubing
+
+103
+00:03:24,889 --> 00:03:28,370
+is the algorithms so learn them
+
+104
+00:03:26,900 --> 00:03:31,010
+once you've finished learning beginner
+
+105
+00:03:28,370 --> 00:03:34,310
+co-op you can either go for advanced f2l
+
+106
+00:03:31,010 --> 00:03:36,349
+or full PLL the main idea for advanced
+
+107
+00:03:34,310 --> 00:03:38,000
+f2l is saving one step from beginner
+
+108
+00:03:36,349 --> 00:03:39,919
+after well it's four cases like this
+
+109
+00:03:38,000 --> 00:03:41,690
+where an edge or corner is in the wrong
+
+110
+00:03:39,919 --> 00:03:43,190
+slot and the other one is on top for
+
+111
+00:03:41,690 --> 00:03:45,410
+beginner after well this is not covered
+
+112
+00:03:43,190 --> 00:03:47,120
+you just take the piece out and put them
+
+113
+00:03:45,410 --> 00:03:48,709
+both on top and then work with whatever
+
+114
+00:03:47,120 --> 00:03:50,359
+you have here to start pairing them with
+
+115
+00:03:48,709 --> 00:03:52,220
+the advanced f2 well the first thing you
+
+116
+00:03:50,359 --> 00:03:54,079
+do always pairs them up which means even
+
+117
+00:03:52,220 --> 00:03:55,370
+just taking something out to the top you
+
+118
+00:03:54,079 --> 00:03:57,709
+have to do it in a different way that
+
+119
+00:03:55,370 --> 00:04:00,680
+ends up pairing them up to be inserted
+
+120
+00:03:57,709 --> 00:04:02,720
+right away then there's full PLL which
+
+121
+00:04:00,680 --> 00:04:03,019
+solves everything after all in just one
+
+122
+00:04:02,720 --> 00:04:05,000
+step
+
+123
+00:04:03,019 --> 00:04:06,379
+you have to learn 21 algorithms for this
+
+124
+00:04:05,000 --> 00:04:08,629
+but that includes the six beginner
+
+125
+00:04:06,379 --> 00:04:09,769
+algorithms so it's only 15 more and a
+
+126
+00:04:08,629 --> 00:04:10,250
+lot of them are very similar to each
+
+127
+00:04:09,769 --> 00:04:15,530
+other
+
+128
+00:04:10,250 --> 00:04:16,639
+so for example this one for advanced f2
+
+129
+00:04:15,530 --> 00:04:18,650
+well in full PLL
+
+130
+00:04:16,639 --> 00:04:20,209
+I recommend learning a bit of both and
+
+131
+00:04:18,650 --> 00:04:22,099
+kind of going back and forth between the
+
+132
+00:04:20,209 --> 00:04:23,539
+two because it's hard to learn either of
+
+133
+00:04:22,099 --> 00:04:25,010
+these all at once these are both
+
+134
+00:04:23,539 --> 00:04:27,200
+difficult steps to conquer
+
+135
+00:04:25,010 --> 00:04:28,790
+so take them both slowly after this or
+
+136
+00:04:27,200 --> 00:04:30,860
+all throughout learning this you can
+
+137
+00:04:28,790 --> 00:04:32,540
+work on making your cross more efficient
+
+138
+00:04:30,860 --> 00:04:34,310
+for getting the cross done and as few
+
+139
+00:04:32,540 --> 00:04:35,540
+moves as possible there are a lot of
+
+140
+00:04:34,310 --> 00:04:37,220
+different little tricks you have to
+
+141
+00:04:35,540 --> 00:04:39,320
+learn the reason I don't recommend going
+
+142
+00:04:37,220 --> 00:04:41,180
+into this right away is because a lot of
+
+143
+00:04:39,320 --> 00:04:43,040
+little patterns you wouldn't see if you
+
+144
+00:04:41,180 --> 00:04:44,690
+were too new to this but once you've
+
+145
+00:04:43,040 --> 00:04:46,490
+been doing cross on the bottom for long
+
+146
+00:04:44,690 --> 00:04:48,230
+enough then a lot of these will be like
+
+147
+00:04:46,490 --> 00:04:50,060
+yeah I've seen that before and now I
+
+148
+00:04:48,230 --> 00:04:51,710
+know a way to solve it so I'll just show
+
+149
+00:04:50,060 --> 00:04:53,870
+you one example cross with some of the
+
+150
+00:04:51,710 --> 00:04:56,420
+tricks you could use here I have orange
+
+151
+00:04:53,870 --> 00:04:58,280
+and red kangaroo here but orange is in
+
+152
+00:04:56,420 --> 00:04:59,960
+the way so I would move orange to the
+
+153
+00:04:58,280 --> 00:05:01,190
+opposite side because red and orange
+
+154
+00:04:59,960 --> 00:05:03,530
+belong on opposite sides
+
+155
+00:05:01,190 --> 00:05:07,160
+then put red in like this but before I
+
+156
+00:05:03,530 --> 00:05:08,930
+do that I notice that blue and red go
+
+157
+00:05:07,160 --> 00:05:11,240
+like from left to right is blue red and
+
+158
+00:05:08,930 --> 00:05:13,220
+here's blue red so I can put blue on top
+
+159
+00:05:11,240 --> 00:05:14,630
+of red like this and get them in
+
+160
+00:05:13,220 --> 00:05:16,910
+together so that they are in the correct
+
+161
+00:05:14,630 --> 00:05:18,470
+order notice how I haven't aligned to
+
+162
+00:05:16,910 --> 00:05:20,210
+anything in the cross to be solved
+
+163
+00:05:18,470 --> 00:05:22,310
+because I don't need to I can save that
+
+164
+00:05:20,210 --> 00:05:24,110
+for the last move lastly I have green
+
+165
+00:05:22,310 --> 00:05:26,450
+set up right here which I can put into
+
+166
+00:05:24,110 --> 00:05:28,370
+the back and then I can align the cross
+
+167
+00:05:26,450 --> 00:05:30,200
+at the end and all of them are in the
+
+168
+00:05:28,370 --> 00:05:32,060
+right spot this is the type of thing
+
+169
+00:05:30,200 --> 00:05:34,160
+that is very hard to pick up just from
+
+170
+00:05:32,060 --> 00:05:36,080
+doing normal solves you have to do a lot
+
+171
+00:05:34,160 --> 00:05:37,820
+of dedicated practice to just the cross
+
+172
+00:05:36,080 --> 00:05:39,530
+but if you put in enough work you'll
+
+173
+00:05:37,820 --> 00:05:41,030
+find that making an efficient cross you
+
+174
+00:05:39,530 --> 00:05:43,730
+can kind of start doing it every time
+
+175
+00:05:41,030 --> 00:05:45,380
+versus f2 lol LP ll those steps are
+
+176
+00:05:43,730 --> 00:05:47,450
+actually much harder to get good at and
+
+177
+00:05:45,380 --> 00:05:49,130
+of course the last step is to learn ful
+
+178
+00:05:47,450 --> 00:05:50,690
+all oh and I probably don't need to show
+
+179
+00:05:49,130 --> 00:05:52,850
+you what that is now that's not the end
+
+180
+00:05:50,690 --> 00:05:55,370
+as just learning the steps to solve the
+
+181
+00:05:52,850 --> 00:05:57,350
+cube is actually not enough and if I
+
+182
+00:05:55,370 --> 00:05:59,720
+were to make this more realistic full
+
+183
+00:05:57,350 --> 00:06:01,670
+all L would not be here yet in fact I
+
+184
+00:05:59,720 --> 00:06:03,620
+throw in a lot of little things that you
+
+185
+00:06:01,670 --> 00:06:05,390
+have to know which are equally as
+
+186
+00:06:03,620 --> 00:06:07,760
+important as all of these steps the
+
+187
+00:06:05,390 --> 00:06:09,920
+first thing is as you learn advanced f2l
+
+188
+00:06:07,760 --> 00:06:11,660
+and full PLL you should also learn some
+
+189
+00:06:09,920 --> 00:06:12,980
+advanced finger tricks the most
+
+190
+00:06:11,660 --> 00:06:15,230
+important advanced finger tricks to
+
+191
+00:06:12,980 --> 00:06:17,720
+learn are you to flicks with either of
+
+192
+00:06:15,230 --> 00:06:19,340
+your hands and also doing D moves with
+
+193
+00:06:17,720 --> 00:06:20,690
+either of your hands and then the one
+
+194
+00:06:19,340 --> 00:06:22,730
+finger trick that people tend to
+
+195
+00:06:20,690 --> 00:06:25,700
+underestimate at this level is this
+
+196
+00:06:22,730 --> 00:06:27,140
+finger trick I know it feels really
+
+197
+00:06:25,700 --> 00:06:29,330
+awkward at first but it's one of the
+
+198
+00:06:27,140 --> 00:06:31,190
+most important ones take this advanced F
+
+199
+00:06:29,330 --> 00:06:32,990
+12 case for example if I were to do this
+
+200
+00:06:31,190 --> 00:06:35,650
+in a beginner finger trick way then I
+
+201
+00:06:32,990 --> 00:06:35,650
+would do it like this
+
+202
+00:06:37,000 --> 00:06:40,660
+notice how there were to regrip sin
+
+203
+00:06:39,190 --> 00:06:42,010
+there and a regrip is actually slower
+
+204
+00:06:40,660 --> 00:06:44,020
+than one move because I can do this
+
+205
+00:06:42,010 --> 00:06:45,910
+slower that I can do this so by using
+
+206
+00:06:44,020 --> 00:06:47,650
+basic finger tricks forcing me to regrip
+
+207
+00:06:45,910 --> 00:06:49,900
+twice here it's actually like I have a
+
+208
+00:06:47,650 --> 00:06:51,370
+less efficient f2l so saving moves
+
+209
+00:06:49,900 --> 00:06:53,350
+enough to well is not all you have to
+
+210
+00:06:51,370 --> 00:06:54,940
+save three grips as well so that's where
+
+211
+00:06:53,350 --> 00:06:57,010
+this finger trick comes in you move your
+
+212
+00:06:54,940 --> 00:06:58,980
+hand up then do this index finger move
+
+213
+00:06:57,010 --> 00:07:01,510
+while your thumb is still on top and
+
+214
+00:06:58,980 --> 00:07:02,260
+then insert like this and in total
+
+215
+00:07:01,510 --> 00:07:05,410
+there's no regrets
+
+216
+00:07:02,260 --> 00:07:08,110
+so the beginner way and the advanced way
+
+217
+00:07:05,410 --> 00:07:09,610
+and I'm sure you can see how the same
+
+218
+00:07:08,110 --> 00:07:11,230
+idea applies to all parts of yourself
+
+219
+00:07:09,610 --> 00:07:13,630
+like PLL so if I were to do this
+
+220
+00:07:11,230 --> 00:07:15,130
+algorithm like this it saves me the
+
+221
+00:07:13,630 --> 00:07:16,900
+regrip in the beginning by letting me
+
+222
+00:07:15,130 --> 00:07:18,370
+keep my thumbs on front but if I were to
+
+223
+00:07:16,900 --> 00:07:20,500
+start like this that would be a regrip
+
+224
+00:07:18,370 --> 00:07:22,240
+to start then before learning full ole
+
+225
+00:07:20,500 --> 00:07:24,190
+ole you'll actually find that full level
+
+226
+00:07:22,240 --> 00:07:25,840
+is one of the less important things here
+
+227
+00:07:24,190 --> 00:07:28,570
+before learning that I recommend getting
+
+228
+00:07:25,840 --> 00:07:30,040
+started on F 2 a look ahead before
+
+229
+00:07:28,570 --> 00:07:32,140
+learning aft well look ahead you have to
+
+230
+00:07:30,040 --> 00:07:34,030
+be very fluent at your current effort of
+
+231
+00:07:32,140 --> 00:07:35,290
+all cases so good at them that you don't
+
+232
+00:07:34,030 --> 00:07:36,430
+even have to think about them and the
+
+233
+00:07:35,290 --> 00:07:38,770
+reason for that will become very obvious
+
+234
+00:07:36,430 --> 00:07:40,360
+so here's an F - all pair and if you're
+
+235
+00:07:38,770 --> 00:07:42,880
+a beginner at this you would think line
+
+236
+00:07:40,360 --> 00:07:44,919
+up the edge put the corner on top and
+
+237
+00:07:42,880 --> 00:07:46,240
+insert into the back but once you're so
+
+238
+00:07:44,919 --> 00:07:47,830
+good enough to all that this is just
+
+239
+00:07:46,240 --> 00:07:50,470
+muscle memory all you'll think is oh
+
+240
+00:07:47,830 --> 00:07:52,030
+that's this and if you're at that point
+
+241
+00:07:50,470 --> 00:07:53,979
+then there's no need to look at this
+
+242
+00:07:52,030 --> 00:07:55,390
+anymore you already know how to solve it
+
+243
+00:07:53,979 --> 00:07:57,310
+so then you can start looking at the
+
+244
+00:07:55,390 --> 00:07:58,840
+next thing which for example is these
+
+245
+00:07:57,310 --> 00:08:01,300
+two I already know how to solve these
+
+246
+00:07:58,840 --> 00:08:04,390
+two so right afterwards I can go into
+
+247
+00:08:01,300 --> 00:08:06,040
+this set them up parrot and oh I see
+
+248
+00:08:04,390 --> 00:08:07,930
+these so I'll go into that right away
+
+249
+00:08:06,040 --> 00:08:09,220
+afterwards there are so many little
+
+250
+00:08:07,930 --> 00:08:11,320
+aspects to look ahead involving
+
+251
+00:08:09,220 --> 00:08:12,910
+prediction and being able to set things
+
+252
+00:08:11,320 --> 00:08:14,500
+up in a way where it's easier to look at
+
+253
+00:08:12,910 --> 00:08:15,940
+the next thing so I'll leave that here
+
+254
+00:08:14,500 --> 00:08:17,680
+for now but I have a ton of videos on
+
+255
+00:08:15,940 --> 00:08:19,510
+look ahead if you want to explore more
+
+256
+00:08:17,680 --> 00:08:21,700
+keep in mind that look ahead does not
+
+257
+00:08:19,510 --> 00:08:23,620
+work unless you are already very fluent
+
+258
+00:08:21,700 --> 00:08:25,000
+with how to solve your f2 ball cases you
+
+259
+00:08:23,620 --> 00:08:26,680
+can't think about what you're solving as
+
+260
+00:08:25,000 --> 00:08:28,630
+you think about the next thing you have
+
+261
+00:08:26,680 --> 00:08:30,160
+to pick one so make sure you keep that
+
+262
+00:08:28,630 --> 00:08:32,050
+in mind because if you try to start to
+
+263
+00:08:30,160 --> 00:08:33,760
+look ahead before you're very fluent at
+
+264
+00:08:32,050 --> 00:08:35,650
+all your cases then it will probably
+
+265
+00:08:33,760 --> 00:08:37,150
+just slow down your progress next I'll
+
+266
+00:08:35,650 --> 00:08:39,400
+mention a few things that you can look
+
+267
+00:08:37,150 --> 00:08:41,110
+forward to after full Olo I won't go too
+
+268
+00:08:39,400 --> 00:08:42,760
+far into this because if you're actually
+
+269
+00:08:41,110 --> 00:08:44,740
+at the step you'll probably have some
+
+270
+00:08:42,760 --> 00:08:46,300
+idea of what these are already but just
+
+271
+00:08:44,740 --> 00:08:47,830
+some things to look out for is learning
+
+272
+00:08:46,300 --> 00:08:50,000
+some more algorithm sets for easier
+
+273
+00:08:47,830 --> 00:08:52,220
+cases like winter variation see
+
+274
+00:08:50,000 --> 00:08:54,050
+or VLS you can learn some of these
+
+275
+00:08:52,220 --> 00:08:56,450
+before all if you want but don't learn
+
+276
+00:08:54,050 --> 00:08:58,880
+too many of them as ll is more important
+
+277
+00:08:56,450 --> 00:09:00,770
+then there's optimizing your Ola and PL
+
+278
+00:08:58,880 --> 00:09:02,780
+o algorithms whether it's finger tricks
+
+279
+00:09:00,770 --> 00:09:04,220
+or just learning a new algorithm because
+
+280
+00:09:02,780 --> 00:09:06,080
+you didn't like the one you first picked
+
+281
+00:09:04,220 --> 00:09:07,910
+that's completely normal and that's why
+
+282
+00:09:06,080 --> 00:09:09,650
+I recommend learning any algorithm
+
+283
+00:09:07,910 --> 00:09:11,210
+before learning the right algorithm
+
+284
+00:09:09,650 --> 00:09:12,500
+because a lot of times you end up
+
+285
+00:09:11,210 --> 00:09:13,790
+picking when you don't like anyway so
+
+286
+00:09:12,500 --> 00:09:15,170
+there's no point in thinking about it
+
+287
+00:09:13,790 --> 00:09:17,150
+too much in the beginning and then
+
+288
+00:09:15,170 --> 00:09:19,460
+there's reducing the pause between cross
+
+289
+00:09:17,150 --> 00:09:21,560
+and f12 which is called cross 2f - well
+
+290
+00:09:19,460 --> 00:09:23,240
+transition or predicting first pair
+
+291
+00:09:21,560 --> 00:09:25,310
+don't even think about this until you
+
+292
+00:09:23,240 --> 00:09:27,050
+can plan your entire cross + good finger
+
+293
+00:09:25,310 --> 00:09:29,150
+tricks for it during the 15 seconds of
+
+294
+00:09:27,050 --> 00:09:31,700
+inspection this is at least two maybe
+
+295
+00:09:29,150 --> 00:09:33,110
+three times as hard and is impossible if
+
+296
+00:09:31,700 --> 00:09:34,970
+you don't have a lot of experience
+
+297
+00:09:33,110 --> 00:09:36,620
+already so that's about it I hope it
+
+298
+00:09:34,970 --> 00:09:37,730
+provided you with a good roadmap if
+
+299
+00:09:36,620 --> 00:09:39,590
+you're trying to learn speedcubing
+
+300
+00:09:37,730 --> 00:09:41,630
+remember you do not have to strictly
+
+301
+00:09:39,590 --> 00:09:43,730
+follow this order as if you're trying
+
+302
+00:09:41,630 --> 00:09:45,860
+your fastest to improve having fun and
+
+303
+00:09:43,730 --> 00:09:47,300
+being motivated is a huge part of it you
+
+304
+00:09:45,860 --> 00:09:49,580
+can follow this roadmap if you're unsure
+
+305
+00:09:47,300 --> 00:09:51,110
+but remember to follow your heart thanks
+
+306
+00:09:49,580 --> 00:09:53,260
+for watching and I'll see you guys next
+
+307
+00:09:51,110 --> 00:09:53,260
+time
+
+308
+00:09:59,340 --> 00:10:01,400
+you
+

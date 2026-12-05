@@ -1,0 +1,1201 @@
+1
+00:00:00,040 --> 00:00:03,560
+The first four cases you should\h
+already know from beginner f2l
+
+2
+00:00:03,560 --> 00:00:06,280
+but I'm still going to give\h
+you some extra tips for them
+
+3
+00:00:06,280 --> 00:00:14,600
+this free pair we can insert by\h
+doing ( U R U' R' ) just like that
+
+4
+00:00:14,600 --> 00:00:17,080
+however there's a second\h
+easy way to insert this pair
+
+5
+00:00:17,080 --> 00:00:21,400
+it goes like ( R' F R F' )
+
+6
+00:00:21,400 --> 00:00:22,680
+this is also called a "Sledge"
+
+7
+00:00:22,680 --> 00:00:24,400
+and the reason I'm telling\h
+you is because we're going\h\h
+
+8
+00:00:24,400 --> 00:00:29,960
+to use this technique for other cases as well
+
+9
+00:00:29,960 --> 00:00:30,200
+[Applause]
+
+10
+00:00:30,200 --> 00:00:31,680
+now the same case from the other side
+
+11
+00:00:31,680 --> 00:00:35,320
+so what we can do is just move\h
+the pair out of the way and rotate
+
+12
+00:00:35,320 --> 00:00:36,440
+and doing these moves together
+
+13
+00:00:36,440 --> 00:00:44,720
+it kind of becomes a ( d' ) and\h
+then you can insert the pair
+
+14
+00:00:44,720 --> 00:00:46,680
+however from this side we can also do a Sledge
+ \h
+
+15
+00:00:46,680 --> 00:00:49,440
+but then it's called a\h
+"Hedge" and it goes like this
+
+16
+00:00:49,440 --> 00:00:58,680
+pull with your thumb ( F R' F' R ) just like that
+
+17
+00:00:58,680 --> 00:01:01,520
+then your normal insert just just like this
+
+18
+00:01:01,520 --> 00:01:08,040
+just make sure that you use a\h
+pinch move to avoid a regrip
+
+19
+00:01:08,040 --> 00:01:16,040
+and then for the insert on this\h
+side you can just do ( F' U' F )
+
+20
+00:01:16,040 --> 00:01:23,640
+or alternatively you can just rotate\h
+and doing it with L moves like that
+
+21
+00:01:23,640 --> 00:01:28,360
+now I'm going to cover all of the cases where\h
+both pieces are in the top layer but not connected
+
+22
+00:01:28,360 --> 00:01:31,880
+now for almost all of the cases in\h
+this video there will be two steps
+
+23
+00:01:31,880 --> 00:01:35,040
+the first step is going to be setting\h
+up the pieces into an easy insert
+
+24
+00:01:35,040 --> 00:01:37,000
+and the second step is doing the insert
+
+25
+00:01:37,000 --> 00:01:40,640
+that's why you see two brackets:\h
+the setup moves and the insert
+
+26
+00:01:40,640 --> 00:01:42,600
+now a quick tip to identify cases
+
+27
+00:01:42,600 --> 00:01:45,200
+looking at the edge of the pieces we're solving if\h\h
+
+28
+00:01:45,200 --> 00:01:48,520
+the top color of the edge is\h
+the same as the front center
+
+29
+00:01:48,520 --> 00:01:49,680
+blue, blue
+
+30
+00:01:49,680 --> 00:01:52,720
+we can solve this pair using only R or U moves
+
+31
+00:01:52,720 --> 00:01:55,400
+for example right here we\h
+have the same colors facing up
+
+32
+00:01:55,400 --> 00:01:58,880
+so we can put the corner into the back, hide it
+
+33
+00:01:58,880 --> 00:02:00,600
+bring the edge next to the corner
+
+34
+00:02:00,600 --> 00:02:09,680
+so if we bring it back we created\h
+a pair and then solving the pair
+
+35
+00:02:09,680 --> 00:02:11,360
+now we have the same case but mirrored
+
+36
+00:02:11,360 --> 00:02:14,200
+and notice that almost all of\h
+the cases have a mirrored case
+
+37
+00:02:14,200 --> 00:02:17,960
+but this time the top color of the\h
+edge isn't the same as the front center
+
+38
+00:02:17,960 --> 00:02:23,200
+now if this happens we either need to\h
+rotate or use F moves in the solution
+
+39
+00:02:23,200 --> 00:02:28,160
+now for this case if we rotate to this side we\h
+can do the exact same solution but using L move
+
+40
+00:02:28,160 --> 00:02:33,080
+so put the corner into the back,\h
+hide it, bring the edge next to it
+
+41
+00:02:33,080 --> 00:02:36,560
+bringing the corner back\h
+and then solving the pair
+ \h
+
+42
+00:02:36,560 --> 00:02:44,040
+just like that
+
+43
+00:02:44,040 --> 00:02:47,480
+next up we'll have two cases\h
+that are almost exactly the same
+
+44
+00:02:47,480 --> 00:02:50,840
+the only difference is that the\h
+edge right now isn't here but here
+
+45
+00:02:50,840 --> 00:02:52,760
+so blue on top we don't have to rotate
+
+46
+00:02:52,760 --> 00:02:55,120
+we can put the corner in the back once again
+
+47
+00:02:55,120 --> 00:02:59,400
+hide it, bring the edge next to the\h
+corner, bringing the corner back
+
+48
+00:02:59,400 --> 00:03:08,800
+U2 and inserting the pair like that
+
+49
+00:03:08,800 --> 00:03:10,160
+now the same case from the other side
+
+50
+00:03:10,160 --> 00:03:14,640
+we have the same colors facing up but\h
+this time it's red so we have to rotate
+
+51
+00:03:14,640 --> 00:03:18,760
+put the corner into the back,\h
+hide it, put the edge next to it
+
+52
+00:03:18,760 --> 00:03:29,760
+bring the corner back and then\h
+solving the pair just like that
+
+53
+00:03:30,320 --> 00:03:33,320
+next up we'll have two cases\h
+where the top color isn't the same
+
+54
+00:03:33,320 --> 00:03:34,880
+so this time we don't want to create a pair
+
+55
+00:03:34,880 --> 00:03:38,640
+but we want to bring the edge over\h
+the corner so we have a three mover
+
+56
+00:03:38,640 --> 00:03:41,480
+and the way we do that is we\h
+can bring the corner in the back
+
+57
+00:03:41,480 --> 00:03:45,920
+and this time if you do an R, the corner is\h
+hidden so we can move the edge right there
+
+58
+00:03:45,920 --> 00:03:49,720
+bring the corner back and right\h
+now we have a simple three mover
+
+59
+00:03:49,720 --> 00:03:55,520
+just like that
+
+60
+00:03:55,520 --> 00:03:56,800
+same case from the other side
+
+61
+00:03:56,800 --> 00:04:00,040
+different colors facing up so we\h
+want to bring the edge right here
+
+62
+00:04:00,040 --> 00:04:03,400
+the way we can do this is by bringing\h
+the corner in the back once again
+
+63
+00:04:03,400 --> 00:04:06,120
+hiding it, putting the edge in this correct spot
+
+64
+00:04:06,120 --> 00:04:10,200
+bring the corner back and right now we\h
+can just solve this pair using F moves
+
+65
+00:04:10,200 --> 00:04:21,160
+or rotating whatever makes\h
+most sense in your solve
+
+66
+00:04:21,160 --> 00:04:23,960
+next up we'll have four cases\h
+where the white sticker faces up
+
+67
+00:04:23,960 --> 00:04:28,160
+and these are extremely easy because\h
+they're pretty much the same as beginner F2L
+
+68
+00:04:28,160 --> 00:04:31,960
+so what we're going to do is line\h
+up the edge to the center, like here
+
+69
+00:04:31,960 --> 00:04:34,960
+and notice blue is up so we don't have to rotate
+
+70
+00:04:34,960 --> 00:04:39,240
+we can hide the edge like this,\h
+bring the corner over the edge
+
+71
+00:04:39,240 --> 00:04:42,160
+bringing the edge back, which now forms a pair
+
+72
+00:04:42,160 --> 00:04:48,800
+and we can just solve the pair
+
+73
+00:04:48,800 --> 00:04:50,560
+same case but this time we have to rotate
+
+74
+00:04:50,560 --> 00:04:52,680
+so let's just solve it on the left side
+
+75
+00:04:52,680 --> 00:04:57,440
+we can line the edge to the center,\h
+hide it, bring the corner over it
+
+76
+00:04:57,440 --> 00:05:07,920
+bring it back and just inserting the pair
+
+77
+00:05:07,920 --> 00:05:11,400
+now this time the edge is right here\h
+but the solution is exactly the same
+
+78
+00:05:11,400 --> 00:05:14,000
+so we want to line up the edge to the center
+
+79
+00:05:14,000 --> 00:05:17,280
+hide it, bring the corner over\h
+the edge, bringing it back
+
+80
+00:05:17,280 --> 00:05:24,880
+and then just inserting the pair
+
+81
+00:05:24,880 --> 00:05:27,440
+and then finally same case but we have to rotate
+
+82
+00:05:27,440 --> 00:05:31,360
+so rotating this side we can line up the edge
+
+83
+00:05:31,360 --> 00:05:34,120
+hide it, bring the corner\h
+over it, bringing it back
+
+84
+00:05:34,120 --> 00:05:43,600
+and then just inserting the pair like so
+
+85
+00:05:43,600 --> 00:05:46,840
+next up we're going to cover all of\h
+the cases where the corner is in a slot
+
+86
+00:05:46,840 --> 00:05:48,640
+but the edge is in the top layer
+
+87
+00:05:48,640 --> 00:05:52,120
+now this is a beginner case because the corner\h
+is solved and the edge is in the top layer
+
+88
+00:05:52,120 --> 00:05:55,040
+but instead of rotating twice to solve this pair
+
+89
+00:05:55,040 --> 00:05:57,200
+we can just move the edge in the back
+
+90
+00:05:57,200 --> 00:06:00,200
+do a sledge ( remember from before ?)
+
+91
+00:06:00,200 --> 00:06:10,440
+which sets up a three mover just like that
+
+92
+00:06:10,440 --> 00:06:13,560
+now the same case but this time\h
+the edge aligns to the front center
+
+93
+00:06:13,560 --> 00:06:17,040
+and I actually think it's totally fine to\h
+just use the beginner execution for this one
+
+94
+00:06:17,040 --> 00:06:20,840
+so move the edge here, do a sexy move like this
+
+95
+00:06:20,840 --> 00:06:24,120
+and then we can just insert it\h
+using either F moves or rotating
+
+96
+00:06:24,120 --> 00:06:29,560
+but I'm just going to do this
+
+97
+00:06:31,600 --> 00:06:34,040
+next up we have the edge\h
+aligned to the right side again
+
+98
+00:06:34,040 --> 00:06:36,240
+blue faces up so no rotating this time
+
+99
+00:06:36,240 --> 00:06:37,760
+white faces to you
+
+100
+00:06:37,760 --> 00:06:42,440
+we can easily pair these two\h
+pieces up by doing ( R U' R' )
+
+101
+00:06:42,440 --> 00:06:49,360
+just like this and then inserting the pair
+
+102
+00:06:49,360 --> 00:06:52,320
+now we have the same case because\h
+white faces to the right this time
+
+103
+00:06:52,320 --> 00:06:55,120
+but if we rotate we have the\h
+mirrored case from before
+
+104
+00:06:55,120 --> 00:06:58,960
+so we can just pair them by doing ( L' U L )
+
+105
+00:06:58,960 --> 00:07:07,720
+and then inserting this pair
+
+106
+00:07:07,720 --> 00:07:12,040
+now alternatively from this position\h
+you can do R, which creates a pair
+
+107
+00:07:12,040 --> 00:07:23,720
+take it out and you can just insert this by\h
+either, you know, doing a Hedge for example
+
+108
+00:07:23,720 --> 00:07:26,600
+[next up white face to the right, blue faces up
+
+109
+00:07:26,600 --> 00:07:31,040
+what we can do is if we start\h
+with a sexy move ( R U R' U' )
+
+110
+00:07:31,040 --> 00:07:33,880
+it sets up into this three mover right here
+
+111
+00:07:33,880 --> 00:07:38,960
+which we can just insert
+
+112
+00:07:38,960 --> 00:07:40,200
+now we have the same case
+
+113
+00:07:40,200 --> 00:07:43,760
+blue faces up so we can rotate and\h
+we have the same case from this side
+
+114
+00:07:43,760 --> 00:07:53,760
+so ( lefty Sexy ) and insert just like that
+
+115
+00:07:53,760 --> 00:07:56,040
+alternatively from this\h
+angle and this is pretty cool
+
+116
+00:07:56,040 --> 00:07:59,080
+if we Sledge right now, it sets up into this pair
+
+117
+00:07:59,080 --> 00:08:08,320
+which we can just insert like that
+
+118
+00:08:08,320 --> 00:08:10,560
+next up we're going to cover all\h
+of the cases where the edge is\h\h
+
+119
+00:08:10,560 --> 00:08:13,120
+in the slot and the corner is in the top layer
+
+120
+00:08:13,120 --> 00:08:16,720
+now for these cases if the edge is solved\h
+we can just solve it with R U moves
+
+121
+00:08:16,720 --> 00:08:20,360
+if the edge is flipped, we either\h
+need to use F moves or rotate
+
+122
+00:08:20,360 --> 00:08:22,960
+now you might recognize this case\h
+from one of the beginner videos
+
+123
+00:08:22,960 --> 00:08:25,240
+white faces up, this one is flipped
+
+124
+00:08:25,240 --> 00:08:36,120
+you can still do 2 ( Sexy ) into\h
+this three mover just like that
+
+125
+00:08:36,120 --> 00:08:41,280
+however a way that flows just a bit better\h
+is by starting with 2 ( Reverse Sexy )
+
+126
+00:08:41,280 --> 00:08:49,280
+into this pair like that
+
+127
+00:08:49,280 --> 00:08:51,560
+next up we have the same\h
+case but the edge is flipped
+
+128
+00:08:51,560 --> 00:08:53,920
+and it looks like we have a pair right here
+
+129
+00:08:53,920 --> 00:08:57,000
+now because the edge is flipped\h
+we need to rotate or use F moves
+
+130
+00:08:57,000 --> 00:09:01,520
+and we can just do ( R U R'\h
+) which takes out this pair
+
+131
+00:09:01,520 --> 00:09:09,480
+we can rotate and solving it like that
+
+132
+00:09:09,480 --> 00:09:12,480
+however a cool trick is if you put\h
+the corner in the back, right here
+
+133
+00:09:12,480 --> 00:09:15,840
+and you do a Sledge right here
+
+134
+00:09:15,840 --> 00:09:23,080
+you have a pair which you can just insert
+
+135
+00:09:23,080 --> 00:09:25,160
+edge is solved, white faces to you
+
+136
+00:09:25,160 --> 00:09:28,640
+you can bring the corner in the\h
+back and create a pair by hiding it
+
+137
+00:09:28,640 --> 00:09:31,400
+putting the edge next to it, bring the corner back
+
+138
+00:09:31,400 --> 00:09:32,560
+and we have a pair right here
+
+139
+00:09:32,560 --> 00:09:39,240
+which we can insert
+
+140
+00:09:39,240 --> 00:09:42,080
+next up we have the same case\h
+but this time the edge is flipped
+
+141
+00:09:42,080 --> 00:09:45,160
+so what we're going to do is put\h
+the corner in the back once again
+
+142
+00:09:45,160 --> 00:09:47,960
+this time we're not setting up\h
+into a pair but a three mover
+
+143
+00:09:47,960 --> 00:09:51,320
+by hiding the corner, doing a U
+
+144
+00:09:51,320 --> 00:09:59,320
+bringing the corner back, which sets\h
+up into this three mover just like that
+
+145
+00:10:02,560 --> 00:10:05,040
+this time edge is solved, white faces to the right
+
+146
+00:10:05,040 --> 00:10:08,680
+we can move the corner here and easily\h
+set up a three mover by just doing
+
+147
+00:10:08,680 --> 00:10:12,600
+( R U R') sets up a three mover
+
+148
+00:10:12,600 --> 00:10:19,920
+U2 and inserting that
+
+149
+00:10:19,920 --> 00:10:22,160
+now the same case but the edge flipped
+
+150
+00:10:22,160 --> 00:10:24,200
+we're going to put the corner here once again
+
+151
+00:10:24,200 --> 00:10:26,360
+this time we're also going\h
+to set up into a three mover
+
+152
+00:10:26,360 --> 00:10:29,000
+but because the edge is flipped,\h
+we're going to need to use F moves
+
+153
+00:10:29,000 --> 00:10:33,800
+and we can do ( F' U' F )\h
+which sets up this three mover
+
+154
+00:10:33,800 --> 00:10:41,320
+and we can just insert it
+
+155
+00:10:41,320 --> 00:10:44,760
+next up we're going to cover all of the\h
+cases where both pieces are in the top layer
+
+156
+00:10:44,760 --> 00:10:46,160
+but this time they're connected
+
+157
+00:10:46,160 --> 00:10:50,960
+now these cases aren't great but there are\h
+some really nice intuitive solutions for them
+
+158
+00:10:50,960 --> 00:10:53,640
+now for this case we have a pair\h
+right here but the edge is flipped
+
+159
+00:10:53,640 --> 00:10:56,080
+now because blue is on top,\h
+we don't need to rotate
+
+160
+00:10:56,080 --> 00:10:57,800
+now the way to easily solve this pair is
+
+161
+00:10:57,800 --> 00:11:01,120
+we have different colors on top so\h
+if we can bring the edge right here
+
+162
+00:11:01,120 --> 00:11:02,280
+we have a three mover
+
+163
+00:11:02,280 --> 00:11:05,400
+so if we just hide the corner like this
+
+164
+00:11:05,400 --> 00:11:10,080
+even though it brings this pair up, we're\h
+going to move the edge opposite of the corner
+
+165
+00:11:10,080 --> 00:11:13,360
+bring it back, solving the three mover
+
+166
+00:11:13,360 --> 00:11:14,280
+like this
+
+167
+00:11:14,280 --> 00:11:24,400
+and then reinserting the\h
+pair into the back like that
+
+168
+00:11:24,400 --> 00:11:28,800
+now the nice thing about this solution is\h
+that if the pair in the back isn't solved yet
+
+169
+00:11:28,800 --> 00:11:30,320
+we can just ignore the last part
+
+170
+00:11:30,320 --> 00:11:34,440
+for example right here pair isn't solved
+
+171
+00:11:34,440 --> 00:11:37,920
+hide the corner ( U2 ) to\h
+bring the edge right there
+
+172
+00:11:37,920 --> 00:11:46,480
+and then straight up inserting\h
+the pair just like that
+
+173
+00:11:46,480 --> 00:11:49,440
+now we have the same case but\h
+this time the pair is right here
+
+174
+00:11:49,440 --> 00:11:54,200
+red face to the top so the way we're going to\h
+tackle this is if we bring the corner right here
+
+175
+00:11:54,200 --> 00:11:57,480
+we can hide it and set up the\h
+same three mover as before
+
+176
+00:11:57,480 --> 00:12:09,080
+but this time we're going to insert the\h
+there by using F moves just like that
+
+177
+00:12:09,080 --> 00:12:11,720
+now we have disconnected pair\h
+where white face to the right
+
+178
+00:12:11,720 --> 00:12:13,040
+blue face to the top
+
+179
+00:12:13,040 --> 00:12:16,480
+the way you can distinguish this case\h
+from the next cases that are showing up
+
+180
+00:12:16,480 --> 00:12:18,120
+these colors do not match
+
+181
+00:12:18,120 --> 00:12:20,880
+now because blue face to the\h
+top we don't have to rotate
+
+182
+00:12:20,880 --> 00:12:22,600
+so we're going to set up into a three mover
+
+183
+00:12:22,600 --> 00:12:25,840
+the way we're going to do that is\h
+by putting the corner into the back
+
+184
+00:12:25,840 --> 00:12:30,360
+if we do an R move right now, we can\h
+freely move the edge one spot further
+
+185
+00:12:30,360 --> 00:12:33,600
+bring the corner back and\h
+now we have this three mover
+
+186
+00:12:33,600 --> 00:12:39,920
+which we can just insert like that
+
+187
+00:12:39,920 --> 00:12:41,160
+right now we have the same case:
+
+188
+00:12:41,160 --> 00:12:43,080
+both pieces connected, different colors on top
+
+189
+00:12:43,080 --> 00:12:45,640
+but this time red faces up, so we have to rotate
+
+190
+00:12:45,640 --> 00:12:48,480
+now the way we're going to do\h
+that, is just rotating to this side
+
+191
+00:12:48,480 --> 00:12:51,240
+and we can do the same solution\h
+as before but using L moves
+
+192
+00:12:51,240 --> 00:12:55,960
+so putting the corner right there,\h
+hiding it, moving the edge to here
+
+193
+00:12:55,960 --> 00:13:07,200
+bring the corner back and then\h
+just inserting this three mover
+
+194
+00:13:07,200 --> 00:13:11,240
+next up we have this case both pieces are\h
+connected again, white faces to the left
+
+195
+00:13:11,240 --> 00:13:13,520
+and we have the same colors right here
+
+196
+00:13:13,520 --> 00:13:15,160
+this isn't a really intuitive case
+
+197
+00:13:15,160 --> 00:13:20,120
+but what we can do is: if we start\h
+with a Sexy Move ( R U R' U' )
+
+198
+00:13:20,120 --> 00:13:23,160
+if we then align the edge to\h
+the center, we set up this case
+
+199
+00:13:23,160 --> 00:13:29,120
+which we've seen before ( R U' R' ) into this pair
+
+200
+00:13:34,600 --> 00:13:35,640
+now for the mirrored case:
+
+201
+00:13:35,640 --> 00:13:37,920
+white face to the right, same colors on top
+
+202
+00:13:37,920 --> 00:13:41,840
+we can easily set this up into a three\h
+mover and then use F moves to insert it
+
+203
+00:13:41,840 --> 00:13:44,920
+t doesn't look really intuitive\h
+but it's actually pretty easy
+
+204
+00:13:44,920 --> 00:13:48,760
+if you just do ( R U' R' )
+
+205
+00:13:48,760 --> 00:13:52,120
+if we then do a U2, you'll notice\h
+that we have a three mover right here
+
+206
+00:13:52,120 --> 00:13:59,040
+which we can insert by\h
+using F moves just like that
+
+207
+00:14:01,320 --> 00:14:04,320
+next up we have four cases where white faces up
+
+208
+00:14:04,320 --> 00:14:07,720
+this time we have both pieces\h
+connected different colors right here
+
+209
+00:14:07,720 --> 00:14:10,040
+because blue faces up we don't have to rotate
+
+210
+00:14:10,040 --> 00:14:13,880
+we can set this up into a three mover\h
+not really intuitive but really easy
+
+211
+00:14:13,880 --> 00:14:18,520
+( R U2 R' ) sets up this three mover
+
+212
+00:14:18,520 --> 00:14:25,120
+which we can just insert like that
+
+213
+00:14:25,120 --> 00:14:26,720
+next up we have the mirrored case:
+
+214
+00:14:26,720 --> 00:14:29,600
+red faces up so what we can\h
+do is just rotate this side
+
+215
+00:14:29,600 --> 00:14:41,400
+and do the same thing ( L' U2 L\h
+) and inserting the three mover
+
+216
+00:14:41,400 --> 00:14:44,720
+or a cool trick from this\h
+angle you can just do a Sledge
+
+217
+00:14:44,720 --> 00:14:56,560
+which gives you this case right here\h
+and that one actually flows really well
+
+218
+00:14:56,560 --> 00:14:58,600
+next up we'll have two of the most annoying cases
+
+219
+00:14:58,600 --> 00:15:00,040
+but they're really really easy to recognize\h\h
+
+220
+00:15:00,040 --> 00:15:02,640
+because they're connected and\h
+we have this block right here
+
+221
+00:15:02,640 --> 00:15:06,120
+white face faces up, blue faces\h
+on top so we don't have to rotate
+
+222
+00:15:06,120 --> 00:15:09,800
+now the way we solve this is by\h
+setting it up into a different case
+
+223
+00:15:09,800 --> 00:15:15,320
+if you move the pair here and just\h
+inserting the corner by doing ( R U' R' )
+
+224
+00:15:15,320 --> 00:15:25,640
+we set up this case from before\h
+which we can solve like that
+
+225
+00:15:25,640 --> 00:15:27,560
+then we have the same case from this side:
+
+226
+00:15:27,560 --> 00:15:30,440
+red is facing up so *panicking*\h
+what are we going to do
+
+227
+00:15:30,440 --> 00:15:36,680
+well the easiest solution for this one is\h
+by starting with an F ( Reverse Sexy ) F'
+
+228
+00:15:37,440 --> 00:15:38,840
+which creates this pair
+
+229
+00:15:38,840 --> 00:15:44,960
+and you can just insert that one
+
+230
+00:15:44,960 --> 00:15:46,920
+next up we have the last six cases
+
+231
+00:15:46,920 --> 00:15:51,400
+now these are the worst because we\h
+have both of the pieces in the slot
+
+232
+00:15:51,400 --> 00:15:58,560
+but luckily we can start off all of these cases\h
+in the same way which is by doing ( R U' R' )
+
+233
+00:15:58,560 --> 00:16:02,160
+which puts both pieces into\h
+the top layer, not connected
+
+234
+00:16:02,160 --> 00:16:05,200
+so starting with the solved\h
+corner and the flipped edge
+
+235
+00:16:05,200 --> 00:16:08,200
+we can do this ( R U' R' )
+
+236
+00:16:08,200 --> 00:16:23,320
+and then just solving this case\h
+like shown before on the left side
+
+237
+00:16:23,320 --> 00:16:25,000
+I'm going to give you one bonus solution
+
+238
+00:16:25,000 --> 00:16:27,640
+if you start with a sledge, like this
+
+239
+00:16:27,640 --> 00:16:42,200
+it sets up this case and you can solve\h
+it in the way that I showed before
+
+240
+00:16:42,200 --> 00:16:44,400
+now this is the case that no one talks about
+
+241
+00:16:44,400 --> 00:16:47,280
+we have the edge solved and\h
+we have the corner solved
+
+242
+00:16:47,280 --> 00:16:49,240
+I don't understand why no one talks about it
+
+243
+00:16:49,240 --> 00:16:55,560
+solution for this case pretty\h
+simple it goes like this
+
+244
+00:16:55,560 --> 00:16:59,320
+next up we have Edge solved,\h
+white faces to the left
+
+245
+00:16:59,320 --> 00:17:03,600
+we can do ( R U' R' ) which sets up this case
+
+246
+00:17:03,600 --> 00:17:06,960
+and we can solve it by hiding the\h
+corner, putting the edge next to it
+
+247
+00:17:06,960 --> 00:17:15,360
+bring the corner back and solving the pair
+
+248
+00:17:15,360 --> 00:17:16,480
+now we have the same case:
+
+249
+00:17:16,480 --> 00:17:18,860
+white faces to the left but the edge is flipped
+
+250
+00:17:18,860 --> 00:17:25,120
+( R U' R' ) and then we can solve\h
+this case by hiding the corner
+
+251
+00:17:25,120 --> 00:17:36,880
+putting the edge above it, bringing the corner\h
+back and solving this with for example F moves
+
+252
+00:17:36,880 --> 00:17:38,240
+now the last two cases:
+
+253
+00:17:38,240 --> 00:17:40,680
+edge is solved, white faces to the right
+
+254
+00:17:40,680 --> 00:17:44,880
+( R U' R' ) which sets up this case
+
+255
+00:17:44,880 --> 00:17:55,720
+pretty easy ( R U2 R' ) which sets\h
+up a pair and just inserting the pair
+
+256
+00:17:55,720 --> 00:17:57,840
+then we're going to start with\h
+probably the worst case we have
+
+257
+00:17:57,840 --> 00:18:00,300
+white face to the right, edge is flipped
+
+258
+00:18:00,300 --> 00:18:03,760
+( R U' R' ) once again
+
+259
+00:18:03,760 --> 00:18:06,520
+this time we have to rotate because red on top
+
+260
+00:18:06,520 --> 00:18:07,560
+but you know this case
+
+261
+00:18:07,560 --> 00:18:11,880
+( U2 ) , hiding the edge, bring the corner over it
+
+262
+00:18:11,880 --> 00:18:24,360
+bringing it back and then inserting the pair
+
+263
+00:18:24,360 --> 00:18:25,960
+once you know all of the F2L cases
+
+264
+00:18:25,960 --> 00:18:30,000
+you can check out this video right\h
+here full of intermediate F2L tips
+
+265
+00:18:30,000 --> 00:18:34,280
+ciao guys see you in the next one
+

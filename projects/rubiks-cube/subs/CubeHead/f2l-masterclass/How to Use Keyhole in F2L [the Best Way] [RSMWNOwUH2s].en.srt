@@ -1,0 +1,616 @@
+1
+00:00:00,080 --> 00:00:02,640
+Keyhole can be summarized in 10 seconds:
+
+2
+00:00:02,640 --> 00:00:05,040
+we have one piece solved in the correct slot,
+
+3
+00:00:05,040 --> 00:00:06,640
+we misalign the D layer,
+
+4
+00:00:06,640 --> 00:00:09,200
+solve the other piece in the free slot we created,
+
+5
+00:00:09,200 --> 00:00:11,360
+and then realign the D layer.
+
+6
+00:00:11,360 --> 00:00:12,160
+Boom.
+
+7
+00:00:12,160 --> 00:00:13,280
+You learned something.
+
+8
+00:00:13,280 --> 00:00:15,200
+Use discount code "CubeHead" at thecubicle.com.
+
+9
+00:00:15,200 --> 00:00:16,480
+Ciao guys.
+
+10
+00:00:16,480 --> 00:00:22,480
+Okay but let’s rewind for a second because\h
+keyhole is way more powerful than that.
+
+11
+00:00:22,480 --> 00:00:29,360
+We can not only use keyhole to insert a corner,\h
+but we can also use it to insert an edge.
+
+12
+00:00:29,360 --> 00:00:34,720
+The only condition for keyhole is that one of the\h
+adjacent slots we’re solving into has to be empty.
+
+13
+00:00:34,720 --> 00:00:37,040
+That empty slot is what we call the keyhole — it\h\h
+
+14
+00:00:37,040 --> 00:00:41,200
+gives us a temporary opening to insert\h
+the other piece and complete the pair.
+
+15
+00:00:41,200 --> 00:00:43,920
+Now we’ll always move the\h
+keyhole around with D moves,\h\h
+
+16
+00:00:43,920 --> 00:00:47,360
+so make sure you’re able to do them\h
+with the ring fingers of either hand.
+
+17
+00:00:47,360 --> 00:00:50,000
+Let’s start by looking at how to insert an edge.
+
+18
+00:00:50,000 --> 00:00:53,680
+When we have a solved corner,\h
+we move it away using the D\h\h
+
+19
+00:00:53,680 --> 00:00:56,000
+layer, thus creating a free slot right here.
+
+20
+00:00:56,000 --> 00:01:01,440
+Then we just simply insert the edge like normal\h
+and bring back the corner — which solves the pair.
+
+21
+00:01:01,440 --> 00:01:05,840
+Now make sure that you always insert these\h
+edges from an orientation of a good edge.
+
+22
+00:01:05,840 --> 00:01:08,640
+So right here we can just\h
+simply insert it like that,\h\h
+
+23
+00:01:08,640 --> 00:01:12,240
+or when the edge is in the\h
+back, we can just do this.
+
+24
+00:01:12,240 --> 00:01:14,800
+And keep in mind guys, you can\h
+also use keyhole in the back.
+
+25
+00:01:14,800 --> 00:01:20,320
+So with the solved corner right here, we can\h
+move it away, insert the edge into its position,\h\h
+
+26
+00:01:20,320 --> 00:01:22,800
+and bring the corner back — which solves the pair.
+
+27
+00:01:22,800 --> 00:01:27,280
+But just be careful when using keyhole, because\h
+you have to move an empty slot to the edge.
+
+28
+00:01:27,280 --> 00:01:28,480
+If you don’t do this — for example,\h\h
+
+29
+00:01:28,480 --> 00:01:32,880
+if I move this corner right here\h
+— we will actually ruin that pair.
+
+30
+00:01:32,880 --> 00:01:36,160
+So for this specific case with\h
+this back right slot not solved,\h\h
+
+31
+00:01:36,160 --> 00:01:40,400
+we’ll have to make sure that we move that\h
+slot underneath the edge before solving it.
+
+32
+00:01:40,400 --> 00:01:44,480
+But it goes without saying: if this is your first\h
+pair, you don’t have to worry about any of this.
+
+33
+00:01:44,480 --> 00:01:50,320
+Now technically, if the diagonal slot is open,\h
+you could actually do a D2 keyhole like this.
+
+34
+00:01:50,320 --> 00:01:53,440
+But I haven’t seen a lot of people do\h
+this and I wouldn’t do this in the front.
+
+35
+00:01:53,440 --> 00:01:57,600
+Although if you can do this from the\h
+back, I would say it’s actually pretty\h\h
+
+36
+00:01:57,600 --> 00:02:00,240
+decent — so just have a play with\h
+it and see if it works for you.
+
+37
+00:02:00,240 --> 00:02:05,680
+Now during F2L, you rarely want to be doing wide\h
+u moves, but for keyhole that can be super handy.
+
+38
+00:02:05,680 --> 00:02:11,040
+Because doing a wide u move is essentially\h
+the same as doing a D move plus a rotation.
+
+39
+00:02:11,040 --> 00:02:14,880
+So instead of rotating for a bad edge,\h
+what you can also do is start with a\h\h
+
+40
+00:02:14,880 --> 00:02:19,360
+wide U move — which now moves the\h
+edge spot to this side right here.
+
+41
+00:02:19,360 --> 00:02:21,920
+So you can just insert the edge in that position.
+
+42
+00:02:21,920 --> 00:02:23,760
+And then to bring the edge back to the corner,\h\h
+
+43
+00:02:23,760 --> 00:02:27,920
+you can either do another wide move, or\h
+you can do a D move — which forces this\h\h
+
+44
+00:02:27,920 --> 00:02:32,400
+pair to the left side, which might help\h
+with continuation for the rest of F2L.
+
+45
+00:02:32,400 --> 00:02:35,280
+But even with good edges, you\h
+can take advantage of wide moves.
+
+46
+00:02:35,280 --> 00:02:38,400
+For example, right here I can\h
+move the corner to the back,\h\h
+
+47
+00:02:38,400 --> 00:02:40,480
+then insert the edge to the correct spot.
+
+48
+00:02:40,480 --> 00:02:42,400
+And instead of doing a D' right now,\h\h
+
+49
+00:02:42,400 --> 00:02:46,240
+I can actually do a wide U prime —\h
+which forces the pair in the back.
+
+50
+00:02:46,240 --> 00:02:50,080
+And this can really help with\h
+continuation of your F2L.
+
+51
+00:02:51,440 --> 00:02:56,560
+So keyhole to insert edges is really good —\h
+because normal edge insertions are pretty long,\h\h
+
+52
+00:02:56,560 --> 00:03:01,040
+but if you can take advantage of an empty\h
+slot, it’s always worth it to just use keyhole.
+
+53
+00:03:01,040 --> 00:03:04,080
+But let’s flip the script now —\h
+because if we have a solved edge,\h\h
+
+54
+00:03:04,080 --> 00:03:06,480
+we can also insert the corner using keyhole.
+
+55
+00:03:06,480 --> 00:03:08,640
+But now we have to move the\h
+spot where the corner wants\h\h
+
+56
+00:03:08,640 --> 00:03:12,320
+to go to an empty slot — so either\h
+this side or this side right here.
+
+57
+00:03:12,320 --> 00:03:16,480
+So if you move it this side, we just\h
+insert the corner into that spot,\h\h
+
+58
+00:03:16,480 --> 00:03:20,080
+and then bring back the corner to\h
+the edge — which solves the pair.
+
+59
+00:03:20,080 --> 00:03:21,680
+Now when white is facing to the sides,\h\h
+
+60
+00:03:21,680 --> 00:03:25,360
+it’s really straightforward because we just\h
+want to treat it as one of the easy inserts.
+
+61
+00:03:25,360 --> 00:03:28,560
+For example, if I move this\h
+spot to the back right here,\h\h
+
+62
+00:03:28,560 --> 00:03:31,200
+I can just insert this as a three-move insert.
+
+63
+00:03:31,200 --> 00:03:33,200
+And once again to force the pair into the back,\h\h
+
+64
+00:03:33,200 --> 00:03:36,960
+we can do a wide U’ right here\h
+which puts it right there.
+
+65
+00:03:36,960 --> 00:03:40,480
+When white is facing to the top,\h
+however, things get a bit more tricky.
+
+66
+00:03:40,480 --> 00:03:43,040
+What we basically want to do\h
+is first pre-flip the corner.
+
+67
+00:03:43,040 --> 00:03:48,160
+And we can do that — for example, with\h
+the corner in the back — by doing R U R’.
+
+68
+00:03:48,160 --> 00:03:51,760
+And now we can just do a normal keyhole insert.
+
+69
+00:03:51,760 --> 00:03:53,040
+Or with the corner in the front,\h\h
+
+70
+00:03:53,040 --> 00:03:59,280
+we can just do R U’ R’ — which also flips\h
+the corner and we can proceed as normal.
+
+71
+00:03:59,280 --> 00:04:01,520
+Now even though this solution is pretty long,\h\h
+
+72
+00:04:01,520 --> 00:04:05,520
+it is still shorter than the normal\h
+insert which is three inverse sexies.
+
+73
+00:04:05,520 --> 00:04:06,880
+So I do think it’s worth learning,\h\h
+
+74
+00:04:06,880 --> 00:04:12,960
+especially since you can take advantage of\h
+wide U moves to force pairs in the back.
+
+75
+00:04:12,960 --> 00:04:16,880
+However overall this just isn’t a great case, so\h
+there’s a high chance that if you solve another\h\h
+
+76
+00:04:16,880 --> 00:04:22,800
+pair first, that it will flip the corner and now\h
+give you a better case — like this one right here.
+
+77
+00:04:22,800 --> 00:04:25,840
+Using keyhole has an extra\h
+benefit — and that is lookahead.
+
+78
+00:04:25,840 --> 00:04:29,200
+Because using D moves doesn’t\h
+affect any of the top layer pieces.
+
+79
+00:04:29,200 --> 00:04:33,040
+So the only moves that affect top\h
+layer pieces are the insert right\h\h
+
+80
+00:04:33,040 --> 00:04:36,320
+here — which makes lookahead\h
+into the next pair way easier.
+
+81
+00:04:36,320 --> 00:04:39,760
+So inserting an edge or a corner\h
+are the basics of keyhole,\h\h
+
+82
+00:04:39,760 --> 00:04:43,680
+but we can take this technique a step\h
+further by applying it to special cases.
+
+83
+00:04:43,680 --> 00:04:46,720
+If the edge is flipped in a\h
+slot and the corner is solved,\h\h
+
+84
+00:04:46,720 --> 00:04:51,200
+just move the corner out of the way — making sure\h
+that you move an empty slot underneath the edge.
+
+85
+00:04:51,200 --> 00:04:54,080
+And now we just want to solve\h
+this edge by doing a sledge\h\h
+
+86
+00:04:54,080 --> 00:04:56,560
+and then inserting the edge back to its position.
+
+87
+00:04:56,560 --> 00:04:59,600
+And if you now bring back the\h
+corner — we have a solved pair.
+
+88
+00:04:59,600 --> 00:05:04,160
+So it’s a clean way to turn an\h
+awful case into a less awful case.
+
+89
+00:05:04,160 --> 00:05:06,720
+And here once again, you can take\h
+advantage of doing wide moves.
+
+90
+00:05:06,720 --> 00:05:09,760
+For example, when we’re solving\h
+in the back — just moving it here,\h\h
+
+91
+00:05:09,760 --> 00:05:13,360
+doing a sledge and insert, and\h
+moving it back to the back.
+
+92
+00:05:13,360 --> 00:05:16,400
+And the same for flipped corners —\h
+we can just move it out of the slot,\h\h
+
+93
+00:05:16,400 --> 00:05:20,400
+and then solve the corner\h
+and bring it back like that.
+
+94
+00:05:20,400 --> 00:05:23,520
+Even though these solutions are still\h
+quite lengthy, they can be really useful.
+
+95
+00:05:23,520 --> 00:05:26,320
+For example this case in the back isn’t that\h\h
+
+96
+00:05:26,320 --> 00:05:29,120
+great — because we’ll have to\h
+work with this pair right here.
+
+97
+00:05:29,120 --> 00:05:34,400
+But alternatively, we can just move the corner\h
+to the front, flip it, and move it back.
+
+98
+00:05:34,400 --> 00:05:36,720
+And this can be done really fast.
+
+99
+00:05:36,720 --> 00:05:39,520
+And then finally I have a sick trick for you guys.
+
+100
+00:05:39,520 --> 00:05:44,000
+So this is overall a pretty bad F2L pair\h
+because all of the solutions are pretty long.
+
+101
+00:05:44,000 --> 00:05:46,880
+Although — we can solve it using keyhole.
+
+102
+00:05:46,880 --> 00:05:47,440
+Whaaat?
+
+103
+00:05:47,440 --> 00:05:51,760
+Now notice from this position right here — with\h
+the pair in the back — we have a good edge.
+
+104
+00:05:51,760 --> 00:05:54,640
+And if I insert the edge in\h
+the back — so now the edge\h\h
+
+105
+00:05:54,640 --> 00:05:58,640
+is solved — it moves the corner to this\h
+position with the corner being flipped.
+
+106
+00:05:58,640 --> 00:06:03,680
+Now here’s the interesting thing: because if I\h
+start with a D’, so moving the slot right here,\h\h
+
+107
+00:06:03,680 --> 00:06:09,280
+we can insert the edge and cancel into\h
+inserting the corner into its position.
+
+108
+00:06:09,280 --> 00:06:11,120
+And then bring it back like so.
+
+109
+00:06:11,120 --> 00:06:13,840
+And this is insanely fast.
+
+110
+00:06:13,840 --> 00:06:18,240
+I especially like this as a first pair — since\h
+you can solve the pair before aligning the cross.
+
+111
+00:06:18,240 --> 00:06:21,360
+You can even force it in the\h
+back by doing a wide U move.
+
+112
+00:06:21,360 --> 00:06:25,440
+Now I couldn’t make a video about\h
+keyhole without bringing up X-crosses.
+
+113
+00:06:25,440 --> 00:06:27,680
+Now I will definitely have a\h
+separate video just for this.
+
+114
+00:06:27,680 --> 00:06:31,360
+But whenever you’re building your cross\h
+and you notice that you’ve solved one\h\h
+
+115
+00:06:31,360 --> 00:06:35,280
+of the pieces — that can be either a corner\h
+or an edge — just look for the other piece.
+
+116
+00:06:35,280 --> 00:06:37,200
+For example, the blue-red corner.
+
+117
+00:06:37,200 --> 00:06:39,680
+Where is the blue-red edge? Right here.
+
+118
+00:06:39,680 --> 00:06:43,440
+And then insert it before aligning the\h
+cross — because this is the most common\h\h
+
+119
+00:06:43,440 --> 00:06:46,640
+way of doing X-crosses, and it is always worth it.
+
+120
+00:06:46,640 --> 00:06:52,160
+So guys, next time you see a solved piece —\h
+make sure you use keyhole, because it is fast.
+
+121
+00:06:52,160 --> 00:06:55,680
+And to get an overview of all of\h
+the cases where you can use keyhole,\h\h
+
+122
+00:06:55,680 --> 00:06:58,160
+check the pinned comment for the F2L PDF.
+
+123
+00:06:58,160 --> 00:07:02,480
+But if your cube feels like a rusty lock…
+
+124
+00:07:02,480 --> 00:07:03,600
+Don’t blame the keyhole.
+
+125
+00:07:04,160 --> 00:07:06,800
+Blame the cube.
+
+126
+00:07:06,800 --> 00:07:08,080
+The Ferrocore?
+
+127
+00:07:08,080 --> 00:07:10,960
+Well, that’s the master key.
+
+128
+00:07:10,960 --> 00:07:14,800
+Get it? Rusty lock, keyhole, master key?
+
+129
+00:07:14,800 --> 00:07:15,360
+I’m sorry guys.
+
+130
+00:07:15,360 --> 00:07:16,320
+But you know the deal.
+
+131
+00:07:16,320 --> 00:07:17,920
+Use discount code CubeHead.
+
+132
+00:07:17,920 --> 00:07:18,480
+Thanks.
+
+133
+00:07:18,480 --> 00:07:19,600
+Ciao.
+

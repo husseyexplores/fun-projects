@@ -1,0 +1,627 @@
+1
+00:00:00,080 --> 00:00:04,600
+Getting faster at the CFOP method means\h
+thinking of the Cross as being one step,\h\h
+
+2
+00:00:04,600 --> 00:00:07,640
+instead of inserting four edge pieces one by one.
+
+3
+00:00:07,640 --> 00:00:12,240
+And while this is an intuitive process there are\h
+still a lot of tips I can give you to get to the\h\h
+
+4
+00:00:12,240 --> 00:00:16,680
+optimal cross solution, or in other words,\h
+the solution with the fewest amount of moves.
+
+5
+00:00:16,680 --> 00:00:19,960
+Now before we start there are two rules\h
+when it comes to solving the cross:
+
+6
+00:00:19,960 --> 00:00:22,680
+1: Always solve the cross at the bottom.
+
+7
+00:00:22,680 --> 00:00:27,920
+Now we do this so that transition to F2L,\h
+or the first two layers, becomes easier.
+
+8
+00:00:27,920 --> 00:00:31,160
+And rule number two is to never\h
+rotate while building the cross.
+
+9
+00:00:31,160 --> 00:00:34,600
+Now it may be tempting to\h
+just rotate to insert a piece,\h\h
+
+10
+00:00:34,600 --> 00:00:38,600
+but you should be able to deal with all\h
+pieces from one position of the cube.
+
+11
+00:00:38,600 --> 00:00:41,120
+Tip number one: knowing the stats.
+
+12
+00:00:41,120 --> 00:00:43,200
+What is the optimal cross solution ?
+
+13
+00:00:43,200 --> 00:00:46,840
+There's this well-known stat which stats\h
+that the cross can always be solved in eight\h\h
+
+14
+00:00:46,840 --> 00:00:51,320
+moves or fewer, and while this is true,\h
+eight move crosses are extremely rare.
+
+15
+00:00:51,320 --> 00:00:55,120
+Now a more useful stat is that the\h
+cross takes an average of 5.8 moves\h\h
+
+16
+00:00:55,120 --> 00:00:59,760
+to solve and 95% of the time it\h
+will be in between 5 to 7 moves.
+
+17
+00:00:59,760 --> 00:01:03,000
+And although this sets a good\h
+standard, don't be too fixed on that,\h\h
+
+18
+00:01:03,000 --> 00:01:07,480
+since move count isn't the only thing that\h
+matters, as you will see later in the video.
+
+19
+00:01:07,480 --> 00:01:10,400
+Tip number two: align the cross at the end.
+
+20
+00:01:10,400 --> 00:01:12,520
+When you're starting out you would put each edge\h\h
+
+21
+00:01:12,520 --> 00:01:16,960
+piece in their correct spot and\h
+then solve pieces one by one.
+
+22
+00:01:16,960 --> 00:01:18,240
+This is bad.
+
+23
+00:01:18,240 --> 00:01:20,640
+However if we look at pieces\h
+in relation to each other,\h\h
+
+24
+00:01:20,640 --> 00:01:24,000
+for example right here: red is left of green.
+
+25
+00:01:24,000 --> 00:01:27,920
+The same as it is on the\h
+centers: red left of green.
+
+26
+00:01:27,920 --> 00:01:30,120
+You can just solve pieces in their correct\h\h
+
+27
+00:01:30,120 --> 00:01:33,920
+position, for example blue right\h
+here should be to the left of red.
+
+28
+00:01:33,920 --> 00:01:39,960
+So we can just insert blue in that position,\h
+realign the cross and solve the last piece.
+
+29
+00:01:39,960 --> 00:01:42,000
+One way you will use this a lot is by using the\h\h
+
+30
+00:01:42,000 --> 00:01:44,680
+"Move Over Technique" for\h
+edges in the middle layer.
+
+31
+00:01:44,680 --> 00:01:47,800
+Right here we have three cross\h
+pieces solved relative to each other,\h\h
+
+32
+00:01:47,800 --> 00:01:50,120
+but this cross piece needs to be right here.
+
+33
+00:01:50,120 --> 00:01:54,520
+So instead of taking it out and aligning\h
+it to solve it, we can move the spot\h\h
+
+34
+00:01:54,520 --> 00:02:00,240
+where he needs to go underneath the cross\h
+piece, insert it and then bring it back.
+
+35
+00:02:00,240 --> 00:02:02,760
+Number three: dealing with bad edges.
+
+36
+00:02:02,760 --> 00:02:05,800
+One crucial aspect in finding\h
+the optimal cross solution is\h\h
+
+37
+00:02:05,800 --> 00:02:09,360
+being able to identify and deal with bad edges.
+
+38
+00:02:09,360 --> 00:02:10,640
+Now what are bad edges?
+
+39
+00:02:10,640 --> 00:02:15,480
+Well whenever you have a cross piece in a\h
+top or bottom layer that is flipped in place.
+
+40
+00:02:15,480 --> 00:02:21,120
+In other words where white doesn't touch yellow\h
+or white doesn't touch white, those are bad edges.
+
+41
+00:02:21,120 --> 00:02:24,600
+Now the reason they're bad edges is\h
+that for all the other edge pieces,\h\h
+
+42
+00:02:24,600 --> 00:02:29,320
+for example any piece in the middle layer,\h
+you can bring to the white center in one move.
+
+43
+00:02:29,320 --> 00:02:32,120
+This one as well one move.
+
+44
+00:02:32,120 --> 00:02:34,680
+But for flipped edges it\h
+always requires two moves.
+
+45
+00:02:34,680 --> 00:02:38,440
+For example this one right here we have to\h
+bring in the middle layer and then down.
+
+46
+00:02:38,440 --> 00:02:41,240
+Same for this piece: one, two.
+
+47
+00:02:41,240 --> 00:02:45,080
+The first way to deal with bad edges\h
+will call the "Drag Down Technique".
+
+48
+00:02:45,080 --> 00:02:48,800
+What it simply means is while inserting\h
+an edge piece in the middle layer,\h\h
+
+49
+00:02:48,800 --> 00:02:51,360
+we can place a bad edge on top of the center.
+
+50
+00:02:51,360 --> 00:02:56,160
+And if we now bring it down, that piece will\h
+be in the middle layer ready to be inserted.
+
+51
+00:02:56,160 --> 00:03:01,160
+Now ideally you want to solve both pieces to their\h
+relative position, like a I'm showing right here.
+
+52
+00:03:01,160 --> 00:03:03,960
+But even if you cannot do that,\h
+for example these two edges,\h\h
+
+53
+00:03:03,960 --> 00:03:09,040
+it is still a good idea to bring it to the\h
+middle layer and use the move over technique.
+
+54
+00:03:09,040 --> 00:03:13,280
+However this bad green edge right here, we can\h
+solve together with the red piece by putting on\h\h
+
+55
+00:03:13,280 --> 00:03:19,000
+top of it, bringing it to the green center,\h
+inserting it, and then bringing red down.
+
+56
+00:03:19,000 --> 00:03:21,360
+Now this is also true for\h
+edges in the bottom layer.
+
+57
+00:03:21,360 --> 00:03:25,040
+We have a flipped edge right here and\h
+this green piece is in the middle layer.
+
+58
+00:03:25,040 --> 00:03:27,440
+If you put it below the green piece,\h\h
+
+59
+00:03:27,440 --> 00:03:32,160
+once we insert green, red gets pushed\h
+into the middle layer just like that.
+
+60
+00:03:32,160 --> 00:03:36,560
+Point four is sledging in bad edges from\h
+every angle. Although you want to deal with\h\h
+
+61
+00:03:36,560 --> 00:03:41,000
+bad edges early on, it is inevitable that\h
+sometimes you will end up with one bad edge\h\h
+
+62
+00:03:41,000 --> 00:03:45,840
+in the top layer. Luckily, we can solve\h
+this really fast. When it's to the right,\h\h
+
+63
+00:03:45,840 --> 00:03:51,920
+we can sledge it in like this.\h
+Just to show you how fast it is.
+
+64
+00:03:51,920 --> 00:03:57,680
+We can do the same on the left side.\h
+When you need to insert it in the back,\h\h
+
+65
+00:03:57,680 --> 00:04:03,640
+you can finger trick it like\h
+this, which is also really fast.
+
+66
+00:04:03,640 --> 00:04:07,200
+However, having one cross piece flipped in\h
+its own place is something you should avoid\h\h
+
+67
+00:04:07,200 --> 00:04:11,400
+at all costs because the way to deal with\h
+it isn't that great. You would bring it to\h\h
+
+68
+00:04:11,400 --> 00:04:16,400
+the middle layer and then use the move-over\h
+technique to solve it in its own spot again.
+
+69
+00:04:16,400 --> 00:04:21,120
+Tip five: the replacement technique. Right\h
+here we have these three cross pieces. The\h\h
+
+70
+00:04:21,120 --> 00:04:24,800
+blue is in the wrong spot because it shouldn't\h
+be to the right of red. The way we can deal\h\h
+
+71
+00:04:24,800 --> 00:04:28,640
+with this is by replacing the blue edge\h
+with the correct piece, the green edge,\h\h
+
+72
+00:04:28,640 --> 00:04:34,120
+by moving the spot where it needs to go over,\h
+replacing blue with green, which pushes the\h\h
+
+73
+00:04:34,120 --> 00:04:38,960
+blue piece into the middle layer. If we then\h
+align the cross, we can solve the blue piece.
+
+74
+00:04:38,960 --> 00:04:43,240
+Here's another example: we have these three cross\h
+pieces. These two are relative to each other,\h\h
+
+75
+00:04:43,240 --> 00:04:48,400
+but this one isn't. Instead of doing this and\h
+then putting this one in the correct position,\h\h
+
+76
+00:04:48,400 --> 00:04:53,760
+what we can do instead is replace this piece\h
+with the correct piece right here. If we do that,\h\h
+
+77
+00:04:53,760 --> 00:04:56,960
+this one will be in the middle layer,\h
+so we can put this one opposite,\h\h
+
+78
+00:04:56,960 --> 00:05:01,000
+insert the red piece into its position,\h
+and realign the cross. You can also do\h\h
+
+79
+00:05:01,000 --> 00:05:05,000
+this when two cross pieces are flipped. We\h
+would bring this one to the middle layer,\h\h
+
+80
+00:05:05,000 --> 00:05:10,720
+replace this piece with the red piece, then\h
+realign the cross and insert the green piece.
+
+81
+00:05:10,720 --> 00:05:16,280
+Number six: the opposite edge trick. One situation\h
+that you'll often find is when you have a cross\h\h
+
+82
+00:05:16,280 --> 00:05:22,080
+piece connected to its opposite center. We could\h
+just use the move-over technique by doing a D2,\h\h
+
+83
+00:05:22,080 --> 00:05:27,440
+inserting it, and bringing it back, but there's an\h
+alternative way to solve it which is by bringing\h\h
+
+84
+00:05:27,440 --> 00:05:32,600
+it all the way to the correct center and then\h
+just inserting it. This is ideal for when you\h\h
+
+85
+00:05:32,600 --> 00:05:37,880
+can insert two pieces at once. For example, if\h
+we combine that by putting green right here,\h\h
+
+86
+00:05:37,880 --> 00:05:43,920
+which solves a piece and connects red to the\h
+correct center, this was a win-win situation.
+
+87
+00:05:43,920 --> 00:05:48,960
+Tip seven: predict the entire cross solution.\h
+Ideally, you don't want to think about your cross\h\h
+
+88
+00:05:48,960 --> 00:05:53,360
+solution when you're solving it. This means you\h
+have to predict the entire cross solution during\h\h
+
+89
+00:05:53,360 --> 00:05:58,240
+your inspection time. This is extremely difficult\h
+in the beginning, but you will get better at it.\h\h
+
+90
+00:05:58,240 --> 00:06:03,280
+As you can see right now, I'm scrambling the\h
+cube. I can obviously not track what I'm doing,\h\h
+
+91
+00:06:03,280 --> 00:06:11,160
+and let's see. This is a bad cross, but even\h
+then, I can inspect it in just a few seconds. Now,\h\h
+
+92
+00:06:11,160 --> 00:06:14,880
+this is extremely hard in the beginning, so\h
+you don't have to break your head every time\h\h
+
+93
+00:06:14,880 --> 00:06:19,680
+you give yourself a scramble. Instead, you want\h
+to work your way up. Give yourself a scramble\h\h
+
+94
+00:06:19,680 --> 00:06:25,160
+and try to predict as much as you can from the\h
+cross. I have cross pieces here, here, here,\h\h
+
+95
+00:06:25,160 --> 00:06:31,240
+and right here. This isn't a great cross, so let's\h
+just try to predict two edge pieces. I notice that\h\h
+
+96
+00:06:31,240 --> 00:06:38,040
+this green piece is opposite the center, and by\h
+inserting this bad edge above green, red would get\h\h
+
+97
+00:06:38,040 --> 00:06:44,120
+connected to orange. If I insert both pieces,\h
+I'll just do a D2 and solve two pieces. Let's\h\h
+
+98
+00:06:44,120 --> 00:06:52,720
+close our eyes and see: we solved both pieces.\h
+If you do this a lot, you can start adding a\h\h
+
+99
+00:06:52,720 --> 00:06:57,320
+third edge and eventually a fourth edge. If you\h
+get really good at this, you can try doing this\h\h
+
+100
+00:06:57,320 --> 00:07:03,920
+under 15 seconds of inspection time until you can\h
+inspect the entire cross just like it's nothing.
+
+101
+00:07:03,920 --> 00:07:08,880
+Number eight: the shortest solution isn't\h
+always the fastest. "bUt cUbEhEaD, i tHoUgHt\h\h
+
+102
+00:07:08,880 --> 00:07:14,480
+wE aLwAyS wAnTeD tO fInD tHe oPtImAl sOlUtIoN?"\h
+Yes, you want to be able to do that, but as\h\h
+
+103
+00:07:14,480 --> 00:07:20,720
+you get better at this, you can start adding\h
+moves to make execution faster. For example,\h\h
+
+104
+00:07:20,720 --> 00:07:25,360
+when we want to insert this last cross piece\h
+in the back, instead of putting it in the back,\h\h
+
+105
+00:07:25,360 --> 00:07:32,240
+regripping, doing a B2, and regripping back, it\h
+can be faster to just do a D move, insert it,\h\h
+
+106
+00:07:32,240 --> 00:07:43,320
+and move the cross back. Another example is\h
+when we have to insert this flipped edge to\h\h
+
+107
+00:07:43,320 --> 00:07:48,560
+the left. Instead of doing something like this,\h
+which isn't that bad, I find it easier to move\h\h
+
+108
+00:07:48,560 --> 00:07:54,160
+the spot where it needs to go right here, sledge\h
+the piece in, and bring the cross back. Although\h\h
+
+109
+00:07:54,160 --> 00:07:59,080
+this is an extra move, it can generally be\h
+done faster than inserting it to the left\h\h
+
+110
+00:07:59,080 --> 00:08:04,120
+side. Finding the ideal finger tricks will come\h
+naturally after a lot of practice, but right now\h\h
+
+111
+00:08:04,120 --> 00:08:09,360
+you shouldn't focus on it too much since we'll\h
+have an entire video on that in advanced CFOP.
+
+112
+00:08:09,360 --> 00:08:15,400
+Tip number nine: be color neutral. Imagine that\h
+for every scramble, you have six crosses to choose\h\h
+
+113
+00:08:15,400 --> 00:08:19,360
+from. For example, right here, white doesn't\h
+look ideal because we don't have a single edge\h\h
+
+114
+00:08:19,360 --> 00:08:23,800
+piece around the cross. But if you look at\h
+green, we have three cross pieces solved in\h\h
+
+115
+00:08:23,800 --> 00:08:29,560
+the relative position, so we only need to insert\h
+this one and realign the cross. However, you can\h\h
+
+116
+00:08:29,560 --> 00:08:34,600
+also be dual color neutral, which means being\h
+able to solve on white and on yellow. This is\h\h
+
+117
+00:08:34,600 --> 00:08:39,960
+much easier because your F2L pieces will have the\h
+same colors. If you ever get a horrible cross like\h\h
+
+118
+00:08:39,960 --> 00:08:46,400
+this white cross, you can always check yellow\h
+to see if it is easier, and in this case, yep.
+
+119
+00:08:46,400 --> 00:08:51,120
+The last tip is to experiment a lot. The\h
+more you've experimented with the cross,\h\h
+
+120
+00:08:51,120 --> 00:08:55,600
+the more you'll see different ways to deal with\h
+the same cases. For example, in this cross where\h\h
+
+121
+00:08:55,600 --> 00:08:59,920
+we have these two pieces solved and we want to\h
+solve these two edges right here, there are two\h\h
+
+122
+00:08:59,920 --> 00:09:04,040
+ways to get to a four-move solution. The first\h
+one is pretty straightforward: we align these\h\h
+
+123
+00:09:04,040 --> 00:09:09,760
+two pieces and insert this edge while solving\h
+the green edge. When you get more experienced,\h\h
+
+124
+00:09:09,760 --> 00:09:15,640
+you'll also notice that you can put the red edge\h
+in the back, align green, and when you solve it,\h\h
+
+125
+00:09:15,640 --> 00:09:20,800
+red gets attached to the correct center, which is\h
+the second way to go about it. A good way to think\h\h
+
+126
+00:09:20,800 --> 00:09:26,720
+of more solutions is by watching cross examples,\h
+and as fate has it, I have 10 cross examples right\h\h
+
+127
+00:09:26,720 --> 00:09:31,680
+here. If you want to test your cross skills, you\h
+might want to do this fun challenge right here.
+
+128
+00:09:31,680 --> 00:09:36,520
+I hope you learned something in this video,\h
+and I will see you in the next one. That was\h\h
+
+129
+00:09:36,520 --> 00:09:44,560
+really bad. Let's see if we can redeem ourselves\h
+with the last layer. And we didn't. Ciao, guys.
+

@@ -1,0 +1,3085 @@
+1
+00:00:00,080 --> 00:00:02,629
+ 
+bll is the last step of the C up method
+
+2
+00:00:02,629 --> 00:00:02,639
+bll is the last step of the C up method
+ 
+
+3
+00:00:02,639 --> 00:00:04,990
+bll is the last step of the C up method
+and has a total of 21 cases and in this
+
+4
+00:00:04,990 --> 00:00:05,000
+and has a total of 21 cases and in this
+ 
+
+5
+00:00:05,000 --> 00:00:06,670
+and has a total of 21 cases and in this
+video I'll cover what I believe are the
+
+6
+00:00:06,670 --> 00:00:06,680
+video I'll cover what I believe are the
+ 
+
+7
+00:00:06,680 --> 00:00:08,790
+video I'll cover what I believe are the
+best algorithms for each case with the
+
+8
+00:00:08,790 --> 00:00:08,800
+best algorithms for each case with the
+ 
+
+9
+00:00:08,800 --> 00:00:10,430
+best algorithms for each case with the
+correct finger tricks but before
+
+10
+00:00:10,430 --> 00:00:10,440
+correct finger tricks but before
+ 
+
+11
+00:00:10,440 --> 00:00:12,030
+correct finger tricks but before
+learning these make sure you know to
+
+12
+00:00:12,030 --> 00:00:12,040
+learning these make sure you know to
+ 
+
+13
+00:00:12,040 --> 00:00:14,270
+learning these make sure you know to
+look PLL now if you have any questions
+
+14
+00:00:14,270 --> 00:00:14,280
+look PLL now if you have any questions
+ 
+
+15
+00:00:14,280 --> 00:00:16,029
+look PLL now if you have any questions
+please check the pin comments now we're
+
+16
+00:00:16,029 --> 00:00:16,039
+please check the pin comments now we're
+ 
+
+17
+00:00:16,039 --> 00:00:18,150
+please check the pin comments now we're
+going to start off with edges only plls
+
+18
+00:00:18,150 --> 00:00:18,160
+going to start off with edges only plls
+ 
+
+19
+00:00:18,160 --> 00:00:21,870
+going to start off with edges only plls
+which means that the corners are already
+
+20
+00:00:21,870 --> 00:00:21,880
+
+ 
+
+21
+00:00:21,880 --> 00:00:24,070
+ 
+solved we're starting with one of my
+
+22
+00:00:24,070 --> 00:00:24,080
+solved we're starting with one of my
+ 
+
+23
+00:00:24,080 --> 00:00:26,310
+solved we're starting with one of my
+favorites the UA perm note that the edge
+
+24
+00:00:26,310 --> 00:00:26,320
+favorites the UA perm note that the edge
+ 
+
+25
+00:00:26,320 --> 00:00:27,910
+favorites the UA perm note that the edge
+to the right isn't opposite to the
+
+26
+00:00:27,910 --> 00:00:27,920
+to the right isn't opposite to the
+ 
+
+27
+00:00:27,920 --> 00:00:29,990
+to the right isn't opposite to the
+corners and The Edge on the left is when
+
+28
+00:00:29,990 --> 00:00:30,000
+corners and The Edge on the left is when
+ 
+
+29
+00:00:30,000 --> 00:00:31,749
+corners and The Edge on the left is when
+doing this algorithm this bar will do a
+
+30
+00:00:31,749 --> 00:00:31,759
+doing this algorithm this bar will do a
+ 
+
+31
+00:00:31,759 --> 00:00:33,990
+doing this algorithm this bar will do a
+U2 move the algorithm is pretty long but
+
+32
+00:00:33,990 --> 00:00:34,000
+U2 move the algorithm is pretty long but
+ 
+
+33
+00:00:34,000 --> 00:00:35,590
+U2 move the algorithm is pretty long but
+it becomes super easy if you look at
+
+34
+00:00:35,590 --> 00:00:35,600
+it becomes super easy if you look at
+ 
+
+35
+00:00:35,600 --> 00:00:37,430
+it becomes super easy if you look at
+what we're doing starting in home grip
+
+36
+00:00:37,430 --> 00:00:37,440
+what we're doing starting in home grip
+ 
+
+37
+00:00:37,440 --> 00:00:39,750
+what we're doing starting in home grip
+we take out this pair
+
+38
+00:00:39,750 --> 00:00:39,760
+we take out this pair
+ 
+
+39
+00:00:39,760 --> 00:00:42,830
+we take out this pair
+push put it in the back take out the
+
+40
+00:00:42,830 --> 00:00:42,840
+push put it in the back take out the
+ 
+
+41
+00:00:42,840 --> 00:00:46,150
+push put it in the back take out the
+pair in the back insert the pair in the
+
+42
+00:00:46,150 --> 00:00:46,160
+pair in the back insert the pair in the
+ 
+
+43
+00:00:46,160 --> 00:00:49,110
+pair in the back insert the pair in the
+front again and then drag in the pair in
+
+44
+00:00:49,110 --> 00:00:49,120
+front again and then drag in the pair in
+ 
+
+45
+00:00:49,120 --> 00:00:51,420
+front again and then drag in the pair in
+the
+
+46
+00:00:51,420 --> 00:00:51,430
+
+ 
+
+47
+00:00:51,430 --> 00:00:55,430
+
+[Applause]
+
+48
+00:00:55,430 --> 00:00:55,440
+[Applause]
+ 
+
+49
+00:00:55,440 --> 00:00:58,110
+[Applause]
+back now we have the U perm Edge to the
+
+50
+00:00:58,110 --> 00:00:58,120
+back now we have the U perm Edge to the
+ 
+
+51
+00:00:58,120 --> 00:00:59,630
+back now we have the U perm Edge to the
+right is opposite and The Edge on the
+
+52
+00:00:59,630 --> 00:00:59,640
+right is opposite and The Edge on the
+ 
+
+53
+00:00:59,640 --> 00:01:01,750
+right is opposite and The Edge on the
+left isn't for this algorithm the bar
+
+54
+00:01:01,750 --> 00:01:01,760
+left isn't for this algorithm the bar
+ 
+
+55
+00:01:01,760 --> 00:01:03,910
+left isn't for this algorithm the bar
+will stay in place now you may recognize
+
+56
+00:01:03,910 --> 00:01:03,920
+will stay in place now you may recognize
+ 
+
+57
+00:01:03,920 --> 00:01:05,630
+will stay in place now you may recognize
+this algorithm from my beginner PLL
+
+58
+00:01:05,630 --> 00:01:05,640
+this algorithm from my beginner PLL
+ 
+
+59
+00:01:05,640 --> 00:01:08,870
+this algorithm from my beginner PLL
+video but this time we have an R3 in
+
+60
+00:01:08,870 --> 00:01:08,880
+video but this time we have an R3 in
+ 
+
+61
+00:01:08,880 --> 00:01:11,550
+video but this time we have an R3 in
+here seems pretty daunting but it's
+
+62
+00:01:11,550 --> 00:01:11,560
+here seems pretty daunting but it's
+ 
+
+63
+00:01:11,560 --> 00:01:13,469
+here seems pretty daunting but it's
+really easy just follow along going to
+
+64
+00:01:13,469 --> 00:01:13,479
+really easy just follow along going to
+ 
+
+65
+00:01:13,479 --> 00:01:16,710
+really easy just follow along going to
+start with thumb on
+
+66
+00:01:16,710 --> 00:01:16,720
+
+ 
+
+67
+00:01:16,720 --> 00:01:19,109
+ 
+top right now our hand is in the
+
+68
+00:01:19,109 --> 00:01:19,119
+top right now our hand is in the
+ 
+
+69
+00:01:19,119 --> 00:01:22,670
+top right now our hand is in the
+position to do a rolling R3 making sure
+
+70
+00:01:22,670 --> 00:01:22,680
+position to do a rolling R3 making sure
+ 
+
+71
+00:01:22,680 --> 00:01:27,870
+position to do a rolling R3 making sure
+you roll it with your index finger right
+
+72
+00:01:27,870 --> 00:01:27,880
+
+ 
+
+73
+00:01:27,880 --> 00:01:32,010
+ 
+here push and and going
+
+74
+00:01:32,010 --> 00:01:32,020
+here push and and going
+ 
+
+75
+00:01:32,020 --> 00:01:37,350
+here push and and going
+[Applause]
+
+76
+00:01:37,350 --> 00:01:37,360
+[Applause]
+ 
+
+77
+00:01:37,360 --> 00:01:40,030
+[Applause]
+back now for the hperm the edges are
+
+78
+00:01:40,030 --> 00:01:40,040
+back now for the hperm the edges are
+ 
+
+79
+00:01:40,040 --> 00:01:41,990
+back now for the hperm the edges are
+always opposite to the corners and you
+
+80
+00:01:41,990 --> 00:01:42,000
+always opposite to the corners and you
+ 
+
+81
+00:01:42,000 --> 00:01:43,870
+always opposite to the corners and you
+can also do this algorithm from any
+
+82
+00:01:43,870 --> 00:01:43,880
+can also do this algorithm from any
+ 
+
+83
+00:01:43,880 --> 00:01:45,870
+can also do this algorithm from any
+angle the algorithm is super simple the
+
+84
+00:01:45,870 --> 00:01:45,880
+angle the algorithm is super simple the
+ 
+
+85
+00:01:45,880 --> 00:01:47,709
+angle the algorithm is super simple the
+only trick is to always double flick the
+
+86
+00:01:47,709 --> 00:01:47,719
+only trick is to always double flick the
+ 
+
+87
+00:01:47,719 --> 00:01:51,429
+only trick is to always double flick the
+M2 moves so ring
+
+88
+00:01:51,429 --> 00:01:51,439
+M2 moves so ring
+ 
+
+89
+00:01:51,439 --> 00:01:55,270
+M2 moves so ring
+middle ring middle double flick the U2
+
+90
+00:01:55,270 --> 00:01:55,280
+middle ring middle double flick the U2
+ 
+
+91
+00:01:55,280 --> 00:01:59,540
+middle ring middle double flick the U2
+as well ring middle
+
+92
+00:01:59,540 --> 00:01:59,550
+as well ring middle
+ 
+
+93
+00:01:59,550 --> 00:02:00,410
+as well ring middle
+[Music]
+
+94
+00:02:00,410 --> 00:02:00,420
+[Music]
+ 
+
+95
+00:02:00,420 --> 00:02:06,469
+[Music]
+[Applause]
+
+96
+00:02:06,469 --> 00:02:06,479
+[Applause]
+ 
+
+97
+00:02:06,479 --> 00:02:08,270
+[Applause]
+for the ZM we have a checkerboard
+
+98
+00:02:08,270 --> 00:02:08,280
+for the ZM we have a checkerboard
+ 
+
+99
+00:02:08,280 --> 00:02:10,830
+for the ZM we have a checkerboard
+pattern on both sides of the cube these
+
+100
+00:02:10,830 --> 00:02:10,840
+pattern on both sides of the cube these
+ 
+
+101
+00:02:10,840 --> 00:02:12,510
+pattern on both sides of the cube these
+two edges need to switch and these two
+
+102
+00:02:12,510 --> 00:02:12,520
+two edges need to switch and these two
+ 
+
+103
+00:02:12,520 --> 00:02:14,190
+two edges need to switch and these two
+edges right here so make sure you hold
+
+104
+00:02:14,190 --> 00:02:14,200
+edges right here so make sure you hold
+ 
+
+105
+00:02:14,200 --> 00:02:16,430
+edges right here so make sure you hold
+it like this and not like this when
+
+106
+00:02:16,430 --> 00:02:16,440
+it like this and not like this when
+ 
+
+107
+00:02:16,440 --> 00:02:18,390
+it like this and not like this when
+doing this algorithm the corners will do
+
+108
+00:02:18,390 --> 00:02:18,400
+doing this algorithm the corners will do
+ 
+
+109
+00:02:18,400 --> 00:02:20,550
+doing this algorithm the corners will do
+a u Prime I use my middle finger for the
+
+110
+00:02:20,550 --> 00:02:20,560
+a u Prime I use my middle finger for the
+ 
+
+111
+00:02:20,560 --> 00:02:22,869
+a u Prime I use my middle finger for the
+single
+
+112
+00:02:22,869 --> 00:02:22,879
+single
+ 
+
+113
+00:02:22,879 --> 00:02:25,110
+single
+flicks double
+
+114
+00:02:25,110 --> 00:02:25,120
+flicks double
+ 
+
+115
+00:02:25,120 --> 00:02:28,670
+flicks double
+flick double flick once again middle
+
+116
+00:02:28,670 --> 00:02:28,680
+flick double flick once again middle
+ 
+
+117
+00:02:28,680 --> 00:02:37,190
+flick double flick once again middle
+finger double flick double
+
+118
+00:02:37,190 --> 00:02:37,200
+
+ 
+
+119
+00:02:37,200 --> 00:02:39,710
+ 
+flick next up we have three plls where
+
+120
+00:02:39,710 --> 00:02:39,720
+flick next up we have three plls where
+ 
+
+121
+00:02:39,720 --> 00:02:41,630
+flick next up we have three plls where
+we're only solving the corners we're
+
+122
+00:02:41,630 --> 00:02:41,640
+we're only solving the corners we're
+ 
+
+123
+00:02:41,640 --> 00:02:45,030
+we're only solving the corners we're
+doing these first because they're pretty
+
+124
+00:02:45,030 --> 00:02:45,040
+doing these first because they're pretty
+ 
+
+125
+00:02:45,040 --> 00:02:47,710
+doing these first because they're pretty
+simple for the AA perm we have this 2x
+
+126
+00:02:47,710 --> 00:02:47,720
+simple for the AA perm we have this 2x
+ 
+
+127
+00:02:47,720 --> 00:02:49,910
+simple for the AA perm we have this 2x
+two block over here and headlights in
+
+128
+00:02:49,910 --> 00:02:49,920
+two block over here and headlights in
+ 
+
+129
+00:02:49,920 --> 00:02:51,670
+two block over here and headlights in
+the back but just from this angle we
+
+130
+00:02:51,670 --> 00:02:51,680
+the back but just from this angle we
+ 
+
+131
+00:02:51,680 --> 00:02:53,589
+the back but just from this angle we
+know we have an AA perm if these two
+
+132
+00:02:53,589 --> 00:02:53,599
+know we have an AA perm if these two
+ 
+
+133
+00:02:53,599 --> 00:02:55,430
+know we have an AA perm if these two
+pieces are opposite now the key to
+
+134
+00:02:55,430 --> 00:02:55,440
+pieces are opposite now the key to
+ 
+
+135
+00:02:55,440 --> 00:02:57,070
+pieces are opposite now the key to
+fingert tricking AP perms is double
+
+136
+00:02:57,070 --> 00:02:57,080
+fingert tricking AP perms is double
+ 
+
+137
+00:02:57,080 --> 00:02:59,229
+fingert tricking AP perms is double
+flicking the D2 moves by either doing
+
+138
+00:02:59,229 --> 00:02:59,239
+flicking the D2 moves by either doing
+ 
+
+139
+00:02:59,239 --> 00:03:03,990
+flicking the D2 moves by either doing
+ring pinky or pinky ring we're starting
+
+140
+00:03:03,990 --> 00:03:04,000
+ring pinky or pinky ring we're starting
+ 
+
+141
+00:03:04,000 --> 00:03:05,630
+ring pinky or pinky ring we're starting
+with an X rotation like this so just
+
+142
+00:03:05,630 --> 00:03:05,640
+with an X rotation like this so just
+ 
+
+143
+00:03:05,640 --> 00:03:10,670
+with an X rotation like this so just
+regripping the left hand going down
+
+144
+00:03:10,670 --> 00:03:10,680
+regripping the left hand going down
+ 
+
+145
+00:03:10,680 --> 00:03:13,309
+regripping the left hand going down
+D2 inserting this
+
+146
+00:03:13,309 --> 00:03:13,319
+D2 inserting this
+ 
+
+147
+00:03:13,319 --> 00:03:17,810
+D2 inserting this
+pair D2 and going
+
+148
+00:03:17,810 --> 00:03:17,820
+pair D2 and going
+ 
+
+149
+00:03:17,820 --> 00:03:22,390
+pair D2 and going
+[Applause]
+
+150
+00:03:22,390 --> 00:03:22,400
+[Applause]
+ 
+
+151
+00:03:22,400 --> 00:03:24,990
+[Applause]
+back next up we have the ab perm so
+
+152
+00:03:24,990 --> 00:03:25,000
+back next up we have the ab perm so
+ 
+
+153
+00:03:25,000 --> 00:03:26,869
+back next up we have the ab perm so
+Block in the same place but headlights
+
+154
+00:03:26,869 --> 00:03:26,879
+Block in the same place but headlights
+ 
+
+155
+00:03:26,879 --> 00:03:28,910
+Block in the same place but headlights
+to the right this time or looking at
+
+156
+00:03:28,910 --> 00:03:28,920
+to the right this time or looking at
+ 
+
+157
+00:03:28,920 --> 00:03:30,789
+to the right this time or looking at
+these two pieces if they're not opposite
+
+158
+00:03:30,789 --> 00:03:30,799
+these two pieces if they're not opposite
+ 
+
+159
+00:03:30,799 --> 00:03:32,990
+these two pieces if they're not opposite
+we have an AB perm the algorithm is
+
+160
+00:03:32,990 --> 00:03:33,000
+we have an AB perm the algorithm is
+ 
+
+161
+00:03:33,000 --> 00:03:34,869
+we have an AB perm the algorithm is
+really similar once again regrouping
+
+162
+00:03:34,869 --> 00:03:34,879
+really similar once again regrouping
+ 
+
+163
+00:03:34,879 --> 00:03:42,229
+really similar once again regrouping
+like this R2 D2 Ru R Prime D2 and then
+
+164
+00:03:42,229 --> 00:03:42,239
+like this R2 D2 Ru R Prime D2 and then
+ 
+
+165
+00:03:42,239 --> 00:03:45,640
+like this R2 D2 Ru R Prime D2 and then
+going back in one motion like
+
+166
+00:03:45,640 --> 00:03:45,650
+going back in one motion like
+ 
+
+167
+00:03:45,650 --> 00:03:50,190
+going back in one motion like
+[Applause]
+
+168
+00:03:50,190 --> 00:03:50,200
+[Applause]
+ 
+
+169
+00:03:50,200 --> 00:03:52,670
+[Applause]
+that now we have the eerm these two
+
+170
+00:03:52,670 --> 00:03:52,680
+that now we have the eerm these two
+ 
+
+171
+00:03:52,680 --> 00:03:54,069
+that now we have the eerm these two
+corners need to swap in these two
+
+172
+00:03:54,069 --> 00:03:54,079
+corners need to swap in these two
+ 
+
+173
+00:03:54,079 --> 00:03:55,630
+corners need to swap in these two
+corners right here but the way to
+
+174
+00:03:55,630 --> 00:03:55,640
+corners right here but the way to
+ 
+
+175
+00:03:55,640 --> 00:03:57,710
+corners right here but the way to
+recognize it is this is the only PLL
+
+176
+00:03:57,710 --> 00:03:57,720
+recognize it is this is the only PLL
+ 
+
+177
+00:03:57,720 --> 00:03:59,789
+recognize it is this is the only PLL
+without any sort of bar when doing an
+
+178
+00:03:59,789 --> 00:03:59,799
+without any sort of bar when doing an
+ 
+
+179
+00:03:59,799 --> 00:04:01,190
+without any sort of bar when doing an
+eurn you need to make sure that these
+
+180
+00:04:01,190 --> 00:04:01,200
+eurn you need to make sure that these
+ 
+
+181
+00:04:01,200 --> 00:04:03,110
+eurn you need to make sure that these
+two colors are the same so you cannot do
+
+182
+00:04:03,110 --> 00:04:03,120
+two colors are the same so you cannot do
+ 
+
+183
+00:04:03,120 --> 00:04:04,949
+two colors are the same so you cannot do
+it on this side right here because these
+
+184
+00:04:04,949 --> 00:04:04,959
+it on this side right here because these
+ 
+
+185
+00:04:04,959 --> 00:04:06,789
+it on this side right here because these
+two colors aren't the same when doing
+
+186
+00:04:06,789 --> 00:04:06,799
+two colors aren't the same when doing
+ 
+
+187
+00:04:06,799 --> 00:04:08,949
+two colors aren't the same when doing
+this algorithm the edges stay in place
+
+188
+00:04:08,949 --> 00:04:08,959
+this algorithm the edges stay in place
+ 
+
+189
+00:04:08,959 --> 00:04:11,630
+this algorithm the edges stay in place
+we're starting with an x- Prime
+
+190
+00:04:11,630 --> 00:04:11,640
+we're starting with an x- Prime
+ 
+
+191
+00:04:11,640 --> 00:04:13,670
+we're starting with an x- Prime
+rotation we're going to use our ring
+
+192
+00:04:13,670 --> 00:04:13,680
+rotation we're going to use our ring
+ 
+
+193
+00:04:13,680 --> 00:04:15,429
+rotation we're going to use our ring
+finger for the D moves but making sure
+
+194
+00:04:15,429 --> 00:04:15,439
+finger for the D moves but making sure
+ 
+
+195
+00:04:15,439 --> 00:04:18,909
+finger for the D moves but making sure
+you hold it in this position right
+
+196
+00:04:18,909 --> 00:04:18,919
+you hold it in this position right
+ 
+
+197
+00:04:18,919 --> 00:04:20,509
+you hold it in this position right
+here
+
+198
+00:04:20,509 --> 00:04:20,519
+here
+ 
+
+199
+00:04:20,519 --> 00:04:24,230
+here
+push R Ur Prime once again and now do
+
+200
+00:04:24,230 --> 00:04:24,240
+push R Ur Prime once again and now do
+ 
+
+201
+00:04:24,240 --> 00:04:27,430
+push R Ur Prime once again and now do
+the same thing with your ring finger D
+
+202
+00:04:27,430 --> 00:04:27,440
+the same thing with your ring finger D
+ 
+
+203
+00:04:27,440 --> 00:04:30,430
+the same thing with your ring finger D
+insert and D Prime
+
+204
+00:04:30,430 --> 00:04:30,440
+insert and D Prime
+ 
+
+205
+00:04:30,440 --> 00:04:34,830
+insert and D Prime
+[Applause]
+
+206
+00:04:34,830 --> 00:04:34,840
+
+ 
+
+207
+00:04:34,840 --> 00:04:36,749
+ 
+now we're going to see six adjacent Swap
+
+208
+00:04:36,749 --> 00:04:36,759
+now we're going to see six adjacent Swap
+ 
+
+209
+00:04:36,759 --> 00:04:39,029
+now we're going to see six adjacent Swap
+plls and what that means is we have
+
+210
+00:04:39,029 --> 00:04:39,039
+plls and what that means is we have
+ 
+
+211
+00:04:39,039 --> 00:04:41,310
+plls and what that means is we have
+headlights and these two corners need to
+
+212
+00:04:41,310 --> 00:04:41,320
+headlights and these two corners need to
+ 
+
+213
+00:04:41,320 --> 00:04:43,710
+headlights and these two corners need to
+swap now we have four more adjacent swap
+
+214
+00:04:43,710 --> 00:04:43,720
+swap now we have four more adjacent swap
+ 
+
+215
+00:04:43,720 --> 00:04:45,550
+swap now we have four more adjacent swap
+plls at the end of this video but there
+
+216
+00:04:45,550 --> 00:04:45,560
+plls at the end of this video but there
+ 
+
+217
+00:04:45,560 --> 00:04:47,430
+plls at the end of this video but there
+are G perms are pretty difficult so I
+
+218
+00:04:47,430 --> 00:04:47,440
+are G perms are pretty difficult so I
+ 
+
+219
+00:04:47,440 --> 00:04:50,350
+are G perms are pretty difficult so I
+made sure they're
+
+220
+00:04:50,350 --> 00:04:50,360
+made sure they're
+ 
+
+221
+00:04:50,360 --> 00:04:52,550
+made sure they're
+separate now starting with the TM we
+
+222
+00:04:52,550 --> 00:04:52,560
+separate now starting with the TM we
+ 
+
+223
+00:04:52,560 --> 00:04:55,110
+separate now starting with the TM we
+have headlights to the left bar here and
+
+224
+00:04:55,110 --> 00:04:55,120
+have headlights to the left bar here and
+ 
+
+225
+00:04:55,120 --> 00:04:57,230
+have headlights to the left bar here and
+bar here but quick tip if the edge is
+
+226
+00:04:57,230 --> 00:04:57,240
+bar here but quick tip if the edge is
+ 
+
+227
+00:04:57,240 --> 00:04:59,110
+bar here but quick tip if the edge is
+opposite to the corner you can check
+
+228
+00:04:59,110 --> 00:04:59,120
+opposite to the corner you can check
+ 
+
+229
+00:04:59,120 --> 00:05:01,350
+opposite to the corner you can check
+from this side that it is a t perm now
+
+230
+00:05:01,350 --> 00:05:01,360
+from this side that it is a t perm now
+ 
+
+231
+00:05:01,360 --> 00:05:02,790
+from this side that it is a t perm now
+you may know this algorithm from
+
+232
+00:05:02,790 --> 00:05:02,800
+you may know this algorithm from
+ 
+
+233
+00:05:02,800 --> 00:05:04,830
+you may know this algorithm from
+beginner PLL but this time I'm going to
+
+234
+00:05:04,830 --> 00:05:04,840
+beginner PLL but this time I'm going to
+ 
+
+235
+00:05:04,840 --> 00:05:06,749
+beginner PLL but this time I'm going to
+show you how to finger trick it like a
+
+236
+00:05:06,749 --> 00:05:06,759
+show you how to finger trick it like a
+ 
+
+237
+00:05:06,759 --> 00:05:08,430
+show you how to finger trick it like a
+pro we're going to start with a pinch
+
+238
+00:05:08,430 --> 00:05:08,440
+pro we're going to start with a pinch
+ 
+
+239
+00:05:08,440 --> 00:05:13,029
+pro we're going to start with a pinch
+regrip like this doing a sexy move
+
+240
+00:05:13,029 --> 00:05:13,039
+regrip like this doing a sexy move
+ 
+
+241
+00:05:13,039 --> 00:05:17,990
+regrip like this doing a sexy move
+hiding the pair inserting this pair now
+
+242
+00:05:17,990 --> 00:05:18,000
+hiding the pair inserting this pair now
+ 
+
+243
+00:05:18,000 --> 00:05:19,710
+hiding the pair inserting this pair now
+you can use the middle finger to avoid
+
+244
+00:05:19,710 --> 00:05:19,720
+you can use the middle finger to avoid
+ 
+
+245
+00:05:19,720 --> 00:05:21,670
+you can use the middle finger to avoid
+overworking or you can just double flick
+
+246
+00:05:21,670 --> 00:05:21,680
+overworking or you can just double flick
+ 
+
+247
+00:05:21,680 --> 00:05:27,440
+overworking or you can just double flick
+using the index taking out a pair fime
+
+248
+00:05:27,440 --> 00:05:27,450
+using the index taking out a pair fime
+ 
+
+249
+00:05:27,450 --> 00:05:34,230
+using the index taking out a pair fime
+[Applause]
+
+250
+00:05:34,230 --> 00:05:34,240
+
+ 
+
+251
+00:05:34,240 --> 00:05:35,710
+ 
+now if you know the T perm you pretty
+
+252
+00:05:35,710 --> 00:05:35,720
+now if you know the T perm you pretty
+ 
+
+253
+00:05:35,720 --> 00:05:37,469
+now if you know the T perm you pretty
+much know the F perm as well you
+
+254
+00:05:37,469 --> 00:05:37,479
+much know the F perm as well you
+ 
+
+255
+00:05:37,479 --> 00:05:39,309
+much know the F perm as well you
+recognize the F perm by having one big
+
+256
+00:05:39,309 --> 00:05:39,319
+recognize the F perm by having one big
+ 
+
+257
+00:05:39,319 --> 00:05:41,710
+recognize the F perm by having one big
+bar on one side and nothing else on the
+
+258
+00:05:41,710 --> 00:05:41,720
+bar on one side and nothing else on the
+ 
+
+259
+00:05:41,720 --> 00:05:44,270
+bar on one side and nothing else on the
+other sides now the F burm has an entire
+
+260
+00:05:44,270 --> 00:05:44,280
+other sides now the F burm has an entire
+ 
+
+261
+00:05:44,280 --> 00:05:47,390
+other sides now the F burm has an entire
+DM in the middle minus the last move so
+
+262
+00:05:47,390 --> 00:05:47,400
+DM in the middle minus the last move so
+ 
+
+263
+00:05:47,400 --> 00:05:50,629
+DM in the middle minus the last move so
+we're starting with RP Prime Urie fpre
+
+264
+00:05:50,629 --> 00:05:50,639
+we're starting with RP Prime Urie fpre
+ 
+
+265
+00:05:50,639 --> 00:05:52,230
+we're starting with RP Prime Urie fpre
+we're in the pinch grip right now so we
+
+266
+00:05:52,230 --> 00:05:52,240
+we're in the pinch grip right now so we
+ 
+
+267
+00:05:52,240 --> 00:05:54,830
+we're in the pinch grip right now so we
+can just do our
+
+268
+00:05:54,830 --> 00:05:54,840
+can just do our
+ 
+
+269
+00:05:54,840 --> 00:05:57,110
+can just do our
+teer but right now when we have this
+
+270
+00:05:57,110 --> 00:05:57,120
+teer but right now when we have this
+ 
+
+271
+00:05:57,120 --> 00:06:00,510
+teer but right now when we have this
+paare over here we can just push here
+
+272
+00:06:00,510 --> 00:06:00,520
+paare over here we can just push here
+ 
+
+273
+00:06:00,520 --> 00:06:04,840
+paare over here we can just push here
+and then inserting the pair like
+
+274
+00:06:04,840 --> 00:06:04,850
+
+ 
+
+275
+00:06:04,850 --> 00:06:11,189
+
+[Applause]
+
+276
+00:06:11,189 --> 00:06:11,199
+[Applause]
+ 
+
+277
+00:06:11,199 --> 00:06:14,510
+[Applause]
+so now we have the all-time favorite BL
+
+278
+00:06:14,510 --> 00:06:14,520
+so now we have the all-time favorite BL
+ 
+
+279
+00:06:14,520 --> 00:06:16,670
+so now we have the all-time favorite BL
+the JB burm so we have this kind of J
+
+280
+00:06:16,670 --> 00:06:16,680
+the JB burm so we have this kind of J
+ 
+
+281
+00:06:16,680 --> 00:06:20,150
+the JB burm so we have this kind of J
+shape right here big bar small bar small
+
+282
+00:06:20,150 --> 00:06:20,160
+shape right here big bar small bar small
+ 
+
+283
+00:06:20,160 --> 00:06:22,309
+shape right here big bar small bar small
+bar now when doing this algorithm this
+
+284
+00:06:22,309 --> 00:06:22,319
+bar now when doing this algorithm this
+ 
+
+285
+00:06:22,319 --> 00:06:25,150
+bar now when doing this algorithm this
+bar will do a U Move like that or these
+
+286
+00:06:25,150 --> 00:06:25,160
+bar will do a U Move like that or these
+ 
+
+287
+00:06:25,160 --> 00:06:26,990
+bar will do a U Move like that or these
+two pieces stay in place now the
+
+288
+00:06:26,990 --> 00:06:27,000
+two pieces stay in place now the
+ 
+
+289
+00:06:27,000 --> 00:06:28,790
+two pieces stay in place now the
+algorithm is pretty much a deeper but
+
+290
+00:06:28,790 --> 00:06:28,800
+algorithm is pretty much a deeper but
+ 
+
+291
+00:06:28,800 --> 00:06:30,870
+algorithm is pretty much a deeper but
+the end part is move to the front which
+
+292
+00:06:30,870 --> 00:06:30,880
+the end part is move to the front which
+ 
+
+293
+00:06:30,880 --> 00:06:33,029
+the end part is move to the front which
+makes the algorithm a bit easier as you
+
+294
+00:06:33,029 --> 00:06:33,039
+makes the algorithm a bit easier as you
+ 
+
+295
+00:06:33,039 --> 00:06:34,550
+makes the algorithm a bit easier as you
+will find out so we're starting in a
+
+296
+00:06:34,550 --> 00:06:34,560
+will find out so we're starting in a
+ 
+
+297
+00:06:34,560 --> 00:06:36,710
+will find out so we're starting in a
+pinch grip once again this time we can
+
+298
+00:06:36,710 --> 00:06:36,720
+pinch grip once again this time we can
+ 
+
+299
+00:06:36,720 --> 00:06:41,909
+pinch grip once again this time we can
+do r u r Prime F Prime with your thumb
+
+300
+00:06:41,909 --> 00:06:41,919
+do r u r Prime F Prime with your thumb
+ 
+
+301
+00:06:41,919 --> 00:06:43,029
+do r u r Prime F Prime with your thumb
+sexy
+
+302
+00:06:43,029 --> 00:06:43,039
+sexy
+ 
+
+303
+00:06:43,039 --> 00:06:47,710
+sexy
+move RP Prime F and inserting the pair
+
+304
+00:06:47,710 --> 00:06:47,720
+move RP Prime F and inserting the pair
+ 
+
+305
+00:06:47,720 --> 00:06:49,010
+move RP Prime F and inserting the pair
+like
+
+306
+00:06:49,010 --> 00:06:49,020
+like
+ 
+
+307
+00:06:49,020 --> 00:06:49,650
+like
+[Music]
+
+308
+00:06:49,650 --> 00:06:49,660
+[Music]
+ 
+
+309
+00:06:49,660 --> 00:06:54,670
+[Music]
+[Applause]
+
+310
+00:06:54,670 --> 00:06:54,680
+[Applause]
+ 
+
+311
+00:06:54,680 --> 00:06:57,430
+[Applause]
+so then we have the ja a perm which is
+
+312
+00:06:57,430 --> 00:06:57,440
+so then we have the ja a perm which is
+ 
+
+313
+00:06:57,440 --> 00:06:59,589
+so then we have the ja a perm which is
+also called the L perm because this time
+
+314
+00:06:59,589 --> 00:06:59,599
+also called the L perm because this time
+ 
+
+315
+00:06:59,599 --> 00:07:01,510
+also called the L perm because this time
+we have this big block over here which
+
+316
+00:07:01,510 --> 00:07:01,520
+we have this big block over here which
+ 
+
+317
+00:07:01,520 --> 00:07:02,909
+we have this big block over here which
+will stay in place when we do the
+
+318
+00:07:02,909 --> 00:07:02,919
+will stay in place when we do the
+ 
+
+319
+00:07:02,919 --> 00:07:05,309
+will stay in place when we do the
+algorithm we're starting with a regrip
+
+320
+00:07:05,309 --> 00:07:05,319
+algorithm we're starting with a regrip
+ 
+
+321
+00:07:05,319 --> 00:07:12,189
+algorithm we're starting with a regrip
+into R2 f r thumb for the F Prime R U2
+
+322
+00:07:12,189 --> 00:07:12,199
+into R2 f r thumb for the F Prime R U2
+ 
+
+323
+00:07:12,199 --> 00:07:14,070
+into R2 f r thumb for the F Prime R U2
+white r
+
+324
+00:07:14,070 --> 00:07:14,080
+white r
+ 
+
+325
+00:07:14,080 --> 00:07:18,070
+white r
+Prime
+
+326
+00:07:18,070 --> 00:07:18,080
+
+ 
+
+327
+00:07:18,080 --> 00:07:24,150
+
+[Applause]
+
+328
+00:07:24,150 --> 00:07:24,160
+[Applause]
+ 
+
+329
+00:07:24,160 --> 00:07:27,189
+[Applause]
+U2 this is the r APM you have headlights
+
+330
+00:07:27,189 --> 00:07:27,199
+U2 this is the r APM you have headlights
+ 
+
+331
+00:07:27,199 --> 00:07:29,510
+U2 this is the r APM you have headlights
+right here a bar here but this time no
+
+332
+00:07:29,510 --> 00:07:29,520
+right here a bar here but this time no
+ 
+
+333
+00:07:29,520 --> 00:07:31,749
+right here a bar here but this time no
+no bar in the back now you can quickly
+
+334
+00:07:31,749 --> 00:07:31,759
+no bar in the back now you can quickly
+ 
+
+335
+00:07:31,759 --> 00:07:33,710
+no bar in the back now you can quickly
+tell that it's not a t perm if the edge
+
+336
+00:07:33,710 --> 00:07:33,720
+tell that it's not a t perm if the edge
+ 
+
+337
+00:07:33,720 --> 00:07:35,950
+tell that it's not a t perm if the edge
+isn't opposite to the corners now for
+
+338
+00:07:35,950 --> 00:07:35,960
+isn't opposite to the corners now for
+ 
+
+339
+00:07:35,960 --> 00:07:37,830
+isn't opposite to the corners now for
+this algorithm this corner stays in
+
+340
+00:07:37,830 --> 00:07:37,840
+this algorithm this corner stays in
+ 
+
+341
+00:07:37,840 --> 00:07:40,350
+this algorithm this corner stays in
+place or the headlights do a U turn
+
+342
+00:07:40,350 --> 00:07:40,360
+place or the headlights do a U turn
+ 
+
+343
+00:07:40,360 --> 00:07:43,430
+place or the headlights do a U turn
+starting from home grip r u Prime RP
+
+344
+00:07:43,430 --> 00:07:43,440
+starting from home grip r u Prime RP
+ 
+
+345
+00:07:43,440 --> 00:07:46,909
+starting from home grip r u Prime RP
+Prime now during this U Prime
+
+346
+00:07:46,909 --> 00:07:46,919
+Prime now during this U Prime
+ 
+
+347
+00:07:46,919 --> 00:07:51,710
+Prime now during this U Prime
+regrip r u r d holding the ring finger
+
+348
+00:07:51,710 --> 00:07:51,720
+regrip r u r d holding the ring finger
+ 
+
+349
+00:07:51,720 --> 00:07:56,309
+regrip r u r d holding the ring finger
+in place RP Prime Q Prime R pushing back
+
+350
+00:07:56,309 --> 00:07:56,319
+in place RP Prime Q Prime R pushing back
+ 
+
+351
+00:07:56,319 --> 00:08:00,520
+in place RP Prime Q Prime R pushing back
+R Prime Q2 RP Prime
+
+352
+00:08:00,520 --> 00:08:00,530
+R Prime Q2 RP Prime
+ 
+
+353
+00:08:00,530 --> 00:08:07,149
+R Prime Q2 RP Prime
+[Applause]
+
+354
+00:08:07,149 --> 00:08:07,159
+
+ 
+
+355
+00:08:07,159 --> 00:08:09,189
+ 
+for the RB burm we have the bar to the
+
+356
+00:08:09,189 --> 00:08:09,199
+for the RB burm we have the bar to the
+ 
+
+357
+00:08:09,199 --> 00:08:11,189
+for the RB burm we have the bar to the
+other side of the headlights for the
+
+358
+00:08:11,189 --> 00:08:11,199
+other side of the headlights for the
+ 
+
+359
+00:08:11,199 --> 00:08:12,790
+other side of the headlights for the
+algorithm I'm going to show you we hold
+
+360
+00:08:12,790 --> 00:08:12,800
+algorithm I'm going to show you we hold
+ 
+
+361
+00:08:12,800 --> 00:08:14,950
+algorithm I'm going to show you we hold
+the headlights facing you and this Edge
+
+362
+00:08:14,950 --> 00:08:14,960
+the headlights facing you and this Edge
+ 
+
+363
+00:08:14,960 --> 00:08:16,510
+the headlights facing you and this Edge
+will stay in place or the headlights
+
+364
+00:08:16,510 --> 00:08:16,520
+will stay in place or the headlights
+ 
+
+365
+00:08:16,520 --> 00:08:19,070
+will stay in place or the headlights
+will do a U Move starting with thumb on
+
+366
+00:08:19,070 --> 00:08:19,080
+will do a U Move starting with thumb on
+ 
+
+367
+00:08:19,080 --> 00:08:27,550
+will do a U Move starting with thumb on
+top RP Prime U2 R U2 R PR F sexy move
+
+368
+00:08:27,550 --> 00:08:27,560
+top RP Prime U2 R U2 R PR F sexy move
+ 
+
+369
+00:08:27,560 --> 00:08:29,629
+top RP Prime U2 R U2 R PR F sexy move
+while regripping
+
+370
+00:08:29,629 --> 00:08:29,639
+while regripping
+ 
+
+371
+00:08:29,639 --> 00:08:33,010
+while regripping
+RP Prime fime
+
+372
+00:08:33,010 --> 00:08:33,020
+
+ 
+
+373
+00:08:33,020 --> 00:08:36,790
+
+[Applause]
+
+374
+00:08:36,790 --> 00:08:36,800
+[Applause]
+ 
+
+375
+00:08:36,800 --> 00:08:38,750
+[Applause]
+R2 now we're going to take a look at
+
+376
+00:08:38,750 --> 00:08:38,760
+R2 now we're going to take a look at
+ 
+
+377
+00:08:38,760 --> 00:08:40,550
+R2 now we're going to take a look at
+diagonal swap plls which means that
+
+378
+00:08:40,550 --> 00:08:40,560
+diagonal swap plls which means that
+ 
+
+379
+00:08:40,560 --> 00:08:42,389
+diagonal swap plls which means that
+there are no headlights in these two
+
+380
+00:08:42,389 --> 00:08:42,399
+there are no headlights in these two
+ 
+
+381
+00:08:42,399 --> 00:08:44,470
+there are no headlights in these two
+corners need to swap now we've already
+
+382
+00:08:44,470 --> 00:08:44,480
+corners need to swap now we've already
+ 
+
+383
+00:08:44,480 --> 00:08:46,190
+corners need to swap now we've already
+seen one of them which was the eerm but
+
+384
+00:08:46,190 --> 00:08:46,200
+seen one of them which was the eerm but
+ 
+
+385
+00:08:46,200 --> 00:08:48,829
+seen one of them which was the eerm but
+now we have four
+
+386
+00:08:48,829 --> 00:08:48,839
+now we have four
+ 
+
+387
+00:08:48,839 --> 00:08:51,710
+now we have four
+more starting off with the Y perm bar
+
+388
+00:08:51,710 --> 00:08:51,720
+more starting off with the Y perm bar
+ 
+
+389
+00:08:51,720 --> 00:08:53,990
+more starting off with the Y perm bar
+here bar here and nothing else on the
+
+390
+00:08:53,990 --> 00:08:54,000
+here bar here and nothing else on the
+ 
+
+391
+00:08:54,000 --> 00:08:55,670
+here bar here and nothing else on the
+other sides now for this algorithm you
+
+392
+00:08:55,670 --> 00:08:55,680
+other sides now for this algorithm you
+ 
+
+393
+00:08:55,680 --> 00:08:57,389
+other sides now for this algorithm you
+could potentially start from Bing grip
+
+394
+00:08:57,389 --> 00:08:57,399
+could potentially start from Bing grip
+ 
+
+395
+00:08:57,399 --> 00:08:58,949
+could potentially start from Bing grip
+but a lot of people prefer to just
+
+396
+00:08:58,949 --> 00:08:58,959
+but a lot of people prefer to just
+ 
+
+397
+00:08:58,959 --> 00:09:00,590
+but a lot of people prefer to just
+regrip grip because you have a stronger
+
+398
+00:09:00,590 --> 00:09:00,600
+regrip grip because you have a stronger
+ 
+
+399
+00:09:00,600 --> 00:09:02,630
+regrip grip because you have a stronger
+grip over the cube right now starting
+
+400
+00:09:02,630 --> 00:09:02,640
+grip over the cube right now starting
+ 
+
+401
+00:09:02,640 --> 00:09:05,829
+grip over the cube right now starting
+with f inserting the bear for this U
+
+402
+00:09:05,829 --> 00:09:05,839
+with f inserting the bear for this U
+ 
+
+403
+00:09:05,839 --> 00:09:08,750
+with f inserting the bear for this U
+Prime use your middle finger right here
+
+404
+00:09:08,750 --> 00:09:08,760
+Prime use your middle finger right here
+ 
+
+405
+00:09:08,760 --> 00:09:12,990
+Prime use your middle finger right here
+reinserting the Paar into this o so sexy
+
+406
+00:09:12,990 --> 00:09:13,000
+reinserting the Paar into this o so sexy
+ 
+
+407
+00:09:13,000 --> 00:09:15,790
+reinserting the Paar into this o so sexy
+regrip Sledge ending with your left
+
+408
+00:09:15,790 --> 00:09:15,800
+regrip Sledge ending with your left
+ 
+
+409
+00:09:15,800 --> 00:09:17,509
+regrip Sledge ending with your left
+index finger is probably best but you
+
+410
+00:09:17,509 --> 00:09:17,519
+index finger is probably best but you
+ 
+
+411
+00:09:17,519 --> 00:09:21,220
+index finger is probably best but you
+can also use your thumb if that feels
+
+412
+00:09:21,220 --> 00:09:21,230
+
+ 
+
+413
+00:09:21,230 --> 00:09:24,520
+
+[Applause]
+
+414
+00:09:24,520 --> 00:09:24,530
+[Applause]
+ 
+
+415
+00:09:24,530 --> 00:09:28,350
+[Applause]
+[Music]
+
+416
+00:09:28,350 --> 00:09:28,360
+[Music]
+ 
+
+417
+00:09:28,360 --> 00:09:30,790
+[Music]
+better now we have the na perm so we
+
+418
+00:09:30,790 --> 00:09:30,800
+better now we have the na perm so we
+ 
+
+419
+00:09:30,800 --> 00:09:32,949
+better now we have the na perm so we
+have bars and an opposite corner on each
+
+420
+00:09:32,949 --> 00:09:32,959
+have bars and an opposite corner on each
+ 
+
+421
+00:09:32,959 --> 00:09:34,710
+have bars and an opposite corner on each
+of the sides the algorithm is the
+
+422
+00:09:34,710 --> 00:09:34,720
+of the sides the algorithm is the
+ 
+
+423
+00:09:34,720 --> 00:09:36,790
+of the sides the algorithm is the
+longest PLL out there but you already
+
+424
+00:09:36,790 --> 00:09:36,800
+longest PLL out there but you already
+ 
+
+425
+00:09:36,800 --> 00:09:39,269
+longest PLL out there but you already
+know it because it has an entire JB perm
+
+426
+00:09:39,269 --> 00:09:39,279
+know it because it has an entire JB perm
+ 
+
+427
+00:09:39,279 --> 00:09:40,910
+know it because it has an entire JB perm
+in there you could start this algorithm
+
+428
+00:09:40,910 --> 00:09:40,920
+in there you could start this algorithm
+ 
+
+429
+00:09:40,920 --> 00:09:43,630
+in there you could start this algorithm
+in pinch grip doing middle for the
+
+430
+00:09:43,630 --> 00:09:43,640
+in pinch grip doing middle for the
+ 
+
+431
+00:09:43,640 --> 00:09:47,389
+in pinch grip doing middle for the
+second U into JB perm alternatively you
+
+432
+00:09:47,389 --> 00:09:47,399
+second U into JB perm alternatively you
+ 
+
+433
+00:09:47,399 --> 00:09:50,790
+second U into JB perm alternatively you
+can push right here and then do the JB
+
+434
+00:09:50,790 --> 00:09:50,800
+can push right here and then do the JB
+ 
+
+435
+00:09:50,800 --> 00:09:53,750
+can push right here and then do the JB
+perm from this grip you just do the JB
+
+436
+00:09:53,750 --> 00:09:53,760
+perm from this grip you just do the JB
+ 
+
+437
+00:09:53,760 --> 00:09:55,550
+perm from this grip you just do the JB
+perm like you would normally do it like
+
+438
+00:09:55,550 --> 00:09:55,560
+perm like you would normally do it like
+ 
+
+439
+00:09:55,560 --> 00:09:57,790
+perm like you would normally do it like
+no difference at all just at this point
+
+440
+00:09:57,790 --> 00:09:57,800
+no difference at all just at this point
+ 
+
+441
+00:09:57,800 --> 00:10:02,370
+no difference at all just at this point
+you do U2 and then inserting the
+
+442
+00:10:02,370 --> 00:10:02,380
+you do U2 and then inserting the
+ 
+
+443
+00:10:02,380 --> 00:10:10,550
+you do U2 and then inserting the
+[Applause]
+
+444
+00:10:10,550 --> 00:10:10,560
+[Applause]
+ 
+
+445
+00:10:10,560 --> 00:10:13,030
+[Applause]
+Paar next up we have the MB perm so the
+
+446
+00:10:13,030 --> 00:10:13,040
+Paar next up we have the MB perm so the
+ 
+
+447
+00:10:13,040 --> 00:10:14,670
+Paar next up we have the MB perm so the
+pattern is exactly the same but this
+
+448
+00:10:14,670 --> 00:10:14,680
+pattern is exactly the same but this
+ 
+
+449
+00:10:14,680 --> 00:10:16,710
+pattern is exactly the same but this
+time the corner is to the right now the
+
+450
+00:10:16,710 --> 00:10:16,720
+time the corner is to the right now the
+ 
+
+451
+00:10:16,720 --> 00:10:18,949
+time the corner is to the right now the
+MB perm is notorious for being the most
+
+452
+00:10:18,949 --> 00:10:18,959
+MB perm is notorious for being the most
+ 
+
+453
+00:10:18,959 --> 00:10:20,550
+MB perm is notorious for being the most
+difficult PLL but I actually ended up
+
+454
+00:10:20,550 --> 00:10:20,560
+difficult PLL but I actually ended up
+ 
+
+455
+00:10:20,560 --> 00:10:22,030
+difficult PLL but I actually ended up
+choosing an algorithm that's pretty
+
+456
+00:10:22,030 --> 00:10:22,040
+choosing an algorithm that's pretty
+ 
+
+457
+00:10:22,040 --> 00:10:23,949
+choosing an algorithm that's pretty
+reliable and easy to finger trick it's
+
+458
+00:10:23,949 --> 00:10:23,959
+reliable and easy to finger trick it's
+ 
+
+459
+00:10:23,959 --> 00:10:26,230
+reliable and easy to finger trick it's
+also the one that yiang Wang uses number
+
+460
+00:10:26,230 --> 00:10:26,240
+also the one that yiang Wang uses number
+ 
+
+461
+00:10:26,240 --> 00:10:28,350
+also the one that yiang Wang uses number
+one of the world so starting from home
+
+462
+00:10:28,350 --> 00:10:28,360
+one of the world so starting from home
+ 
+
+463
+00:10:28,360 --> 00:10:31,030
+one of the world so starting from home
+grip you can either drag the first U or
+
+464
+00:10:31,030 --> 00:10:31,040
+grip you can either drag the first U or
+ 
+
+465
+00:10:31,040 --> 00:10:34,509
+grip you can either drag the first U or
+you can push it with your left hand like
+
+466
+00:10:34,509 --> 00:10:34,519
+you can push it with your left hand like
+ 
+
+467
+00:10:34,519 --> 00:10:37,670
+you can push it with your left hand like
+this
+
+468
+00:10:37,670 --> 00:10:37,680
+
+ 
+
+469
+00:10:37,680 --> 00:10:39,870
+ 
+push and now we're just solving this
+
+470
+00:10:39,870 --> 00:10:39,880
+push and now we're just solving this
+ 
+
+471
+00:10:39,880 --> 00:10:41,590
+push and now we're just solving this
+paare in the
+
+472
+00:10:41,590 --> 00:10:41,600
+paare in the
+ 
+
+473
+00:10:41,600 --> 00:10:44,550
+paare in the
+back regrip during U
+
+474
+00:10:44,550 --> 00:10:44,560
+back regrip during U
+ 
+
+475
+00:10:44,560 --> 00:10:46,950
+back regrip during U
+Prime just like
+
+476
+00:10:46,950 --> 00:10:46,960
+Prime just like
+ 
+
+477
+00:10:46,960 --> 00:10:55,990
+Prime just like
+[Applause]
+
+478
+00:10:55,990 --> 00:10:56,000
+[Applause]
+ 
+
+479
+00:10:56,000 --> 00:10:58,790
+[Applause]
+that next up the vperm it looks like an
+
+480
+00:10:58,790 --> 00:10:58,800
+that next up the vperm it looks like an
+ 
+
+481
+00:10:58,800 --> 00:11:00,710
+that next up the vperm it looks like an
+APM from this side but both of the
+
+482
+00:11:00,710 --> 00:11:00,720
+APM from this side but both of the
+ 
+
+483
+00:11:00,720 --> 00:11:02,870
+APM from this side but both of the
+corners are opposite to the block and
+
+484
+00:11:02,870 --> 00:11:02,880
+corners are opposite to the block and
+ 
+
+485
+00:11:02,880 --> 00:11:04,670
+corners are opposite to the block and
+obviously we don't have any headlights
+
+486
+00:11:04,670 --> 00:11:04,680
+obviously we don't have any headlights
+ 
+
+487
+00:11:04,680 --> 00:11:06,190
+obviously we don't have any headlights
+there's a lot of algorithms for the
+
+488
+00:11:06,190 --> 00:11:06,200
+there's a lot of algorithms for the
+ 
+
+489
+00:11:06,200 --> 00:11:07,750
+there's a lot of algorithms for the
+vperm but I chose the one that is
+
+490
+00:11:07,750 --> 00:11:07,760
+vperm but I chose the one that is
+ 
+
+491
+00:11:07,760 --> 00:11:09,829
+vperm but I chose the one that is
+clearly the favorite of all of the pros
+
+492
+00:11:09,829 --> 00:11:09,839
+clearly the favorite of all of the pros
+ 
+
+493
+00:11:09,839 --> 00:11:13,069
+clearly the favorite of all of the pros
+starting with a
+
+494
+00:11:13,069 --> 00:11:13,079
+
+ 
+
+495
+00:11:13,079 --> 00:11:15,470
+ 
+regrip hold the left index finger in
+
+496
+00:11:15,470 --> 00:11:15,480
+regrip hold the left index finger in
+ 
+
+497
+00:11:15,480 --> 00:11:16,629
+regrip hold the left index finger in
+this
+
+498
+00:11:16,629 --> 00:11:16,639
+this
+ 
+
+499
+00:11:16,639 --> 00:11:20,509
+this
+place right ring finger for the D move
+
+500
+00:11:20,509 --> 00:11:20,519
+place right ring finger for the D move
+ 
+
+501
+00:11:20,519 --> 00:11:23,790
+place right ring finger for the D move
+Lefty ring D while regripping R Prime
+
+502
+00:11:23,790 --> 00:11:23,800
+Lefty ring D while regripping R Prime
+ 
+
+503
+00:11:23,800 --> 00:11:25,430
+Lefty ring D while regripping R Prime
+and now we can push with both of these
+
+504
+00:11:25,430 --> 00:11:25,440
+and now we can push with both of these
+ 
+
+505
+00:11:25,440 --> 00:11:29,470
+and now we can push with both of these
+fingers right here and finish off the
+
+506
+00:11:29,470 --> 00:11:29,480
+fingers right here and finish off the
+ 
+
+507
+00:11:29,480 --> 00:11:32,750
+fingers right here and finish off the
+algorithm like
+
+508
+00:11:32,750 --> 00:11:32,760
+
+ 
+
+509
+00:11:32,760 --> 00:11:37,150
+
+[Applause]
+
+510
+00:11:37,150 --> 00:11:37,160
+[Applause]
+ 
+
+511
+00:11:37,160 --> 00:11:40,310
+[Applause]
+this now we have the notorious Jerm so
+
+512
+00:11:40,310 --> 00:11:40,320
+this now we have the notorious Jerm so
+ 
+
+513
+00:11:40,320 --> 00:11:42,350
+this now we have the notorious Jerm so
+we always have headlights in a bar
+
+514
+00:11:42,350 --> 00:11:42,360
+we always have headlights in a bar
+ 
+
+515
+00:11:42,360 --> 00:11:44,110
+we always have headlights in a bar
+somewhere on the cube not attached to
+
+516
+00:11:44,110 --> 00:11:44,120
+somewhere on the cube not attached to
+ 
+
+517
+00:11:44,120 --> 00:11:45,829
+somewhere on the cube not attached to
+the headlights now all of the algorithms
+
+518
+00:11:45,829 --> 00:11:45,839
+the headlights now all of the algorithms
+ 
+
+519
+00:11:45,839 --> 00:11:47,949
+the headlights now all of the algorithms
+I'm going to show you are rud and the
+
+520
+00:11:47,949 --> 00:11:47,959
+I'm going to show you are rud and the
+ 
+
+521
+00:11:47,959 --> 00:11:50,470
+I'm going to show you are rud and the
+headlights stay in
+
+522
+00:11:50,470 --> 00:11:50,480
+headlights stay in
+ 
+
+523
+00:11:50,480 --> 00:11:52,990
+headlights stay in
+place starting with the gurn we have
+
+524
+00:11:52,990 --> 00:11:53,000
+place starting with the gurn we have
+ 
+
+525
+00:11:53,000 --> 00:11:55,230
+place starting with the gurn we have
+headlights to the left and a bar right
+
+526
+00:11:55,230 --> 00:11:55,240
+headlights to the left and a bar right
+ 
+
+527
+00:11:55,240 --> 00:11:57,350
+headlights to the left and a bar right
+here starting from home grip we can do a
+
+528
+00:11:57,350 --> 00:11:57,360
+here starting from home grip we can do a
+ 
+
+529
+00:11:57,360 --> 00:12:04,910
+here starting from home grip we can do a
+rolling R2 push going
+
+530
+00:12:04,910 --> 00:12:04,920
+
+ 
+
+531
+00:12:04,920 --> 00:12:08,350
+ 
+back rolling R2 once again now
+
+532
+00:12:08,350 --> 00:12:08,360
+back rolling R2 once again now
+ 
+
+533
+00:12:08,360 --> 00:12:11,069
+back rolling R2 once again now
+simultaneous du
+
+534
+00:12:11,069 --> 00:12:11,079
+simultaneous du
+ 
+
+535
+00:12:11,079 --> 00:12:14,610
+simultaneous du
+Prime and a push with the left
+
+536
+00:12:14,610 --> 00:12:14,620
+Prime and a push with the left
+ 
+
+537
+00:12:14,620 --> 00:12:21,189
+Prime and a push with the left
+[Applause]
+
+538
+00:12:21,189 --> 00:12:21,199
+[Applause]
+ 
+
+539
+00:12:21,199 --> 00:12:23,750
+[Applause]
+hand next up we have the GB perm
+
+540
+00:12:23,750 --> 00:12:23,760
+hand next up we have the GB perm
+ 
+
+541
+00:12:23,760 --> 00:12:25,430
+hand next up we have the GB perm
+headlights but this time the block is in
+
+542
+00:12:25,430 --> 00:12:25,440
+headlights but this time the block is in
+ 
+
+543
+00:12:25,440 --> 00:12:27,509
+headlights but this time the block is in
+the back right here you can also notice
+
+544
+00:12:27,509 --> 00:12:27,519
+the back right here you can also notice
+ 
+
+545
+00:12:27,519 --> 00:12:29,430
+the back right here you can also notice
+that we have this H perm pattern right
+
+546
+00:12:29,430 --> 00:12:29,440
+that we have this H perm pattern right
+ 
+
+547
+00:12:29,440 --> 00:12:31,269
+that we have this H perm pattern right
+here except for this corner we're
+
+548
+00:12:31,269 --> 00:12:31,279
+here except for this corner we're
+ 
+
+549
+00:12:31,279 --> 00:12:32,990
+here except for this corner we're
+starting with a d move with the left
+
+550
+00:12:32,990 --> 00:12:33,000
+starting with a d move with the left
+ 
+
+551
+00:12:33,000 --> 00:12:36,350
+starting with a d move with the left
+hand right here holding this finger in
+
+552
+00:12:36,350 --> 00:12:36,360
+hand right here holding this finger in
+ 
+
+553
+00:12:36,360 --> 00:12:39,269
+hand right here holding this finger in
+place push both fingers with the left
+
+554
+00:12:39,269 --> 00:12:39,279
+place push both fingers with the left
+ 
+
+555
+00:12:39,279 --> 00:12:41,750
+place push both fingers with the left
+hand while
+
+556
+00:12:41,750 --> 00:12:41,760
+
+ 
+
+557
+00:12:41,760 --> 00:12:44,750
+
+regripping
+
+558
+00:12:44,750 --> 00:12:44,760
+regripping
+ 
+
+559
+00:12:44,760 --> 00:12:49,300
+regripping
+push roll and going
+
+560
+00:12:49,300 --> 00:12:49,310
+push roll and going
+ 
+
+561
+00:12:49,310 --> 00:12:56,910
+push roll and going
+[Applause]
+
+562
+00:12:56,910 --> 00:12:56,920
+[Applause]
+ 
+
+563
+00:12:56,920 --> 00:12:59,750
+[Applause]
+back for the GC perm we have the bar in
+
+564
+00:12:59,750 --> 00:12:59,760
+back for the GC perm we have the bar in
+ 
+
+565
+00:12:59,760 --> 00:13:02,590
+back for the GC perm we have the bar in
+the back right here starting with a d
+
+566
+00:13:02,590 --> 00:13:02,600
+the back right here starting with a d
+ 
+
+567
+00:13:02,600 --> 00:13:07,230
+the back right here starting with a d
+move while regripping the right hand
+
+568
+00:13:07,230 --> 00:13:07,240
+
+ 
+
+569
+00:13:07,240 --> 00:13:10,990
+ 
+R2 first U with index second U with
+
+570
+00:13:10,990 --> 00:13:11,000
+R2 first U with index second U with
+ 
+
+571
+00:13:11,000 --> 00:13:14,189
+R2 first U with index second U with
+middle finger rolling R2 and now your
+
+572
+00:13:14,189 --> 00:13:14,199
+middle finger rolling R2 and now your
+ 
+
+573
+00:13:14,199 --> 00:13:16,629
+middle finger rolling R2 and now your
+left hand is in a position to push both
+
+574
+00:13:16,629 --> 00:13:16,639
+left hand is in a position to push both
+ 
+
+575
+00:13:16,639 --> 00:13:21,360
+left hand is in a position to push both
+layers and insert the
+
+576
+00:13:21,360 --> 00:13:21,370
+
+ 
+
+577
+00:13:21,370 --> 00:13:27,069
+
+[Applause]
+
+578
+00:13:27,069 --> 00:13:27,079
+[Applause]
+ 
+
+579
+00:13:27,079 --> 00:13:29,470
+[Applause]
+pair and now we have most people's
+
+580
+00:13:29,470 --> 00:13:29,480
+pair and now we have most people's
+ 
+
+581
+00:13:29,480 --> 00:13:32,389
+pair and now we have most people's
+favorite G perm the GD perm headlights
+
+582
+00:13:32,389 --> 00:13:32,399
+favorite G perm the GD perm headlights
+ 
+
+583
+00:13:32,399 --> 00:13:34,470
+favorite G perm the GD perm headlights
+and bar right here you can start from
+
+584
+00:13:34,470 --> 00:13:34,480
+and bar right here you can start from
+ 
+
+585
+00:13:34,480 --> 00:13:36,269
+and bar right here you can start from
+Pinch grip right here but if you have
+
+586
+00:13:36,269 --> 00:13:36,279
+Pinch grip right here but if you have
+ 
+
+587
+00:13:36,279 --> 00:13:39,310
+Pinch grip right here but if you have
+any pre-af I advise you to regrip during
+
+588
+00:13:39,310 --> 00:13:39,320
+any pre-af I advise you to regrip during
+ 
+
+589
+00:13:39,320 --> 00:13:41,389
+any pre-af I advise you to regrip during
+the pre-af and you can start from this
+
+590
+00:13:41,389 --> 00:13:41,399
+the pre-af and you can start from this
+ 
+
+591
+00:13:41,399 --> 00:13:45,310
+the pre-af and you can start from this
+position right here sexy move you prime
+
+592
+00:13:45,310 --> 00:13:45,320
+position right here sexy move you prime
+ 
+
+593
+00:13:45,320 --> 00:13:47,350
+position right here sexy move you prime
+D together holding the ring finger in
+
+594
+00:13:47,350 --> 00:13:47,360
+D together holding the ring finger in
+ 
+
+595
+00:13:47,360 --> 00:13:49,629
+D together holding the ring finger in
+place
+
+596
+00:13:49,629 --> 00:13:49,639
+place
+ 
+
+597
+00:13:49,639 --> 00:13:51,509
+place
+R2
+
+598
+00:13:51,509 --> 00:13:51,519
+R2
+ 
+
+599
+00:13:51,519 --> 00:13:53,910
+R2
+roll and going
+
+600
+00:13:53,910 --> 00:13:53,920
+roll and going
+ 
+
+601
+00:13:53,920 --> 00:13:58,720
+roll and going
+back drag R2 push
+
+602
+00:13:58,720 --> 00:13:58,730
+back drag R2 push
+ 
+
+603
+00:13:58,730 --> 00:14:00,210
+back drag R2 push
+[Music]
+
+604
+00:14:00,210 --> 00:14:00,220
+[Music]
+ 
+
+605
+00:14:00,220 --> 00:14:03,870
+[Music]
+[Applause]
+
+606
+00:14:03,870 --> 00:14:03,880
+
+ 
+
+607
+00:14:03,880 --> 00:14:05,670
+ 
+make sure to use discount code CBE at at
+
+608
+00:14:05,670 --> 00:14:05,680
+make sure to use discount code CBE at at
+ 
+
+609
+00:14:05,680 --> 00:14:08,389
+make sure to use discount code CBE at at
+thecubicle.com for a huge discount
+
+610
+00:14:08,389 --> 00:14:08,399
+thecubicle.com for a huge discount
+ 
+
+611
+00:14:08,399 --> 00:14:09,629
+thecubicle.com for a huge discount
+thanks for using this video to learn
+
+612
+00:14:09,629 --> 00:14:09,639
+thanks for using this video to learn
+ 
+
+613
+00:14:09,639 --> 00:14:11,150
+thanks for using this video to learn
+your plls and I'll see you in the next
+
+614
+00:14:11,150 --> 00:14:11,160
+your plls and I'll see you in the next
+ 
+
+615
+00:14:11,160 --> 00:14:13,520
+your plls and I'll see you in the next
+one ciao guys
+
+616
+00:14:13,520 --> 00:14:13,530
+one ciao guys
+ 
+
+617
+00:14:13,530 --> 00:14:22,539
+one ciao guys
+[Music]
+

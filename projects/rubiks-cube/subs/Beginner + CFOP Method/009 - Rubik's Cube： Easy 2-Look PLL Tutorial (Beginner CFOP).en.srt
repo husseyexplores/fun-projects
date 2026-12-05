@@ -1,0 +1,612 @@
+1
+00:00:00,060 --> 00:00:03,300
+the final step of solving the Rubik's
+
+2
+00:00:01,500 --> 00:00:06,150
+Cube after you've solved this top face
+
+3
+00:00:03,300 --> 00:00:08,639
+is to solve everything else and this has
+
+4
+00:00:06,150 --> 00:00:10,410
+21 algorithms for what can show up which
+
+5
+00:00:08,639 --> 00:00:12,780
+is a lot so instead what you can do is
+
+6
+00:00:10,410 --> 00:00:14,820
+learn what's called to look and so this
+
+7
+00:00:12,780 --> 00:00:17,789
+step is called permutation of the last
+
+8
+00:00:14,820 --> 00:00:19,470
+layer or PLL so to recognize these cases
+
+9
+00:00:17,789 --> 00:00:21,420
+is really straightforward just look at
+
+10
+00:00:19,470 --> 00:00:23,070
+pairs of corner stickers on each side so
+
+11
+00:00:21,420 --> 00:00:24,869
+these two are different now look at
+
+12
+00:00:23,070 --> 00:00:26,609
+these two they're also different these
+
+13
+00:00:24,869 --> 00:00:28,170
+two they're also different these tubes
+
+14
+00:00:26,609 --> 00:00:30,570
+are also different so if they're all
+
+15
+00:00:28,170 --> 00:00:32,369
+different then this is going to be
+
+16
+00:00:30,570 --> 00:00:34,050
+called the diagonal corner swap case
+
+17
+00:00:32,369 --> 00:00:35,910
+because two diagonal corners need to be
+
+18
+00:00:34,050 --> 00:00:37,440
+swapped so this algorithm is kind of
+
+19
+00:00:35,910 --> 00:00:38,879
+long but you can kind of see what's
+
+20
+00:00:37,440 --> 00:00:41,070
+going on so you just turn the front
+
+21
+00:00:38,879 --> 00:00:46,170
+clockwise and then you put this pair
+
+22
+00:00:41,070 --> 00:00:48,750
+into here and then do u prime and take
+
+23
+00:00:46,170 --> 00:00:51,239
+it back out to where it was already then
+
+24
+00:00:48,750 --> 00:00:52,739
+F prime so that actually ends the first
+
+25
+00:00:51,239 --> 00:00:54,539
+part of this algorithm and have broken
+
+26
+00:00:52,739 --> 00:00:56,070
+this algorithm into two parts you'll see
+
+27
+00:00:54,539 --> 00:00:57,420
+why in a second then the last part of
+
+28
+00:00:56,070 --> 00:00:58,739
+this algorithm is again we're focusing
+
+29
+00:00:57,420 --> 00:00:59,730
+on this front right pair here we're
+
+30
+00:00:58,739 --> 00:01:03,539
+going to move it over here
+
+31
+00:00:59,730 --> 00:01:05,159
+and then move it back over here now
+
+32
+00:01:03,539 --> 00:01:06,840
+we're going to put it back in a
+
+33
+00:01:05,159 --> 00:01:09,860
+different way because like this just put
+
+34
+00:01:06,840 --> 00:01:12,540
+it straight down and then like that and
+
+35
+00:01:09,860 --> 00:01:14,490
+then after that now all of the corners
+
+36
+00:01:12,540 --> 00:01:16,110
+are solved now in the next case you
+
+37
+00:01:14,490 --> 00:01:17,729
+could get is if two stickers here are
+
+38
+00:01:16,110 --> 00:01:19,770
+the same but the other sides don't have
+
+39
+00:01:17,729 --> 00:01:22,380
+a pair that are the same so that means
+
+40
+00:01:19,770 --> 00:01:25,049
+these two are solved and put these two
+
+41
+00:01:22,380 --> 00:01:27,570
+unsolved ones on the right side so in
+
+42
+00:01:25,049 --> 00:01:29,040
+other words put these on the left so
+
+43
+00:01:27,570 --> 00:01:30,659
+this is called adjacent corner swap
+
+44
+00:01:29,040 --> 00:01:32,939
+because these two corners next to each
+
+45
+00:01:30,659 --> 00:01:34,140
+other need to swap so this algorithm is
+
+46
+00:01:32,939 --> 00:01:35,250
+almost the same as the other one I
+
+47
+00:01:34,140 --> 00:01:37,200
+taught you just put it in a different
+
+48
+00:01:35,250 --> 00:01:39,840
+order so we start off by taking this
+
+49
+00:01:37,200 --> 00:01:42,890
+pair out into here and then move it back
+
+50
+00:01:39,840 --> 00:01:45,450
+and now reinsert it the other way and
+
+51
+00:01:42,890 --> 00:01:47,369
+instead of doing that last F prime we're
+
+52
+00:01:45,450 --> 00:01:50,040
+going to not do it because the next
+
+53
+00:01:47,369 --> 00:01:52,229
+algorithm also begins with an F so we
+
+54
+00:01:50,040 --> 00:01:55,110
+would just be doing an F prime F alright
+
+55
+00:01:52,229 --> 00:01:56,939
+so then the next part is move this pair
+
+56
+00:01:55,110 --> 00:01:57,990
+into here this should all you should
+
+57
+00:01:56,939 --> 00:02:00,299
+already know this from the last
+
+58
+00:01:57,990 --> 00:02:03,509
+algorithm you prime and then put this
+
+59
+00:02:00,299 --> 00:02:04,890
+one back over here and then F prime to
+
+60
+00:02:03,509 --> 00:02:06,630
+end it and that solves all of the
+
+61
+00:02:04,890 --> 00:02:08,099
+corners once you've solved all the
+
+62
+00:02:06,630 --> 00:02:09,750
+corners it's just the edges left to go
+
+63
+00:02:08,099 --> 00:02:11,700
+so first I'll be talking about what to
+
+64
+00:02:09,750 --> 00:02:13,470
+do if one of the edges is already solved
+
+65
+00:02:11,700 --> 00:02:15,510
+if that's the case hold it in the back
+
+66
+00:02:13,470 --> 00:02:17,310
+now there are two possible cases for
+
+67
+00:02:15,510 --> 00:02:18,300
+what could happen here now how I quickly
+
+68
+00:02:17,310 --> 00:02:21,720
+tell the difference between these is
+
+69
+00:02:18,300 --> 00:02:23,190
+which side of these two sides has the
+
+70
+00:02:21,720 --> 00:02:25,440
+piece that needs to move to the opposite
+
+71
+00:02:23,190 --> 00:02:27,480
+side so this green one needs to move
+
+72
+00:02:25,440 --> 00:02:29,310
+over to here so that's how I recognize
+
+73
+00:02:27,480 --> 00:02:31,830
+this case so this algorithm starts with
+
+74
+00:02:29,310 --> 00:02:33,960
+our u Prime and then the rest of it is a
+
+75
+00:02:31,830 --> 00:02:36,300
+little bit better to memorize visually
+
+76
+00:02:33,960 --> 00:02:37,470
+so now what you do is these two stickers
+
+77
+00:02:36,300 --> 00:02:40,290
+here that are the same you're going to
+
+78
+00:02:37,470 --> 00:02:43,200
+move them up and out so up and out then
+
+79
+00:02:40,290 --> 00:02:44,670
+these two again up and out and then
+
+80
+00:02:43,200 --> 00:02:46,830
+we're going to go up one more time and
+
+81
+00:02:44,670 --> 00:02:48,810
+then put them all back in so put this
+
+82
+00:02:46,830 --> 00:02:51,600
+back in come back down put this back in
+
+83
+00:02:48,810 --> 00:02:53,100
+back down now for the other case where
+
+84
+00:02:51,600 --> 00:02:55,620
+there's one edge already solved again
+
+85
+00:02:53,100 --> 00:02:57,000
+put that on the back and this time this
+
+86
+00:02:55,620 --> 00:02:58,740
+is the other case because we can see
+
+87
+00:02:57,000 --> 00:03:00,540
+that the opposite one is on the left
+
+88
+00:02:58,740 --> 00:03:03,300
+side so this one needs to go to the
+
+89
+00:03:00,540 --> 00:03:04,920
+opposite side and so in this case what
+
+90
+00:03:03,300 --> 00:03:06,540
+you could do is just do the algorithm I
+
+91
+00:03:04,920 --> 00:03:14,760
+taught but from the left side instead
+
+92
+00:03:06,540 --> 00:03:15,930
+which would look like this so if you're
+
+93
+00:03:14,760 --> 00:03:17,400
+lazy and don't want to learn a new
+
+94
+00:03:15,930 --> 00:03:19,170
+algorithm you could just do that instead
+
+95
+00:03:17,400 --> 00:03:20,850
+but it's ultimately faster to do both of
+
+96
+00:03:19,170 --> 00:03:22,080
+them with the same hand so I'm going to
+
+97
+00:03:20,850 --> 00:03:23,640
+show the right-handed version and that
+
+98
+00:03:22,080 --> 00:03:25,770
+goes like this we're gonna start with
+
+99
+00:03:23,640 --> 00:03:26,940
+our two and then again we're looking at
+
+100
+00:03:25,770 --> 00:03:29,520
+these pairs here so we're gonna move
+
+101
+00:03:26,940 --> 00:03:31,560
+this pair out then take this pair out as
+
+102
+00:03:29,520 --> 00:03:33,270
+well and then now we're gonna go our
+
+103
+00:03:31,560 --> 00:03:35,250
+downward so our prime before putting
+
+104
+00:03:33,270 --> 00:03:37,470
+them all back in so our prime put this
+
+105
+00:03:35,250 --> 00:03:39,570
+back in our prime put this back in and
+
+106
+00:03:37,470 --> 00:03:42,810
+then now at the end you just memorize
+
+107
+00:03:39,570 --> 00:03:44,610
+this our prime you our prime now for the
+
+108
+00:03:42,810 --> 00:03:46,709
+cases where no edge is already solved
+
+109
+00:03:44,610 --> 00:03:48,780
+this one is extremely easy if you see
+
+110
+00:03:46,709 --> 00:03:50,760
+that these two need to swap and these
+
+111
+00:03:48,780 --> 00:03:53,700
+two need to swap so how you do it is
+
+112
+00:03:50,760 --> 00:03:57,750
+like this M means middle layer turn so M
+
+113
+00:03:53,700 --> 00:03:58,860
+2 and then u prime or you it doesn't
+
+114
+00:03:57,750 --> 00:04:00,570
+matter you can do them either way for
+
+115
+00:03:58,860 --> 00:04:08,130
+this one but I'm going to do u prime and
+
+116
+00:04:00,570 --> 00:04:09,510
+then M 2 again u 2 m 2 u prime M 2 so
+
+117
+00:04:08,130 --> 00:04:11,010
+that should be extremely straightforward
+
+118
+00:04:09,510 --> 00:04:13,380
+to memorize and if you're wondering how
+
+119
+00:04:11,010 --> 00:04:16,410
+I'm doing em - I'm doing thumb and index
+
+120
+00:04:13,380 --> 00:04:17,790
+here and then my ring finger flicks up
+
+121
+00:04:16,410 --> 00:04:19,530
+from here first and then my middle
+
+122
+00:04:17,790 --> 00:04:22,919
+finger does the same afterwards so
+
+123
+00:04:19,530 --> 00:04:24,630
+that's how I do em - now for the last
+
+124
+00:04:22,919 --> 00:04:26,610
+case again there are no edges already
+
+125
+00:04:24,630 --> 00:04:27,230
+solved but the ones next to each other
+
+126
+00:04:26,610 --> 00:04:29,510
+need to
+
+127
+00:04:27,230 --> 00:04:31,280
+and these two needs to swap so in this
+
+128
+00:04:29,510 --> 00:04:33,230
+case again we're using em moves but it's
+
+129
+00:04:31,280 --> 00:04:36,140
+not m2 s and I'm just gonna say that M
+
+130
+00:04:33,230 --> 00:04:37,580
+Prime goes upwards which is a little bit
+
+131
+00:04:36,140 --> 00:04:40,280
+weird to think about but M prime goes
+
+132
+00:04:37,580 --> 00:04:41,810
+upwards like this so place the ones you
+
+133
+00:04:40,280 --> 00:04:46,370
+need to swap on the front and right and
+
+134
+00:04:41,810 --> 00:04:51,610
+then to M prime u prime m2 u prime and
+
+135
+00:04:46,370 --> 00:04:54,050
+then again m2 u prime M prime u - M -
+
+136
+00:04:51,610 --> 00:04:55,670
+alright so that's it for this - look PLL
+
+137
+00:04:54,050 --> 00:04:57,440
+tutorial if you're wondering where I get
+
+138
+00:04:55,670 --> 00:04:58,940
+cubes then it's from speaker shop and
+
+139
+00:04:57,440 --> 00:05:00,890
+there's a link along with the discount
+
+140
+00:04:58,940 --> 00:05:02,540
+code in the description for what cube
+
+141
+00:05:00,890 --> 00:05:03,950
+I'm using here so remember how I said
+
+142
+00:05:02,540 --> 00:05:06,020
+there are more algorithms if you want to
+
+143
+00:05:03,950 --> 00:05:07,760
+do PLL or a while on just one step
+
+144
+00:05:06,020 --> 00:05:08,990
+instead of in two steps so if you want
+
+145
+00:05:07,760 --> 00:05:11,120
+to learn those ones the links are in the
+
+146
+00:05:08,990 --> 00:05:12,320
+description or on the end screen and if
+
+147
+00:05:11,120 --> 00:05:13,490
+you still use the beginner method to
+
+148
+00:05:12,320 --> 00:05:15,440
+solve the first two layers then I
+
+149
+00:05:13,490 --> 00:05:17,720
+recommend you learn full f2l and I have
+
+150
+00:05:15,440 --> 00:05:19,070
+a pretty simple tutorial here as well so
+
+151
+00:05:17,720 --> 00:05:22,000
+thanks for watching and I'll see you
+
+152
+00:05:19,070 --> 00:05:22,000
+guys in my next videos
+
+153
+00:05:28,060 --> 00:05:30,120
+you
+

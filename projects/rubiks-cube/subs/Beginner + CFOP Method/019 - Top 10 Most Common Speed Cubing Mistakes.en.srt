@@ -1,0 +1,1108 @@
+1
+00:00:00,080 --> 00:00:04,319
+number one solving one cross piece at a
+
+2
+00:00:02,320 --> 00:00:06,480
+time if you solve the cross in a very
+
+3
+00:00:04,319 --> 00:00:08,639
+simple way one piece at a time then this
+
+4
+00:00:06,480 --> 00:00:10,880
+can lead to a lot of moves and a lot of
+
+5
+00:00:08,639 --> 00:00:12,719
+cube rotations as well it sounds like it
+
+6
+00:00:10,880 --> 00:00:14,639
+would be harder to plan and solve
+
+7
+00:00:12,719 --> 00:00:16,080
+multiple pieces at once but once you get
+
+8
+00:00:14,639 --> 00:00:17,760
+better at the advanced techniques
+
+9
+00:00:16,080 --> 00:00:19,920
+required to do this then that will
+
+10
+00:00:17,760 --> 00:00:21,920
+actually save you moves which means less
+
+11
+00:00:19,920 --> 00:00:23,840
+planning in this case using multiple
+
+12
+00:00:21,920 --> 00:00:25,760
+advanced techniques that same cross can
+
+13
+00:00:23,840 --> 00:00:27,840
+be done by aligning blue away to put
+
+14
+00:00:25,760 --> 00:00:30,720
+green in here but before doing that
+
+15
+00:00:27,840 --> 00:00:32,640
+putting orange in the back like this
+
+16
+00:00:30,720 --> 00:00:34,640
+and then by putting in green you will
+
+17
+00:00:32,640 --> 00:00:36,960
+align red here and then you can align
+
+18
+00:00:34,640 --> 00:00:38,559
+the cross for some tips in this video i
+
+19
+00:00:36,960 --> 00:00:40,000
+will have a dedicated video for it as
+
+20
+00:00:38,559 --> 00:00:43,360
+well and you can just click here to go
+
+21
+00:00:40,000 --> 00:00:44,800
+to it number two bad cross finger tricks
+
+22
+00:00:43,360 --> 00:00:46,079
+after you pick the moves you'll do to
+
+23
+00:00:44,800 --> 00:00:47,600
+solve the cross you have to make sure
+
+24
+00:00:46,079 --> 00:00:49,360
+you're facing the right side for the
+
+25
+00:00:47,600 --> 00:00:51,520
+finger tricks to be good there are
+
+26
+00:00:49,360 --> 00:00:53,199
+general rules like for example avoid b
+
+27
+00:00:51,520 --> 00:00:54,960
+moves because they tend to be bad but
+
+28
+00:00:53,199 --> 00:00:56,879
+the rules you actually want to follow
+
+29
+00:00:54,960 --> 00:00:58,719
+are avoid regrips and avoid cube
+
+30
+00:00:56,879 --> 00:01:00,320
+rotations there are no hard rules for
+
+31
+00:00:58,719 --> 00:01:01,760
+how to do this and it's quite advanced
+
+32
+00:01:00,320 --> 00:01:03,520
+so what you generally want to do to
+
+33
+00:01:01,760 --> 00:01:04,799
+accomplish this is imagine what the
+
+34
+00:01:03,520 --> 00:01:07,439
+finger tricks would look like if you
+
+35
+00:01:04,799 --> 00:01:09,520
+faced one side then try another side and
+
+36
+00:01:07,439 --> 00:01:11,040
+another side and so on in this case if
+
+37
+00:01:09,520 --> 00:01:12,880
+you tried to avoid b moves you would
+
+38
+00:01:11,040 --> 00:01:15,360
+face red and a lot of people would do it
+
+39
+00:01:12,880 --> 00:01:15,360
+like this
+
+40
+00:01:17,759 --> 00:01:20,880
+and that has a lot of regrips but
+
+41
+00:01:19,439 --> 00:01:22,720
+instead if you face blue which i've
+
+42
+00:01:20,880 --> 00:01:26,000
+shown or if you face green then you end
+
+43
+00:01:22,720 --> 00:01:28,720
+up with much better finger tricks
+
+44
+00:01:26,000 --> 00:01:30,560
+number three under using inspection time
+
+45
+00:01:28,720 --> 00:01:32,560
+when you go to a competition before you
+
+46
+00:01:30,560 --> 00:01:34,320
+start your solve you get up to 15
+
+47
+00:01:32,560 --> 00:01:36,000
+seconds to look at the cube before you
+
+48
+00:01:34,320 --> 00:01:37,840
+decide to start this is called
+
+49
+00:01:36,000 --> 00:01:39,920
+inspection time and during practice it
+
+50
+00:01:37,840 --> 00:01:41,680
+can be boring to use a lot of it because
+
+51
+00:01:39,920 --> 00:01:43,600
+you don't get to solve as much if you're
+
+52
+00:01:41,680 --> 00:01:45,280
+inspecting a lot some people will
+
+53
+00:01:43,600 --> 00:01:46,880
+regularly only use three seconds of
+
+54
+00:01:45,280 --> 00:01:48,399
+inspection time and depending on what
+
+55
+00:01:46,880 --> 00:01:50,000
+level you are that could mean you're not
+
+56
+00:01:48,399 --> 00:01:52,000
+planning the whole cross or you're not
+
+57
+00:01:50,000 --> 00:01:54,320
+planning the first f2l pair if you're
+
+58
+00:01:52,000 --> 00:01:56,240
+thinking oh i regularly go up to 15
+
+59
+00:01:54,320 --> 00:01:58,159
+seconds well you're still under using
+
+60
+00:01:56,240 --> 00:02:00,000
+inspection time if you're just learning
+
+61
+00:01:58,159 --> 00:02:01,280
+to plan the crosston inspection or let's
+
+62
+00:02:00,000 --> 00:02:03,200
+say you're much more advanced and you're
+
+63
+00:02:01,280 --> 00:02:05,360
+also trying to plan the first f2l pair
+
+64
+00:02:03,200 --> 00:02:06,880
+using just 15 seconds of inspection will
+
+65
+00:02:05,360 --> 00:02:08,560
+not be enough time to accomplish what
+
+66
+00:02:06,880 --> 00:02:10,000
+you want to do if you are currently
+
+67
+00:02:08,560 --> 00:02:12,560
+learning a skill that happens in
+
+68
+00:02:10,000 --> 00:02:14,319
+inspection take as long as you need for
+
+69
+00:02:12,560 --> 00:02:16,319
+example when i was learning how to plan
+
+70
+00:02:14,319 --> 00:02:18,560
+the first pair during inspection i found
+
+71
+00:02:16,319 --> 00:02:21,280
+it very difficult and i regularly took
+
+72
+00:02:18,560 --> 00:02:23,040
+up to a minute and a half for inspection
+
+73
+00:02:21,280 --> 00:02:25,280
+now i can always do it in under 15
+
+74
+00:02:23,040 --> 00:02:27,840
+seconds but it wasn't always that way
+
+75
+00:02:25,280 --> 00:02:30,879
+number four solving the front right f2l
+
+76
+00:02:27,840 --> 00:02:32,800
+slot a common habit i see during f2l is
+
+77
+00:02:30,879 --> 00:02:35,519
+finding a corner keeping it on the front
+
+78
+00:02:32,800 --> 00:02:37,760
+right and then finding the edge
+
+79
+00:02:35,519 --> 00:02:39,519
+using cube rotations to move it exactly
+
+80
+00:02:37,760 --> 00:02:42,000
+above the slide it should go into and
+
+81
+00:02:39,519 --> 00:02:43,680
+then solving it using mainly r and u
+
+82
+00:02:42,000 --> 00:02:45,200
+moves and then doing the same thing with
+
+83
+00:02:43,680 --> 00:02:47,200
+the next piece where you rotate around
+
+84
+00:02:45,200 --> 00:02:48,959
+until you find the one you want instead
+
+85
+00:02:47,200 --> 00:02:50,480
+during f2l you want to be completely
+
+86
+00:02:48,959 --> 00:02:52,400
+neutral to which slot you're solving
+
+87
+00:02:50,480 --> 00:02:54,720
+into whether that's the left side right
+
+88
+00:02:52,400 --> 00:02:56,720
+side or front or back because this is
+
+89
+00:02:54,720 --> 00:02:58,400
+going into a back left slot and doesn't
+
+90
+00:02:56,720 --> 00:02:59,920
+require a rotation in this case then you
+
+91
+00:02:58,400 --> 00:03:01,519
+can just solve it from here so you can
+
+92
+00:02:59,920 --> 00:03:03,200
+pair them up and then solve it into the
+
+93
+00:03:01,519 --> 00:03:04,959
+back left slot
+
+94
+00:03:03,200 --> 00:03:06,239
+doing this cuts down on cube rotations
+
+95
+00:03:04,959 --> 00:03:08,319
+and just makes your recognition of
+
+96
+00:03:06,239 --> 00:03:10,879
+pieces all over the cube much better
+
+97
+00:03:08,319 --> 00:03:12,480
+number five look ahead look ahead is a
+
+98
+00:03:10,879 --> 00:03:13,680
+very important skill in cubing where
+
+99
+00:03:12,480 --> 00:03:15,680
+instead of looking at the pieces you're
+
+100
+00:03:13,680 --> 00:03:18,000
+currently solving you will look at new
+
+101
+00:03:15,680 --> 00:03:19,440
+information and plan how to solve those
+
+102
+00:03:18,000 --> 00:03:20,720
+the thing that makes lookahead hardest
+
+103
+00:03:19,440 --> 00:03:22,400
+in the beginning is cutting out the
+
+104
+00:03:20,720 --> 00:03:23,840
+habit of looking at the pieces you're
+
+105
+00:03:22,400 --> 00:03:25,599
+solving and trying to look at other
+
+106
+00:03:23,840 --> 00:03:27,200
+things it's important to constantly
+
+107
+00:03:25,599 --> 00:03:28,560
+remind yourself not to look at the pair
+
+108
+00:03:27,200 --> 00:03:31,200
+you're currently solving because it's
+
+109
+00:03:28,560 --> 00:03:33,840
+very easy to fall back into that however
+
+110
+00:03:31,200 --> 00:03:35,680
+not everyone should do lookahead as
+
+111
+00:03:33,840 --> 00:03:37,440
+important as lookahead is it's a mistake
+
+112
+00:03:35,680 --> 00:03:39,120
+to try and do it too early for most
+
+113
+00:03:37,440 --> 00:03:41,760
+people i'd say lookahead becomes
+
+114
+00:03:39,120 --> 00:03:43,200
+actually useful around sub 15 to sub 25
+
+115
+00:03:41,760 --> 00:03:44,879
+just depending on what skills you
+
+116
+00:03:43,200 --> 00:03:46,799
+currently have the main skill you want
+
+117
+00:03:44,879 --> 00:03:48,319
+is to be able to solve any f2l pair
+
+118
+00:03:46,799 --> 00:03:50,080
+without looking at it and without
+
+119
+00:03:48,319 --> 00:03:52,159
+thinking about it so if you can glance
+
+120
+00:03:50,080 --> 00:03:54,000
+at an f2l pair and then immediately stop
+
+121
+00:03:52,159 --> 00:03:55,920
+looking and know exactly what moves to
+
+122
+00:03:54,000 --> 00:03:57,680
+do and what finger tricks to use then
+
+123
+00:03:55,920 --> 00:03:59,200
+you're ready for look ahead which means
+
+124
+00:03:57,680 --> 00:04:01,200
+until you're ready for look ahead your
+
+125
+00:03:59,200 --> 00:04:03,280
+solves will just be very choppy and it
+
+126
+00:04:01,200 --> 00:04:05,599
+should look something like this where
+
+127
+00:04:03,280 --> 00:04:07,040
+you just solve very fast and then look
+
+128
+00:04:05,599 --> 00:04:08,879
+at the next thing and then solve it very
+
+129
+00:04:07,040 --> 00:04:10,799
+fast
+
+130
+00:04:08,879 --> 00:04:12,799
+do not aim for a super smooth turning
+
+131
+00:04:10,799 --> 00:04:15,760
+f2l until you're sure you're ready for
+
+132
+00:04:12,799 --> 00:04:18,479
+lookahead
+
+133
+00:04:15,760 --> 00:04:20,479
+number six double recognition as soon as
+
+134
+00:04:18,479 --> 00:04:22,560
+you get to olo once you see the top plus
+
+135
+00:04:20,479 --> 00:04:24,880
+any two sides that is enough information
+
+136
+00:04:22,560 --> 00:04:26,240
+to know exactly what oll this is but if
+
+137
+00:04:24,880 --> 00:04:28,320
+you're looking at this right now and you
+
+138
+00:04:26,240 --> 00:04:30,560
+don't immediately know which oll case it
+
+139
+00:04:28,320 --> 00:04:31,919
+is then you will do double recognition
+
+140
+00:04:30,560 --> 00:04:33,919
+and what that means is you're going to
+
+141
+00:04:31,919 --> 00:04:35,840
+turn to see a different side before you
+
+142
+00:04:33,919 --> 00:04:37,360
+actually know what case this is this
+
+143
+00:04:35,840 --> 00:04:38,880
+wastes a lot more time than you think
+
+144
+00:04:37,360 --> 00:04:40,720
+because you have to add human reaction
+
+145
+00:04:38,880 --> 00:04:42,800
+time with your brain's processing time
+
+146
+00:04:40,720 --> 00:04:44,800
+and that could add anything from half to
+
+147
+00:04:42,800 --> 00:04:46,320
+one second depending on the situation
+
+148
+00:04:44,800 --> 00:04:48,000
+and without being told you're doing this
+
+149
+00:04:46,320 --> 00:04:49,840
+it's sometimes hard to tell that it's
+
+150
+00:04:48,000 --> 00:04:51,680
+even happening so now that you know that
+
+151
+00:04:49,840 --> 00:04:52,880
+make sure you go through similar cases
+
+152
+00:04:51,680 --> 00:04:54,560
+and learn how to recognize the
+
+153
+00:04:52,880 --> 00:04:56,639
+difference between them this doesn't
+
+154
+00:04:54,560 --> 00:04:58,080
+only apply to oll but it is most common
+
+155
+00:04:56,639 --> 00:05:00,240
+there and i have a video all about
+
+156
+00:04:58,080 --> 00:05:02,960
+double recognition and how to address it
+
+157
+00:05:00,240 --> 00:05:04,560
+number seven rotating during pll when
+
+158
+00:05:02,960 --> 00:05:06,240
+you're first learning pll it can really
+
+159
+00:05:04,560 --> 00:05:08,160
+help to align the blocks so you can more
+
+160
+00:05:06,240 --> 00:05:10,160
+easily see what case you have and then
+
+161
+00:05:08,160 --> 00:05:11,440
+just do a cube rotation to solve the
+
+162
+00:05:10,160 --> 00:05:12,880
+case
+
+163
+00:05:11,440 --> 00:05:14,240
+but eventually you'll just want to
+
+164
+00:05:12,880 --> 00:05:15,840
+pretend the first two layers aren't even
+
+165
+00:05:14,240 --> 00:05:17,680
+there and recognize from the patterns
+
+166
+00:05:15,840 --> 00:05:19,120
+you see up here and when you don't have
+
+167
+00:05:17,680 --> 00:05:21,360
+to match up the blocks that allows you
+
+168
+00:05:19,120 --> 00:05:23,039
+to start the pll from anywhere
+
+169
+00:05:21,360 --> 00:05:25,280
+and then you can just align everything
+
+170
+00:05:23,039 --> 00:05:27,360
+afterwards even if the case is already
+
+171
+00:05:25,280 --> 00:05:28,960
+aligned ignore that align it to your
+
+172
+00:05:27,360 --> 00:05:31,039
+hands instead then you can start it
+
+173
+00:05:28,960 --> 00:05:33,759
+without a key rotation and do a u-move
+
+174
+00:05:31,039 --> 00:05:36,080
+afterwards number eight the last turn of
+
+175
+00:05:33,759 --> 00:05:37,440
+the solve usually after you do the pll
+
+176
+00:05:36,080 --> 00:05:40,000
+case there will be one more turn
+
+177
+00:05:37,440 --> 00:05:42,240
+afterwards called the auf or adjust you
+
+178
+00:05:40,000 --> 00:05:43,680
+face once you recognize the pll case
+
+179
+00:05:42,240 --> 00:05:45,039
+don't just go into it without a thought
+
+180
+00:05:43,680 --> 00:05:46,800
+because then you will pause right here
+
+181
+00:05:45,039 --> 00:05:48,240
+before recognizing the final move and
+
+182
+00:05:46,800 --> 00:05:50,560
+that can be up to half a second of
+
+183
+00:05:48,240 --> 00:05:52,720
+hesitation wasted on one move instead as
+
+184
+00:05:50,560 --> 00:05:54,880
+you start the pll for every pll you want
+
+185
+00:05:52,720 --> 00:05:57,199
+to have something to look at to memorize
+
+186
+00:05:54,880 --> 00:05:59,199
+where it goes so for example this block
+
+187
+00:05:57,199 --> 00:06:01,039
+right here or this block right here are
+
+188
+00:05:59,199 --> 00:06:02,800
+both going to stay where they are so
+
+189
+00:06:01,039 --> 00:06:04,319
+afterwards i know i'll have to do a u
+
+190
+00:06:02,800 --> 00:06:06,080
+prime turn to get them to line up with
+
+191
+00:06:04,319 --> 00:06:07,840
+the color over here i'm not going to
+
+192
+00:06:06,080 --> 00:06:09,759
+waste time thinking about that i have
+
+193
+00:06:07,840 --> 00:06:11,199
+the entire duration of the pll to think
+
+194
+00:06:09,759 --> 00:06:12,960
+about what i'm going to do and then i
+
+195
+00:06:11,199 --> 00:06:14,960
+can go into it without a pause some
+
+196
+00:06:12,960 --> 00:06:16,960
+cases are not so straightforward this is
+
+197
+00:06:14,960 --> 00:06:19,039
+an rperm where the blocks actually don't
+
+198
+00:06:16,960 --> 00:06:20,720
+stay in place in this case this block
+
+199
+00:06:19,039 --> 00:06:22,560
+will move here or instead it could be
+
+200
+00:06:20,720 --> 00:06:24,880
+easier to memorize that this color will
+
+201
+00:06:22,560 --> 00:06:26,720
+stay right here so since green belongs
+
+202
+00:06:24,880 --> 00:06:28,880
+at the back we'll have to do a u2 after
+
+203
+00:06:26,720 --> 00:06:30,479
+the algorithm
+
+204
+00:06:28,880 --> 00:06:32,560
+and you do
+
+205
+00:06:30,479 --> 00:06:34,400
+number nine trying to learn the best
+
+206
+00:06:32,560 --> 00:06:36,400
+algorithms right from the start when
+
+207
+00:06:34,400 --> 00:06:37,680
+learning algorithms there isn't just one
+
+208
+00:06:36,400 --> 00:06:39,039
+for each case there are actually
+
+209
+00:06:37,680 --> 00:06:40,800
+different options you can choose
+
+210
+00:06:39,039 --> 00:06:43,120
+depending on which one you like more
+
+211
+00:06:40,800 --> 00:06:44,800
+sometimes one algorithm is just faster
+
+212
+00:06:43,120 --> 00:06:46,560
+than the other one but sometimes the
+
+213
+00:06:44,800 --> 00:06:48,400
+advice given is to go with which one
+
+214
+00:06:46,560 --> 00:06:50,240
+suits you better you should definitely
+
+215
+00:06:48,400 --> 00:06:52,319
+take this advice when choosing between
+
+216
+00:06:50,240 --> 00:06:54,400
+recommended algorithms but don't go out
+
+217
+00:06:52,319 --> 00:06:56,400
+and find other ones that suit you even
+
+218
+00:06:54,400 --> 00:06:58,479
+better until you know what you're doing
+
+219
+00:06:56,400 --> 00:07:00,560
+this is because early on in speedcubing
+
+220
+00:06:58,479 --> 00:07:02,880
+it is a lot harder to actually judge
+
+221
+00:07:00,560 --> 00:07:06,000
+what counts as a good algorithm for
+
+222
+00:07:02,880 --> 00:07:07,840
+example for the jperm this algorithm is
+
+223
+00:07:06,000 --> 00:07:09,599
+actually just better for beginners but
+
+224
+00:07:07,840 --> 00:07:11,919
+you shouldn't learn it because if you
+
+225
+00:07:09,599 --> 00:07:15,039
+put any practice into this one you will
+
+226
+00:07:11,919 --> 00:07:15,039
+just be much better at it
+
+227
+00:07:15,680 --> 00:07:18,960
+so i'd say when you're first learning
+
+228
+00:07:17,280 --> 00:07:20,639
+the algorithms you should just use the
+
+229
+00:07:18,960 --> 00:07:22,479
+algorithms from somebody fast that you
+
+230
+00:07:20,639 --> 00:07:23,919
+trust but later on once you've learned a
+
+231
+00:07:22,479 --> 00:07:25,759
+lot of the important finger tricks and
+
+232
+00:07:23,919 --> 00:07:27,919
+you can start judging for yourself then
+
+233
+00:07:25,759 --> 00:07:30,000
+you can explore with other algorithms
+
+234
+00:07:27,919 --> 00:07:32,400
+number 10 the most important finger
+
+235
+00:07:30,000 --> 00:07:35,120
+tricks a lot of cubers go a long time
+
+236
+00:07:32,400 --> 00:07:37,599
+doing r u r prime like this
+
+237
+00:07:35,120 --> 00:07:39,599
+this is wrong r u r prime should mostly
+
+238
+00:07:37,599 --> 00:07:40,880
+be done like this
+
+239
+00:07:39,599 --> 00:07:42,400
+the difference is you're starting from
+
+240
+00:07:40,880 --> 00:07:44,000
+home grip which has both thumbs on the
+
+241
+00:07:42,400 --> 00:07:45,440
+front and then for the u-turn you're
+
+242
+00:07:44,000 --> 00:07:48,319
+going to do something slightly more
+
+243
+00:07:45,440 --> 00:07:50,160
+awkward but it is going to be faster in
+
+244
+00:07:48,319 --> 00:07:52,080
+the long run this is because you want to
+
+245
+00:07:50,160 --> 00:07:53,520
+be in home grip most often so you want
+
+246
+00:07:52,080 --> 00:07:55,840
+to be able to access all of your
+
+247
+00:07:53,520 --> 00:07:57,599
+algorithms from here sure doing ru r
+
+248
+00:07:55,840 --> 00:07:59,039
+prime like this feels faster at first
+
+249
+00:07:57,599 --> 00:08:00,800
+but you'll have to re-grip into that
+
+250
+00:07:59,039 --> 00:08:03,120
+position and then re-grip out of it
+
+251
+00:08:00,800 --> 00:08:04,879
+afterwards and those make it slower
+
+252
+00:08:03,120 --> 00:08:06,800
+ru-r-prime is one of the most common
+
+253
+00:08:04,879 --> 00:08:08,479
+move sequences so it's very important to
+
+254
+00:08:06,800 --> 00:08:10,080
+get it right here are just some of the
+
+255
+00:08:08,479 --> 00:08:11,919
+algorithms that use this finger trick
+
+256
+00:08:10,080 --> 00:08:14,080
+and it's also going to be used in almost
+
+257
+00:08:11,919 --> 00:08:15,199
+every f2l case that you do and also
+
+258
+00:08:14,080 --> 00:08:16,879
+you'll want to do this with your left
+
+259
+00:08:15,199 --> 00:08:18,479
+hand as well and there is one more way
+
+260
+00:08:16,879 --> 00:08:20,400
+you can do it instead of this you can do
+
+261
+00:08:18,479 --> 00:08:21,919
+this which is a little more nuanced as
+
+262
+00:08:20,400 --> 00:08:23,520
+to when you should be doing which one
+
+263
+00:08:21,919 --> 00:08:25,599
+it's just most important to at least
+
+264
+00:08:23,520 --> 00:08:27,520
+know one way of doing ru r prime from
+
+265
+00:08:25,599 --> 00:08:29,360
+home grip i hope this video gave you
+
+266
+00:08:27,520 --> 00:08:30,720
+something new to work on and let me know
+
+267
+00:08:29,360 --> 00:08:32,560
+in the comments which of these habits
+
+268
+00:08:30,720 --> 00:08:34,159
+you do the most i think leaving a
+
+269
+00:08:32,560 --> 00:08:35,919
+comment will make you more accountable
+
+270
+00:08:34,159 --> 00:08:37,519
+to actually working on the habit that
+
+271
+00:08:35,919 --> 00:08:39,200
+you said you will and just keep you
+
+272
+00:08:37,519 --> 00:08:40,399
+motivated of course it also helps with
+
+273
+00:08:39,200 --> 00:08:42,560
+the youtube algorithm thank you for
+
+274
+00:08:40,399 --> 00:08:44,640
+commenting nobody's perfect and i've
+
+275
+00:08:42,560 --> 00:08:46,959
+definitely had every bad habit in this
+
+276
+00:08:44,640 --> 00:08:50,920
+video at some point thanks for watching
+
+277
+00:08:46,959 --> 00:08:50,920
+and i'll see you all next time
+

@@ -1,0 +1,665 @@
+1
+00:00:00,080 --> 00:00:04,480
+Hey yo guys, today we’re going to take a\h
+look at some must-know extra F2L solutions.
+
+2
+00:00:04,480 --> 00:00:07,120
+We’re either going to solve\h
+bad edges without rotating,\h\h
+
+3
+00:00:07,120 --> 00:00:09,600
+or — for example — take advantage of empty slots.
+
+4
+00:00:09,600 --> 00:00:13,440
+This case right here should\h
+always be solved like this.
+
+5
+00:00:13,440 --> 00:00:14,160
+Yeah boi.
+
+6
+00:00:14,160 --> 00:00:18,480
+Before we start though, quick shoutout to\h
+our mini Pablo right here in the corner,\h\h
+
+7
+00:00:18,480 --> 00:00:21,600
+who’s going to watch us solve F2L like real G's.
+
+8
+00:00:21,600 --> 00:00:25,520
+Now for the first case: I told you\h
+guys to put the corner in the back\h\h
+
+9
+00:00:25,520 --> 00:00:28,480
+and push the edge into this easy insert position.
+
+10
+00:00:28,480 --> 00:00:31,280
+But alternatively, what you can also do\h
+— and this is just something you should\h\h
+
+11
+00:00:31,280 --> 00:00:35,760
+also be aware of — is when you align the\h
+edge, you can also hide that one and put\h\h
+
+12
+00:00:35,760 --> 00:00:38,960
+the corner in the correct position,\h
+which you can then solve like that.
+
+13
+00:00:38,960 --> 00:00:43,760
+However, if the back slot is open, the best\h
+solution is always to just hide the corner,\h\h
+
+14
+00:00:43,760 --> 00:00:48,160
+push the edge into position, and you can\h
+straight up cancel into solving it in the front.
+
+15
+00:00:48,160 --> 00:00:51,360
+So whenever the back slot is open,\h
+this is the fastest solution.
+
+16
+00:00:51,360 --> 00:00:54,480
+Now keep in mind guys — all of the solutions\h
+that I’m going to show you in this video,\h\h
+
+17
+00:00:54,480 --> 00:00:58,160
+you can mirror to the left\h
+side, or even to back inserts.
+
+18
+00:00:58,160 --> 00:01:01,840
+But to see all of those solutions, you\h
+know the drill — there’s a free PDF in\h\h
+
+19
+00:01:01,840 --> 00:01:03,840
+the pinned comment, and everything is in there.
+
+20
+00:01:03,840 --> 00:01:06,080
+So it’s ideal to practice your F2L.
+
+21
+00:01:06,080 --> 00:01:08,960
+Next up we have this case right\h
+here with white facing up.
+
+22
+00:01:08,960 --> 00:01:13,280
+Now normally whenever white is facing\h
+up, you would align the edge, hide it,\h\h
+
+23
+00:01:13,280 --> 00:01:16,000
+and push the corner above\h
+it, which creates a pair.
+
+24
+00:01:16,000 --> 00:01:19,360
+But for this case right here, notice\h
+that if I do an R move right here,\h\h
+
+25
+00:01:19,360 --> 00:01:21,360
+we actually have a three-move insert.
+
+26
+00:01:22,000 --> 00:01:25,840
+So we can just take it out and\h
+then insert it in the front right.
+
+27
+00:01:25,840 --> 00:01:30,000
+And this is just, once again, an extra solution\h
+you should know and use in your solves.
+
+28
+00:01:30,000 --> 00:01:33,200
+Then the case with a solved corner and\h
+a good edge right here — first of all,\h\h
+
+29
+00:01:33,200 --> 00:01:34,880
+an extra option I want to give you guys.
+
+30
+00:01:34,880 --> 00:01:37,920
+Normally, we would do a sledgehammer\h
+right here into this easy insert.
+
+31
+00:01:37,920 --> 00:01:40,720
+However, remember that in the\h
+back I told you to set up into\h\h
+
+32
+00:01:40,720 --> 00:01:43,280
+this case right here, which is a 2-gen solution.
+
+33
+00:01:43,280 --> 00:01:46,480
+We can do the same in the front\h
+actually — just setting up into\h\h
+
+34
+00:01:46,480 --> 00:01:48,480
+this case and then solving it in the front right.
+
+35
+00:01:48,480 --> 00:01:52,800
+So even though this is way longer, you\h
+should be able to do it pretty fast.
+
+36
+00:01:52,800 --> 00:01:57,280
+And also, a perk for the more advanced\h
+cubers out there: it preserves EO.
+
+37
+00:01:57,280 --> 00:01:59,440
+But a more important thing about this case is when\h\h
+
+38
+00:01:59,440 --> 00:02:02,160
+you’re facing a bad edge and\h
+you’re solving in the front.
+
+39
+00:02:02,160 --> 00:02:06,720
+If you put the edge right here and take\h
+out the corner this way, this forms a pair.
+
+40
+00:02:06,720 --> 00:02:10,800
+And you can actually easily insert this\h
+with a hedge insert to the left, like so.
+
+41
+00:02:10,800 --> 00:02:12,560
+And this is a must-know solution.
+
+42
+00:02:12,560 --> 00:02:16,480
+Even when we’re solving in the back and we\h
+have a bad edge, we can also do the same thing.
+
+43
+00:02:16,480 --> 00:02:20,480
+So just taking out the pair like this\h
+— and depending on your solution,\h\h
+
+44
+00:02:20,480 --> 00:02:23,520
+you might rotate, or just\h
+insert it without a rotation.
+
+45
+00:02:23,520 --> 00:02:24,960
+And we can take this even one step further.
+
+46
+00:02:24,960 --> 00:02:27,360
+When we have a good edge and\h
+we’re solving in the back,\h\h
+
+47
+00:02:27,360 --> 00:02:31,280
+instead of doing the long 2-gen solution, what\h
+you can also do is put the edge right here.
+
+48
+00:02:31,280 --> 00:02:34,480
+Doing a wide insert forms a pair right here,\h\h
+
+49
+00:02:34,480 --> 00:02:36,800
+and you can just insert that\h
+in the back straight away.
+
+50
+00:02:36,800 --> 00:02:40,800
+So these are fewer moves, but some people\h
+might struggle with the wide insert.
+
+51
+00:02:40,800 --> 00:02:43,040
+Just have a play with it and\h
+see what works best for you.
+
+52
+00:02:43,040 --> 00:02:46,160
+Then we have this case right here\h
+— so that’s just sexy, insert.
+
+53
+00:02:46,160 --> 00:02:48,400
+But from this angle right\h
+here, instead of rotating,\h\h
+
+54
+00:02:48,400 --> 00:02:52,640
+what you can also do is simply do\h
+a sledgehammer, which forms a pair.
+
+55
+00:02:52,640 --> 00:02:56,720
+And you can just insert that straight away,\h
+which is a useful solution to solve a bad edge.
+
+56
+00:02:56,720 --> 00:02:59,280
+For this case right here, I\h
+showed you that if we put the\h\h
+
+57
+00:02:59,280 --> 00:03:03,360
+corner right here and do an R move,\h
+we have an easy insert right here.
+
+58
+00:03:03,360 --> 00:03:06,960
+However, with the corner in the back — so\h
+really useful to learn in combination with\h\h
+
+59
+00:03:06,960 --> 00:03:10,480
+the other solution — if we hide the\h
+corner, the edge is in the top layer.
+
+60
+00:03:10,480 --> 00:03:15,600
+And we can actually do a U2 and bring the corner\h
+back, which also sets up a three-move insert.
+
+61
+00:03:15,600 --> 00:03:18,320
+Now for this annoying case with a\h
+flipped edge and white facing to\h\h
+
+62
+00:03:18,320 --> 00:03:22,960
+the right — I told you to build a pair\h
+like this, and that is a good solution.
+
+63
+00:03:22,960 --> 00:03:27,200
+But alternatively, and some people might even\h
+find this easier: with the corner in the left\h\h
+
+64
+00:03:27,200 --> 00:03:31,680
+front like this, we can hide it, which puts\h
+blue on top and red on the top right here.
+
+65
+00:03:31,680 --> 00:03:37,280
+So we can just flick it into its correct position\h
+and then solve the three-move insert in the front.
+
+66
+00:03:37,280 --> 00:03:41,040
+So because both solutions have a different\h
+starting point, it might be useful to just\h\h
+
+67
+00:03:41,040 --> 00:03:44,480
+learn both and use them whenever the\h
+corner is in the correct position.
+
+68
+00:03:44,480 --> 00:03:48,240
+Then we have another cool solution where we\h
+can take advantage of an open slot right here.
+
+69
+00:03:48,240 --> 00:03:51,600
+So normally, for this case right\h
+here, I told you to insert the edge\h\h
+
+70
+00:03:51,600 --> 00:03:55,600
+which sets up this case right here\h
+— and it is a really fast solution.
+
+71
+00:03:55,600 --> 00:03:59,600
+However, when we have an open slot,\h
+we can actually just hide the corner,\h\h
+
+72
+00:03:59,600 --> 00:04:05,040
+put the edge across from the corner, and then\h
+cancel into solving that one in the front.
+
+73
+00:04:05,040 --> 00:04:09,280
+Now notice that I showed you this solution in\h
+the back, where we would do the same thing.
+
+74
+00:04:09,280 --> 00:04:13,600
+And if you actually have a pair, you just\h
+cancel into solving that in the front as well.
+
+75
+00:04:13,600 --> 00:04:17,600
+But the reason this doesn’t work in the front when\h
+you have a pair in the back is that when you try\h\h
+
+76
+00:04:17,600 --> 00:04:21,760
+to do this, you actually can do the solution,
+but you have to drag the pair in or push\h\h
+
+77
+00:04:21,760 --> 00:04:25,440
+it in like that — which makes it\h
+slower than the standard solution.
+
+78
+00:04:25,440 --> 00:04:30,000
+Now we have one of the coolest cases where\h
+you can take advantage of open slots.
+
+79
+00:04:30,000 --> 00:04:32,080
+Normally right here, we would do a pretty long\h\h
+
+80
+00:04:32,080 --> 00:04:36,000
+solution where we would insert the\h
+corner into another case like that.
+
+81
+00:04:36,000 --> 00:04:38,080
+However, when we can take\h
+advantage of an open slot,\h\h
+
+82
+00:04:38,080 --> 00:04:44,000
+we can simply align the edge right here, hide\h
+the edge, and drag the corner to this position.
+
+83
+00:04:44,000 --> 00:04:47,040
+When we bring the edge back,\h
+we have an easy insert.
+
+84
+00:04:47,040 --> 00:04:50,240
+So this solution just flows way, way, way better.
+
+85
+00:04:50,240 --> 00:04:53,280
+So whenever you can take advantage\h
+of an open slot, you should do it.
+
+86
+00:04:53,280 --> 00:04:56,960
+And we can even apply the same principle\h
+for when we have a bad edge right here.
+
+87
+00:04:56,960 --> 00:05:01,200
+Because if I just hide the edge and put\h
+the corner into this position right here,\h\h
+
+88
+00:05:01,200 --> 00:05:04,560
+if I bring back the edge, we have\h
+a three-move insert right here.
+
+89
+00:05:04,560 --> 00:05:08,720
+So depending on your solve, once again, you can\h
+either use F moves or rotate for the insert.
+
+90
+00:05:08,720 --> 00:05:12,560
+I also want to show you how we can take advantage\h
+of this technique when we’re solving in the back.
+
+91
+00:05:12,560 --> 00:05:14,800
+So even though we have a good edge right here,\h\h
+
+92
+00:05:14,800 --> 00:05:20,080
+we do not want to mirror the front slot\h
+solution, because this is just an awful pair.
+
+93
+00:05:20,080 --> 00:05:22,240
+What we can do instead is,\h
+from this angle right here,\h\h
+
+94
+00:05:22,240 --> 00:05:26,240
+inserting the edge, which\h
+sets up this case right here.
+
+95
+00:05:26,240 --> 00:05:29,440
+And this is still not ideal,\h
+because it’s a pretty long solution.
+
+96
+00:05:29,440 --> 00:05:37,200
+From this angle, we can do a similar thing by\h
+doing a f' L f, which also sets up an easy insert.
+
+97
+00:05:37,200 --> 00:05:40,000
+And we can just insert that\h
+one straight in the back.
+
+98
+00:05:40,000 --> 00:05:42,880
+But even when we’re solving this in\h
+the back, if there’s an open slot,\h\h
+
+99
+00:05:42,880 --> 00:05:46,080
+it’s always better to just set\h
+up a three-move insert like that.
+
+100
+00:05:46,080 --> 00:05:48,720
+Because even when the front slot\h
+is solved right here, we can,\h\h
+
+101
+00:05:48,720 --> 00:05:51,840
+for example, use the back right\h
+slot to still do the same moves.
+
+102
+00:05:51,840 --> 00:05:54,160
+And this also sets up into a three-move insert.
+
+103
+00:05:54,160 --> 00:05:58,480
+So this is basically just a bad case when\h
+we cannot take advantage of open slots,\h
+
+104
+00:05:58,480 --> 00:06:01,760
+but a pretty good case when we\h
+can take advantage of open slots.
+
+105
+00:06:01,760 --> 00:06:05,440
+Then for this case in the front right,\h
+when we have a bad edge — instead of\h\h
+
+106
+00:06:05,440 --> 00:06:10,000
+rotating and doing this pretty long\h
+solution, what we can do instead,\h\h
+
+107
+00:06:10,000 --> 00:06:14,800
+without rotating, is putting the pair in the back\h
+and inserting the edge into its slot like that.
+
+108
+00:06:14,800 --> 00:06:17,680
+Now even though it is flipped,\h
+white is facing up right now,\h\h
+
+109
+00:06:17,680 --> 00:06:22,480
+and we know how to solve this by doing a\h
+sledgehammer and then inserting the pair.
+
+110
+00:06:22,480 --> 00:06:24,960
+The reason this works so well is\h
+that after inserting the edge,\h\h
+
+111
+00:06:24,960 --> 00:06:28,880
+we can just cancel into the sledge,\h
+which makes it a really fast execution.
+
+112
+00:06:28,880 --> 00:06:32,400
+And I think it is better than\h
+doing something like F inverse F’,\h\h
+
+113
+00:06:33,120 --> 00:06:36,960
+because this messes with EO\h
+and it is also less intuitive.
+
+114
+00:06:36,960 --> 00:06:40,160
+And then for this terrible case right\h
+here — we have a really long solution.
+
+115
+00:06:40,160 --> 00:06:44,880
+So splitting apart the pieces, setting up\h
+a three-mover, and inserting it like that.
+
+116
+00:06:44,880 --> 00:06:49,120
+However, when the back right slot is open,\h
+notice that when we’re taking out the pieces,\h\h
+
+117
+00:06:49,120 --> 00:06:52,880
+we can actually cancel into setting\h
+up into this three-move insert.
+
+118
+00:06:52,880 --> 00:06:56,640
+And because we’re using an empty back right\h
+slot, instead of rotating to this side,\h\h
+
+119
+00:06:56,640 --> 00:06:59,360
+it might be better to rotate to\h
+the other side and just insert it\h\h
+
+120
+00:06:59,360 --> 00:07:03,200
+into the front — which makes it\h
+easier to work on our next pair.
+
+121
+00:07:04,160 --> 00:07:06,960
+And then finally, when we have a\h
+solved corner and a flipped edge,\h\h
+
+122
+00:07:06,960 --> 00:07:10,480
+and the back right slot is open —\h
+what we can do instead of, you know,\h\h
+
+123
+00:07:10,480 --> 00:07:14,160
+solving this in the back like that — is\h
+just doing a sledgehammer right here.
+
+124
+00:07:14,160 --> 00:07:16,960
+This takes out the pair and also orients the edge.
+
+125
+00:07:16,960 --> 00:07:18,240
+Because the back right slot is open,\h\h
+
+126
+00:07:18,240 --> 00:07:21,840
+we can do this easy solution that\h
+I showed before in the video.
+
+127
+00:07:21,840 --> 00:07:24,000
+Some people even like this solution when we cannot\h\h
+
+128
+00:07:24,000 --> 00:07:28,960
+take advantage of an open slot — just doing\h
+a sledge which sets up this case right here.
+
+129
+00:07:28,960 --> 00:07:32,160
+I don’t think it is faster, but just\h
+be aware that the solution exists.
+
+130
+00:07:32,160 --> 00:07:35,920
+Right now you’re so close to\h
+mastering the standard F2L cases.
+
+131
+00:07:35,920 --> 00:07:40,000
+There’s basically one more fundamental technique\h
+that I want to teach you called keyhole,\h
+
+132
+00:07:40,000 --> 00:07:44,000
+where you basically work with pairs\h
+where one of the two pieces is solved,\h
+
+133
+00:07:44,000 --> 00:07:46,160
+and this can save you a ton of moves.
+
+134
+00:07:46,160 --> 00:07:48,320
+You can find that video on screen right now.
+
+135
+00:07:48,320 --> 00:07:53,680
+And once again guys, I used the Moyu Weilong\h
+Ferrocore, and you can get it at thecubicle.com.
+
+136
+00:07:53,680 --> 00:07:57,200
+Use discount code "CUBEHEAD" for a huge discount.
+
+137
+00:07:57,200 --> 00:08:00,320
+Thanks for supporting the channel,\h
+and I will see you in the next one.
+
+138
+00:08:00,320 --> 00:08:00,880
+Ciao!
+

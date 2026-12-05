@@ -1,0 +1,865 @@
+1
+00:00:00,160 --> 00:00:06,400
+Most F2L tutorials or algorithms you’ll find\h
+online focus a lot on solving pairs in the front.
+
+2
+00:00:06,400 --> 00:00:10,640
+And while this is fine for dipping your\h
+toes into F2L, doing this for too long\h\h
+
+3
+00:00:10,640 --> 00:00:15,040
+creates a terrible habit of always having\h
+to rotate to solve pairs on the front.
+
+4
+00:00:15,040 --> 00:00:19,120
+Like bro, what I just did is terrible.
+
+5
+00:00:19,120 --> 00:00:22,400
+But luckily, our savior Mr.\h
+CubeHead will teach you today\h\h
+
+6
+00:00:22,400 --> 00:00:26,880
+how to intuitively solve pairs in the back.
+
+7
+00:00:26,880 --> 00:00:30,320
+Let’s start by talking about when\h
+you should solve pairs in the back.
+
+8
+00:00:30,320 --> 00:00:32,080
+When you have a pair you’re solving— for example,\h\h
+
+9
+00:00:32,080 --> 00:00:36,480
+the blue-red pair with a good edge— and\h
+the slot it belongs to is in the back,\h\h
+
+10
+00:00:36,480 --> 00:00:41,760
+you should always solve this without a\h
+rotation, using only R U moves or L U moves.
+
+11
+00:00:41,760 --> 00:00:46,160
+But when you’re solving a pair with a bad edge,\h
+for example this pair right here, instead of\h\h
+
+12
+00:00:46,160 --> 00:00:51,840
+rotating so the slot is in the front, you can\h
+alternatively rotate so the slot is in the back.
+
+13
+00:00:51,840 --> 00:00:56,800
+This is especially useful for the first two\h
+pairs, because when the back two pairs are solved,\h\h
+
+14
+00:00:56,800 --> 00:01:01,520
+you have an overview of all of the remaining\h
+F2L pieces, making lookahead way easier.
+
+15
+00:01:01,520 --> 00:01:06,400
+Whereas if I had rotated to this side,\h
+lookahead would be way, way, way, way, way,
+
+16
+00:01:06,400 --> 00:01:09,120
+waaaaaay more difficult.
+
+17
+00:01:09,120 --> 00:01:11,600
+The cool thing about intuitive F2L is that when\h\h
+
+18
+00:01:11,600 --> 00:01:15,120
+you truly understand everything you’re\h
+doing and all of your setup moves—\h
+
+19
+00:01:15,120 --> 00:01:20,240
+for example, for this pair right here— I can\h
+turn this into an easy insert by doing that.
+
+20
+00:01:20,240 --> 00:01:24,560
+You can just apply the exact same\h
+logic, but from this angle right here.
+
+21
+00:01:24,560 --> 00:01:29,040
+So, hiding the corner, putting the edge\h
+into position, which sets up a three-mover.
+
+22
+00:01:29,040 --> 00:01:31,760
+Technically, you could just take every F2L pair,\h\h
+
+23
+00:01:31,760 --> 00:01:34,880
+mirror it, and apply the\h
+same solution in the back.
+
+24
+00:01:34,880 --> 00:01:36,960
+And you’d be totally fine with that.
+
+25
+00:01:36,960 --> 00:01:40,240
+But there’s one drawback: finger tricks.
+
+26
+00:01:40,240 --> 00:01:42,000
+When solving front pair slots,\h\h
+
+27
+00:01:42,000 --> 00:01:45,760
+I’ve always emphasized solutions\h
+that start and end in home grip.
+
+28
+00:01:45,760 --> 00:01:50,080
+Meaning, you never want to regrip your hand—\h
+for example, by doing something like this.
+
+29
+00:01:50,080 --> 00:01:52,640
+The reason this works so well\h
+is that when opening a slot,\h\h
+
+30
+00:01:52,640 --> 00:01:55,680
+your opposite hand can still do\h
+all of the normal or push moves,\h
+
+31
+00:01:55,680 --> 00:01:59,280
+while your main hand can do a\h
+pinch move from this position.
+
+32
+00:01:59,280 --> 00:02:02,800
+So there’s no reason to\h
+regrip for front slots ever.
+
+33
+00:02:02,800 --> 00:02:05,760
+But when we’re talking about\h
+back slots, things change.
+
+34
+00:02:05,760 --> 00:02:09,280
+Because my opposite hand can still\h
+do normal moves or push moves,\h
+
+35
+00:02:09,280 --> 00:02:11,840
+but the hand opening the slot becomes limited.
+
+36
+00:02:11,840 --> 00:02:17,280
+There’s only one thing it can do, which\h
+is a drag move— where you drag the upper\h\h
+
+37
+00:02:17,280 --> 00:02:19,360
+layer, mostly using your ring finger.
+
+38
+00:02:19,360 --> 00:02:24,000
+Now drag moves aren’t ideal because they leave\h
+your hand in an awkward position afterwards,\h
+
+39
+00:02:24,000 --> 00:02:26,160
+which is why a lot of people avoid them.
+
+40
+00:02:26,160 --> 00:02:29,600
+Now, because the slot-opening hand\h
+doesn’t have many clean options,\h
+
+41
+00:02:29,600 --> 00:02:33,200
+some people choose to regrip\h
+thumb-on-top for certain cases.
+
+42
+00:02:33,200 --> 00:02:36,640
+This makes it easier to do regular\h
+turns after opening the slot.
+
+43
+00:02:36,640 --> 00:02:39,360
+And for some cases, this is totally fine.
+
+44
+00:02:39,360 --> 00:02:43,920
+I’ll be marking those with an asterisk, so\h
+you know where it might be helpful to regrip.
+
+45
+00:02:43,920 --> 00:02:47,600
+I say might, because you\h
+never truly need to regrip.
+
+46
+00:02:47,600 --> 00:02:50,960
+This is something I learned from Yiheng\h
+Wang, the best cuber in the world,\h
+
+47
+00:02:50,960 --> 00:02:53,680
+who almost never regrips during F2L.
+
+48
+00:02:53,680 --> 00:02:57,040
+But let’s be real— we’re not Yiheng yet.
+
+49
+00:02:57,040 --> 00:02:59,760
+So when solving in the back, you\h
+basically have three options.
+
+50
+00:02:59,760 --> 00:03:03,840
+Now, option one— which is the ideal— is\h
+that the same solution you would use in\h\h
+
+51
+00:03:03,840 --> 00:03:09,200
+the front also works well in the back,
+and it flows really well from home grip.
+
+52
+00:03:09,200 --> 00:03:13,840
+The second option is that we tweak the solution\h
+to improve the finger trickability from home grip.
+
+53
+00:03:13,840 --> 00:03:18,560
+Now sometimes this means a tiny change,\h
+like inserting a pair with a U2 flick.
+
+54
+00:03:18,560 --> 00:03:23,200
+But for other cases, we’ll completely\h
+change the way we solve a pair.
+
+55
+00:03:23,200 --> 00:03:28,160
+And then the last resort is regripping\h
+to make the finger tricks easier.
+
+56
+00:03:28,160 --> 00:03:30,000
+And as I said, this is always optional.
+
+57
+00:03:30,000 --> 00:03:34,480
+But the alternative is that you’ll be\h
+doing more push moves or drag moves.
+
+58
+00:03:34,480 --> 00:03:36,880
+So you have to decide for\h
+yourself if it’s worth it or not.
+
+59
+00:03:36,880 --> 00:03:41,440
+So now, for the rest of the video, I will show\h
+you how to apply those rules to specific cases.
+
+60
+00:03:41,440 --> 00:03:46,160
+And if you want to have a complete overview of all\h
+of the F2L pairs and their back slot solutions,\h
+
+61
+00:03:46,160 --> 00:03:50,400
+you can find that in the free F2L PDF\h
+which I linked in the pinned comment.
+
+62
+00:03:50,400 --> 00:03:54,720
+Now let’s start with the foundation of\h
+our back slot solving— the easy inserts.
+
+63
+00:03:54,720 --> 00:03:57,200
+When we’re solving this pair in the back right,\h\h
+
+64
+00:03:57,200 --> 00:03:59,840
+normally from this position right\h
+here, we would open the slot.
+
+65
+00:03:59,840 --> 00:04:01,760
+And we have two options, as I said.
+
+66
+00:04:01,760 --> 00:04:06,720
+Either push it in like that, or drag\h
+it in with the right hand like so.
+
+67
+00:04:06,720 --> 00:04:08,400
+I advise you guys to learn both,\h\h
+
+68
+00:04:08,400 --> 00:04:12,960
+because even a drag move can become\h
+almost instant if you practice it.
+
+69
+00:04:12,960 --> 00:04:17,280
+However, we can insert a back pair without any\h
+special moves from this position right here.
+
+70
+00:04:17,280 --> 00:04:21,920
+So if we just open the back slot, we can\h
+insert a pair with a U2 flick like that,\h\h
+
+71
+00:04:21,920 --> 00:04:23,680
+and then close the slot again.
+
+72
+00:04:23,680 --> 00:04:27,520
+Aside from that, there’s one more insertion I\h
+want to show you from this angle right here.
+
+73
+00:04:27,520 --> 00:04:31,520
+So normally, we would turn this into a good\h
+edge and then just insert it to the left.
+
+74
+00:04:31,520 --> 00:04:36,400
+But we can do the same moves from this angle right\h
+here, which can be useful for your last pair,\h
+
+75
+00:04:36,400 --> 00:04:38,720
+because you don’t want to do\h
+it in the middle of your solve.
+
+76
+00:04:38,720 --> 00:04:41,360
+Or as we’ll see, we’re also\h
+going to use it as setup moves.
+
+77
+00:04:41,360 --> 00:04:45,280
+So starting with a wide F-prime to put\h
+the pair in this position right here,\h\h
+
+78
+00:04:45,280 --> 00:04:46,720
+flicking the pair in its place.
+
+79
+00:04:46,720 --> 00:04:52,000
+And while doing the wide F move, just make sure\h
+you regrip your left hand so you end in home grip.
+
+80
+00:04:52,000 --> 00:04:55,840
+And I advise you guys to just practice\h
+this a bit until it feels natural.
+
+81
+00:04:55,840 --> 00:04:58,160
+So all of the same inserts,\h
+but now on the left side.
+
+82
+00:04:58,160 --> 00:05:01,760
+So either push it in, or drag it in.
+
+83
+00:05:01,760 --> 00:05:06,640
+But the best insert with the pair right\h
+here— just double-flicking it like so.
+
+84
+00:05:06,640 --> 00:05:10,960
+And then from this angle right here— just like so.
+
+85
+00:05:10,960 --> 00:05:13,840
+And then the normal insert\h
+is really straightforward.
+
+86
+00:05:13,840 --> 00:05:15,920
+However, I want to show you the\h
+trick from this angle as well.
+
+87
+00:05:15,920 --> 00:05:19,040
+So once again, we want to do these smooth\h
+inserts from this angle right here.
+
+88
+00:05:19,040 --> 00:05:23,280
+And notice that if I do a f,\h
+L', f, I form a pair right here.
+
+89
+00:05:23,280 --> 00:05:24,960
+So I bring the edge to the corner.
+
+90
+00:05:29,040 --> 00:05:32,560
+And notice that I regrip my\h
+hands during the wide f move.
+
+91
+00:05:32,560 --> 00:05:37,120
+I notice that some people prefer to regrip\h
+in the beginning, and I would say it is okay.
+
+92
+00:05:37,120 --> 00:05:41,360
+Although I would really advise you guys\h
+to just learn how to do it from home grip.
+
+93
+00:05:41,360 --> 00:05:47,760
+And then the same on the left side.
+
+94
+00:05:47,760 --> 00:05:52,160
+And we can already apply some of these easy\h
+insert basics to the next case I’m covering,\h\h
+
+95
+00:05:52,160 --> 00:05:53,920
+which is this disconnected pair.
+
+96
+00:05:53,920 --> 00:05:56,480
+So we can hide the corner and\h
+bring the edge next to it.
+
+97
+00:05:56,480 --> 00:06:00,640
+And now that we have a pair, normally we do\h
+a U2 and then just insert it in the back.
+
+98
+00:06:00,640 --> 00:06:04,880
+But from this angle right here, it’s\h
+actually better to do a U move, R-prime,\h\h
+
+99
+00:06:04,880 --> 00:06:07,840
+and insert the pair with a U2 flick like that.
+
+100
+00:06:07,840 --> 00:06:11,280
+This way, we don’t add any moves,\h
+but the execution becomes better.
+
+101
+00:06:11,280 --> 00:06:13,200
+And this right here is a really interesting case.
+
+102
+00:06:13,200 --> 00:06:16,160
+Because when white is facing\h
+up, we align the edge.
+
+103
+00:06:16,160 --> 00:06:20,080
+And to stay in home grip, we can just\h
+hide it, bring the corner over it,\h\h
+
+104
+00:06:20,080 --> 00:06:22,160
+which leaves us with this pair right here.
+
+105
+00:06:22,160 --> 00:06:24,960
+Now, one way to stay in home grip is actually\h\h
+
+106
+00:06:24,960 --> 00:06:28,720
+pushing right here and pushing\h
+again for the insert like that.
+
+107
+00:06:28,720 --> 00:06:32,240
+However, we can also easily stay\h
+in home grip by adding some moves.
+
+108
+00:06:32,240 --> 00:06:35,600
+That is by doing a U2 and inserting it with a U2.
+
+109
+00:06:35,600 --> 00:06:38,640
+Now, for some people, this might be\h
+worth it, so just have a play with it.
+
+110
+00:06:38,640 --> 00:06:42,320
+Or alternatively, for this one I think\h
+it is okay to start thumb-on-top,\h\h
+
+111
+00:06:42,320 --> 00:06:44,880
+and the insert should be pretty straightforward.
+
+112
+00:06:44,880 --> 00:06:46,880
+Let’s cover some corner-in-slot cases.
+
+113
+00:06:46,880 --> 00:06:50,640
+So when we’re solving this pair in the\h
+back right, we have a good edge right here.
+
+114
+00:06:50,640 --> 00:06:55,040
+Now, the R U solution for this one is actually\h
+pretty intuitive, although pretty lengthy.
+
+115
+00:06:55,040 --> 00:07:00,480
+So what we want to do is basically take out\h
+the corner, which creates this pair right here.
+
+116
+00:07:00,480 --> 00:07:03,840
+But for finger tricking this one, I think\h
+it is fine to start with thumb-on-top,\h
+
+117
+00:07:03,840 --> 00:07:06,000
+because we’re going to do this right here— pushing\h\h
+
+118
+00:07:06,000 --> 00:07:13,120
+the pair to this position— and then we\h
+can solve this in the back right like so.
+
+119
+00:07:13,120 --> 00:07:18,320
+But even something like this\h
+can be executed regripless.
+
+120
+00:07:18,320 --> 00:07:21,120
+Then for the next case, white\h
+facing to that side right there.
+
+121
+00:07:21,120 --> 00:07:22,640
+Notice that we can form a pair.
+
+122
+00:07:22,640 --> 00:07:24,960
+So the intuitive solution is actually to hide the\h\h
+
+123
+00:07:24,960 --> 00:07:29,200
+edge and push the corner above\h
+the edge, which forms a pair.
+
+124
+00:07:29,200 --> 00:07:31,520
+And now we’re kind of overworking the left hand\h\h
+
+125
+00:07:31,520 --> 00:07:35,120
+by doing the same moves to\h
+insert the pair right there.
+
+126
+00:07:35,120 --> 00:07:37,040
+Even though this is a lot of overworking,\h\h
+
+127
+00:07:37,040 --> 00:07:41,600
+Yiheng did these finger tricks during his world\h
+record solve, so it’s definitely a good solution.
+
+128
+00:07:41,600 --> 00:07:46,560
+Although for this one, execution becomes\h
+way easier if you start with thumb-on-top\h\h
+
+129
+00:07:48,000 --> 00:07:49,280
+and do this instead.
+
+130
+00:07:49,280 --> 00:07:51,920
+Now notice that for this case right\h
+here, when we’re solving in the front,\h
+
+131
+00:07:51,920 --> 00:07:56,400
+we would do three inverse sexy\h
+moves to improve the finger tricks.
+
+132
+00:07:56,400 --> 00:07:59,600
+However, when we’re solving this pair\h
+in the back, we do not want to do that,\h
+
+133
+00:07:59,600 --> 00:08:01,920
+because we’ll have to do a lot of awkward moves.
+
+134
+00:08:01,920 --> 00:08:08,560
+So instead, with the corner above its slot, we\h
+can just do three normal sexy moves in the back,\h
+
+135
+00:08:08,560 --> 00:08:12,080
+which solves our pair and makes\h
+it easy to stay in home grip.
+
+136
+00:08:12,080 --> 00:08:16,720
+Then for the flipped pair right here, what we\h
+want to do is drag out the pair right here.
+
+137
+00:08:16,720 --> 00:08:20,000
+So we can alternate hands and do a U' right here.
+
+138
+00:08:20,000 --> 00:08:23,600
+And depending on the solution, you might\h
+either want to rotate to either side,\h\h
+
+139
+00:08:23,600 --> 00:08:27,440
+or do the rotational solution like that.
+
+140
+00:08:27,440 --> 00:08:30,240
+Now for this flipped edge case\h
+with white facing to the right,\h\h
+
+141
+00:08:30,240 --> 00:08:34,640
+notice that for our front solution,\h
+we would set up a pair like this.
+
+142
+00:08:34,640 --> 00:08:37,440
+However, when we get it from this\h
+angle, it actually becomes easier.
+
+143
+00:08:37,440 --> 00:08:40,960
+Because notice that if I just do an\h
+R', we have this three-move insert.
+
+144
+00:08:40,960 --> 00:08:43,680
+So we can just use R moves to set up a pair.
+
+145
+00:08:43,680 --> 00:08:45,600
+Now for this pair, depending on your solve,\h\h
+
+146
+00:08:45,600 --> 00:08:49,600
+you might want to rotate or do\h
+a rotational solution like so.
+
+147
+00:08:49,600 --> 00:08:53,920
+When white is facing to the left,\h
+however, we would set up a pair like this.
+
+148
+00:08:53,920 --> 00:08:56,880
+And we can still do that from this\h
+angle right here using wide moves.
+
+149
+00:08:56,880 --> 00:09:02,640
+Because if I do f, f', notice\h
+that we have a pair right here,\h\h
+
+150
+00:09:02,640 --> 00:09:05,520
+which we can just drag in in the back like so.
+
+151
+00:09:05,520 --> 00:09:11,840
+Then for this pair right here, normally we would\h
+insert the edge, which sets up into this F2L case.
+
+152
+00:09:11,840 --> 00:09:15,840
+However, when we do this from the\h
+back, these moves don’t flow that well.
+
+153
+00:09:15,840 --> 00:09:19,600
+So what we can do instead is notice\h
+that we have different colors on top.
+
+154
+00:09:19,600 --> 00:09:23,520
+So if I hide the corner and put the\h
+edge in this position right here,\h
+
+155
+00:09:23,520 --> 00:09:26,880
+we can cancel into solving this\h
+pair into the back and then\h\h
+
+156
+00:09:26,880 --> 00:09:30,560
+cancel into reinserting the front pair like so.
+
+157
+00:09:30,560 --> 00:09:32,160
+Moving on to this case right here.
+
+158
+00:09:32,160 --> 00:09:36,880
+So for the front solution, we would put the\h
+pair right here and then set up into this case.
+
+159
+00:09:36,880 --> 00:09:40,640
+But once again, this case in the\h
+back isn’t ideal without regrips.
+
+160
+00:09:40,640 --> 00:09:46,000
+So alternatively, with the pair above its\h
+slot, we can just insert the corner like this.
+
+161
+00:09:46,000 --> 00:09:51,200
+And that sets up into this case, which can\h
+be done in the back without any regrips.
+
+162
+00:09:51,200 --> 00:09:55,360
+And now let’s talk about some cases where both\h
+of the pieces are stuck in their own slot.
+
+163
+00:09:55,360 --> 00:09:56,800
+When you have a good edge in the front,\h\h
+
+164
+00:09:56,800 --> 00:10:00,320
+I always told you to break apart the\h
+pieces and then deal with the case.
+
+165
+00:10:00,320 --> 00:10:04,240
+However, when we’re solving in the back,\h
+it actually flows better to take out the\h\h
+
+166
+00:10:04,240 --> 00:10:09,280
+pieces as a pair, and then deal\h
+with the case you’re left with.
+
+167
+00:10:09,280 --> 00:10:12,480
+And the reason this is better is that\h
+if you want to break apart the pieces,\h
+
+168
+00:10:12,480 --> 00:10:19,200
+we would have to start with a drag or a push\h
+move, which we can avoid by simply doing this.
+
+169
+00:10:19,200 --> 00:10:22,880
+Then for the remaining cases, where we\h
+have a flipped edge in its own slot.
+
+170
+00:10:22,880 --> 00:10:26,560
+Now these are really bad cases,\h
+especially when you have them in the back.
+
+171
+00:10:26,560 --> 00:10:29,840
+However, if we take apart the\h
+pieces by doing a wide insert\h\h
+
+172
+00:10:29,840 --> 00:10:35,120
+like this, not only does it split the pieces,
+but it also turns this bad edge into a good edge.
+
+173
+00:10:35,120 --> 00:10:39,680
+So now we can simply solve that\h
+case in the back without a rotation.
+
+174
+00:10:39,680 --> 00:10:47,760
+And this is also true, for example, for this\h
+case right here— where we turn it into this case.
+
+175
+00:10:47,760 --> 00:10:51,200
+Now I have one more video for\h
+you about the standard cases,\h\h
+
+176
+00:10:51,200 --> 00:10:55,600
+and those are extra solutions which, for\h
+example, take advantagea of open slots.
+
+177
+00:10:55,600 --> 00:10:58,800
+For example, this case right here—\h
+you can simply solve like that.
+
+178
+00:10:58,800 --> 00:11:03,440
+So to see that video and more, check out the\h
+Intuitive F2L playlist on screen right now.
+
+179
+00:11:03,440 --> 00:11:05,200
+And hey, if you want to support the channel,\h\h
+
+180
+00:11:05,200 --> 00:11:08,640
+you can use discount code\h
+“CUBEHEAD” at thecubicle.com.
+
+181
+00:11:08,640 --> 00:11:13,920
+Or you know, check out the CFOP Pack, where I go\h
+even deeper into every step of the CFOP method.
+
+182
+00:11:13,920 --> 00:11:16,400
+Thanks for watching, and\h
+I’ll see you in the next one.
+
+183
+00:11:16,400 --> 00:11:19,360
+Ciao guys!
+

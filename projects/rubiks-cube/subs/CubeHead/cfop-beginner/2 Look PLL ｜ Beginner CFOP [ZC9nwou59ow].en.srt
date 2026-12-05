@@ -1,0 +1,517 @@
+1
+00:00:00,040 --> 00:00:04,840
+PLL is the last step of the CFOP method and\h
+stands for "permutation of the last layer"
+
+2
+00:00:04,840 --> 00:00:09,040
+the goal of PLL is to finish the cube\h
+by moving the pieces around after OLL
+
+3
+00:00:09,040 --> 00:00:10,800
+to do this, you recognize patterns on the\h\h
+
+4
+00:00:10,800 --> 00:00:15,120
+side of the last layer and do an\h
+algorithm that solves that case
+
+5
+00:00:15,120 --> 00:00:18,840
+PLL algorithms are generally\h
+longer than OLL algorithms
+
+6
+00:00:18,840 --> 00:00:21,480
+so even though there are only 21 cases in total
+
+7
+00:00:21,480 --> 00:00:23,800
+it will take a lot of time to learn all of them
+
+8
+00:00:23,800 --> 00:00:25,960
+so instead I'm going to teach you six algorithms\h\h
+
+9
+00:00:25,960 --> 00:00:30,040
+so you can always do PLL in just\h
+two or sometimes even one step
+
+10
+00:00:30,040 --> 00:00:32,640
+the first goal is to solve the corners of the cube
+
+11
+00:00:32,640 --> 00:00:37,640
+to do this you look for headlights in the top\h
+layer, meaning two corners with the same color
+
+12
+00:00:37,640 --> 00:00:38,480
+like these two
+
+13
+00:00:38,480 --> 00:00:42,560
+but be careful for example these are headlights\h
+as well even though it doesn't look like that
+
+14
+00:00:42,560 --> 00:00:44,560
+but these two corners are solved now
+
+15
+00:00:44,560 --> 00:00:46,360
+if you have headlights on each side of the cube,\h\h
+
+16
+00:00:46,360 --> 00:00:48,880
+you can just go straight to the next\h
+algorithms I'm going to show you
+
+17
+00:00:48,880 --> 00:00:51,320
+but otherwise there are two cases\h
+for which we're going to learn an\h\h
+
+18
+00:00:51,320 --> 00:00:53,560
+algorithm that will solve all of the corners
+
+19
+00:00:53,560 --> 00:00:57,040
+now the first case is when you have\h
+no headlights on all of the sides
+
+20
+00:00:57,040 --> 00:01:01,600
+in other words (this is not important to\h
+know) but you need to swap diagonal Corners
+
+21
+00:01:01,600 --> 00:01:05,800
+to solve this case we're going to do this\h
+algorithm which is also called a Y-perm
+
+22
+00:01:05,800 --> 00:01:07,400
+now don't let the algorithm intimidate you,\h\h
+
+23
+00:01:07,400 --> 00:01:10,480
+I'm going to show you some tricks\h
+to easily memorize the entire thing
+
+24
+00:01:10,480 --> 00:01:14,120
+and good news is once you know this one you\h
+pretty much know the next algorithm as well
+
+25
+00:01:14,120 --> 00:01:16,120
+for the first part of the algorithm we're going to\h\h
+
+26
+00:01:16,120 --> 00:01:19,640
+start with an F and we're going to\h
+keep track of this pair right here
+
+27
+00:01:19,640 --> 00:01:24,040
+so F, inserting this pair right here
+
+28
+00:01:24,040 --> 00:01:24,920
+doing a U'
+
+29
+00:01:26,000 --> 00:01:27,760
+taking the pair back out
+
+30
+00:01:27,760 --> 00:01:30,240
+realigning the cross and doing an F'
+
+31
+00:01:30,880 --> 00:01:32,520
+this is the first step of the algorithm
+
+32
+00:01:32,520 --> 00:01:34,720
+and the next part is really easy because we start\h\h
+
+33
+00:01:34,720 --> 00:01:38,400
+with a sexy move or taking this\h
+pair out and putting it back here
+
+34
+00:01:38,400 --> 00:01:41,720
+and then resolving this pair in a\h
+different way which goes like this
+
+35
+00:01:41,720 --> 00:01:46,400
+bringing it in its correct spot doing F R F'
+
+36
+00:01:46,400 --> 00:01:49,560
+which solves the pair again but\h
+also the corners in the top layer
+
+37
+00:01:49,560 --> 00:01:51,960
+now the next case is when you have headlights
+
+38
+00:01:51,960 --> 00:01:54,840
+and this time you hold the headlights\h
+on the left side of the cube
+
+39
+00:01:54,840 --> 00:01:59,080
+the algorithm we're going to do is called a\h
+T-perm and swaps these two corners right here
+
+40
+00:01:59,080 --> 00:02:02,720
+for the T-perm we're going to swap\h
+the two parts of the Y-Perm around
+
+41
+00:02:02,720 --> 00:02:07,280
+and because we're doing this F' F cancels\h
+each other out so we can get rid of those two
+
+42
+00:02:07,280 --> 00:02:09,560
+and R R becomes R2
+
+43
+00:02:09,560 --> 00:02:11,440
+so the final algorithm looks like this
+
+44
+00:02:11,440 --> 00:02:14,240
+so this time we're starting with a sexy move
+
+45
+00:02:14,240 --> 00:02:15,640
+R' F
+
+46
+00:02:15,640 --> 00:02:19,640
+and right now we go straight to the next\h
+part of the algorithm which is doing an R2
+
+47
+00:02:19,640 --> 00:02:21,720
+this time inserting the pair
+
+48
+00:02:21,720 --> 00:02:22,800
+realigning it
+
+49
+00:02:22,800 --> 00:02:23,160
+U'
+
+50
+00:02:23,920 --> 00:02:25,600
+taking the pair back out
+
+51
+00:02:25,600 --> 00:02:28,200
+and realigning the cross like that
+
+52
+00:02:28,200 --> 00:02:29,640
+this solves the corners of the cube
+
+53
+00:02:29,640 --> 00:02:31,680
+so once we have the corner solved of the cube
+
+54
+00:02:31,680 --> 00:02:34,480
+all we need to do is solve the\h
+edges and the cube is solved
+
+55
+00:02:34,480 --> 00:02:37,400
+now there are four cases you can get\h
+in total but I'm going to start with\h\h
+
+56
+00:02:37,400 --> 00:02:40,440
+the cases that have a full bar like right here
+
+57
+00:02:40,440 --> 00:02:42,480
+these cases are called U-perms
+
+58
+00:02:42,480 --> 00:02:46,120
+one tip you don't need to align the\h
+top layer to the rest of the cube
+
+59
+00:02:46,120 --> 00:02:50,240
+some people like to do that to easily visualize\h
+the case but you don't need to do that
+
+60
+00:02:50,240 --> 00:02:51,880
+so you can do it from here as well
+
+61
+00:02:51,880 --> 00:02:54,800
+the first case we're going to\h
+take a look at is the Ua-Perm
+
+62
+00:02:54,800 --> 00:02:59,560
+while facing the bar you'll notice that the\h
+edge on the left is opposite from its Corners
+
+63
+00:02:59,560 --> 00:03:02,240
+in other words: this Edge needs to go right there
+
+64
+00:03:02,240 --> 00:03:06,280
+or you can also recognize it on the right because\h
+this Edge is not opposite from its Corners
+
+65
+00:03:06,280 --> 00:03:10,120
+the algorithm is really easy to memorize\h
+because the last eight moves are super similar
+
+66
+00:03:10,120 --> 00:03:15,560
+so let's start with thumb on\h
+bottom we're going to do R2 U' R'
+
+67
+00:03:15,560 --> 00:03:18,200
+and now it's just a bunch of\h
+U moves followed by an R move
+
+68
+00:03:18,200 --> 00:03:21,160
+so we're going to do U' R
+
+69
+00:03:21,160 --> 00:03:25,440
+regrip here so we can do all of the\h
+remaining R moves in just one fluid motion
+
+70
+00:03:25,440 --> 00:03:32,320
+so U R U R U' R
+
+71
+00:03:32,320 --> 00:03:34,080
+and that soles the edges
+
+72
+00:03:34,080 --> 00:03:37,720
+for the Ub-Perm, the edge on the\h
+right is opposite of its corners
+
+73
+00:03:37,720 --> 00:03:40,280
+or The Edge on the left is\h
+not opposite from its Corners
+
+74
+00:03:40,280 --> 00:03:42,680
+the algorithm is just a mirror case of the Ua-Perm\h\h
+
+75
+00:03:42,680 --> 00:03:45,520
+so it's really easy to memorize\h
+if you already know the Ua-perm
+
+76
+00:03:45,520 --> 00:03:48,000
+we're going to start with\h
+thumb at the top this time
+
+77
+00:03:48,000 --> 00:03:51,760
+and this time we're going to do\h
+four R' moves followed by U move so
+
+78
+00:03:51,760 --> 00:03:53,920
+R' U
+
+79
+00:03:53,920 --> 00:03:57,760
+R' U' regrip thumb on the top
+
+80
+00:04:00,040 --> 00:04:01,800
+R' U' R U
+
+81
+00:04:01,800 --> 00:04:07,480
+and now just finish the cube like\h
+this R U R2 that solves the edges
+
+82
+00:04:07,480 --> 00:04:10,120
+now next up we're going to have two\h
+algorithms using the middle layer
+
+83
+00:04:10,120 --> 00:04:14,760
+so for these algorithms I advise you to use\h
+your right hand for the middle layer flicks
+
+84
+00:04:14,760 --> 00:04:17,480
+and you can use your middle\h
+finger for a single flick
+
+85
+00:04:17,480 --> 00:04:20,200
+and if you want to get really\h
+fast you can use ring followed\h\h
+
+86
+00:04:20,200 --> 00:04:23,320
+by your middle finger for double flicks
+
+87
+00:04:23,320 --> 00:04:24,160
+just like that
+
+88
+00:04:24,160 --> 00:04:26,360
+the easiest case to recognize is the H perm
+
+89
+00:04:26,360 --> 00:04:29,120
+so basically we have a checkerboard\h
+pattern all around the cube
+
+90
+00:04:29,120 --> 00:04:32,280
+and each edge is opposite of the corners
+
+91
+00:04:32,280 --> 00:04:35,680
+in other words these two edges need to\h
+swap and these two edges need to swap
+
+92
+00:04:35,680 --> 00:04:40,200
+this algorithm just has a bunch of M2s\h
+in it so it's really easy to remember
+
+93
+00:04:40,200 --> 00:04:51,600
+we're starting with using\h
+right hand M2 U' M2 U2 M2 U' M2
+
+94
+00:04:51,600 --> 00:04:54,280
+so fittingly enough the last\h
+algorithm we're going to learn\h\h
+
+95
+00:04:54,280 --> 00:04:57,520
+in the CFOP beginners course is the Z-Perm
+
+96
+00:04:57,520 --> 00:04:58,760
+last letter of the alphabet
+
+97
+00:04:58,760 --> 00:05:00,600
+so once again we have like a checkerboard pattern
+
+98
+00:05:00,600 --> 00:05:03,600
+but this time the edges\h
+aren't opposite to the corners
+
+99
+00:05:03,600 --> 00:05:06,720
+now to do this algorithm make sure\h
+that the edges that need to switch
+
+100
+00:05:06,720 --> 00:05:08,960
+which are these two and these two
+
+101
+00:05:08,960 --> 00:05:10,480
+are in the front and the right
+
+102
+00:05:10,480 --> 00:05:11,800
+so these are the same color
+
+103
+00:05:11,800 --> 00:05:14,440
+so don't do it like this but like this
+
+104
+00:05:14,440 --> 00:05:18,680
+the algorithm is a bit longer than the H-Perm\h
+but it's once again really easy to memorize
+
+105
+00:05:18,680 --> 00:05:23,954
+we're starting off with M' U' then two time M2 U'
+
+106
+00:05:23,954 --> 00:05:25,000
+M2 U' M2 U'
+
+107
+00:05:27,680 --> 00:05:32,480
+M' and then finally U2 M2 just like that
+
+108
+00:05:32,480 --> 00:05:34,520
+so right now whenever you're done with OLL
+
+109
+00:05:34,520 --> 00:05:37,840
+first solve the corners like shown before
+
+110
+00:05:37,840 --> 00:05:41,840
+and then use one of the\h
+algorithms to solve the edges
+
+111
+00:05:41,840 --> 00:05:45,000
+if you want to see all of the four\h
+steps of the CFOP method applied
+
+112
+00:05:45,000 --> 00:05:48,720
+check out this video where I do five\h
+example solves using beginner CFOP
+
+113
+00:05:48,720 --> 00:05:50,600
+and if you thought you were done YOU'RE WRONG
+
+114
+00:05:50,600 --> 00:05:52,960
+because once you're comfortable\h
+enough stepping up your game
+
+115
+00:05:52,960 --> 00:05:58,160
+check out this intermediate\h
+CFOP playlist ciao guys
+

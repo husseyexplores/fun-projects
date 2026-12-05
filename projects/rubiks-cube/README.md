@@ -20,6 +20,7 @@ A study guide built from J Perm's Beginner + CFOP playlist: his algorithms, his 
 ## Code
 
 - `site/`: the guide. Open `site/index.html` directly from disk, or use the hosted copy.
+- `subs/`: the captions and video descriptions the guide was written from (source material only).
 - `partials/`: the shared `<head>` tags and top bar, written into every page by
   `bun run sync` (run from the repo root). Edit the partial, not the copies in the pages.
 - `site/assets/cube-core.js`: the cube model (moves, case detection, scrambles). `cube-ui.js`: the 3D players.
@@ -30,8 +31,9 @@ Deploying is done from the repo root with `bun run deploy` (see the README there
 
 Playlist: https://www.youtube.com/watch?v=GhmYBgLoQQg&list=PLI24ciRbl8BUHEeOBaLXY4GpaVXSULYp4&index=10
 
-The guide was written from the playlist's captions and video descriptions, kept locally in `subs/`
-(not in the repo, never deployed). To download them again:
+The guide was written from the playlist's auto-generated captions and video descriptions, kept in
+`subs/` for reference (never deployed). Auto-captions garble moves, so the algorithms on the pages
+come from the descriptions (the full PLL set from jperm.net) and were checked in the cube model. Command used to download them:
 ```
 yt-dlp --write-auto-subs --sub-langs en --sub-format srt --write-description --skip-download -o "subs/%(playlist_title)s/%(playlist_index)03d - %(title)s.%(ext)s" [Playlist URL]
 ```

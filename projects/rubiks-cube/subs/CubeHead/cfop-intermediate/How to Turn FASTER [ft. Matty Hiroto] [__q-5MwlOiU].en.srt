@@ -1,0 +1,707 @@
+1
+00:00:00,080 --> 00:00:02,400
+You might have seen people turn\h
+their Rubik's Cube at speed,\h\h
+
+2
+00:00:02,400 --> 00:00:05,320
+thinking to yourself, "I'll\h
+never be able to turn like that."
+
+3
+00:00:05,320 --> 00:00:07,680
+You want a little demonstration?
+
+4
+00:00:07,680 --> 00:00:08,920
+That was not good...
+
+5
+00:00:08,920 --> 00:00:09,280
+bro.
+
+6
+00:00:09,280 --> 00:00:12,400
+Perhaps I'm not one of those\h
+guys, but you know who is?
+
+7
+00:00:12,400 --> 00:00:18,320
+Matty Hiroto Inaba, who the other day got\h
+two three-second solves in one competition.
+
+8
+00:00:18,320 --> 00:00:24,960
+I teamed up with him today to give\h
+you seven tips to turn faster.
+
+9
+00:00:24,960 --> 00:00:26,040
+Let's go!
+
+10
+00:00:26,040 --> 00:00:28,080
+Tip number one: turn fast.
+
+11
+00:00:28,080 --> 00:00:32,640
+Now it might sound a bit obvious that in order to\h
+increase your turn speed, you have to turn fast,
+
+12
+00:00:32,640 --> 00:00:35,320
+but here I'm talking about\h
+really pushing yourself to\h\h
+
+13
+00:00:35,320 --> 00:00:39,760
+turn at 100% absolute max speed you're capable of.
+
+14
+00:00:39,760 --> 00:00:42,160
+PLL algorithms can be pretty long and complex,\h\h
+
+15
+00:00:42,160 --> 00:00:45,600
+making them ideal to build\h
+finger dexterity but also speed.
+
+16
+00:00:45,600 --> 00:00:48,160
+The thing you might want to do\h
+is create a spreadsheet and keep\h\h
+
+17
+00:00:48,160 --> 00:00:52,080
+track of all of your record times\h
+for each of the 21 PLL algorithms.
+
+18
+00:00:52,080 --> 00:00:54,800
+Time them and try to do them as fast as possible.
+
+19
+00:00:54,800 --> 00:00:56,800
+Now one thing you will realize whenever you're\h\h
+
+20
+00:00:56,800 --> 00:00:59,920
+pushing yourself to turn that\h
+fast is that you will lock up.
+
+21
+00:01:00,600 --> 00:01:02,200
+Now, is this an issue or not?
+
+22
+00:01:02,200 --> 00:01:04,560
+Well, that's how you develop TPS.
+
+23
+00:01:04,560 --> 00:01:08,480
+You lock up at first, but then\h
+you get faster and faster.
+
+24
+00:01:08,480 --> 00:01:12,520
+Trying not to lock up is the\h
+worst thing you can possibly do.
+
+25
+00:01:12,520 --> 00:01:14,680
+Obviously in practice, try and be clean,\h\h
+
+26
+00:01:14,680 --> 00:01:19,000
+but my best solves have come\h
+when I just completely sent it.
+
+27
+00:01:19,000 --> 00:01:22,760
+I didn't care what happened because when\h
+you're in the flow, you don't lock up,\h\h
+
+28
+00:01:22,760 --> 00:01:24,200
+and that's when the really fast solves happen.
+
+29
+00:01:24,200 --> 00:01:25,720
+Like my two three-second solves that I just got.
+
+30
+00:01:25,720 --> 00:01:29,920
+That's what happens when you just don't\h
+care and everything lines up for you.
+
+31
+00:01:32,440 --> 00:01:36,560
+Tip number two: don't over-exaggerate movements.
+
+32
+00:01:36,560 --> 00:01:39,160
+You might think that the\h
+more you emphasize a turn,\h\h
+
+33
+00:01:39,160 --> 00:01:42,960
+the faster you will turn,\h
+but is that really the case?
+
+34
+00:01:42,960 --> 00:01:44,720
+If you think about it, when\h
+your hands are super tight,\h\h
+
+35
+00:01:44,720 --> 00:01:49,160
+you can turn one face really hard, but then\h
+you can't transition to the next one easily.
+
+36
+00:01:49,160 --> 00:01:51,280
+Rather, if you're loose, then it just flows.
+
+37
+00:01:52,080 --> 00:01:53,600
+Don't move the cube around too much.
+
+38
+00:01:53,600 --> 00:01:54,720
+If you're going to move your left hand,\h\h
+
+39
+00:01:54,720 --> 00:01:57,640
+keep the cube facing the same\h
+direction and just move it like this.
+
+40
+00:01:57,640 --> 00:01:59,360
+You can't go like this or something.
+
+41
+00:02:00,000 --> 00:02:02,960
+That kind of loses your bearing on the cube.
+
+42
+00:02:02,960 --> 00:02:06,760
+Ideally, you want to have a light grip\h
+over your cube and also keep it in cube\h\h
+
+43
+00:02:06,760 --> 00:02:10,600
+shape as much as you can, which means\h
+not wiggling it to either side too much.
+
+44
+00:02:10,600 --> 00:02:13,640
+The reason for this is if your cube\h
+is always in the same position,\h\h
+
+45
+00:02:13,640 --> 00:02:16,160
+you'll always know where your layers are.
+
+46
+00:02:16,160 --> 00:02:18,160
+A good example of this is Kyle Santucci,\h\h
+
+47
+00:02:18,160 --> 00:02:22,760
+who has one of the most satisfying\h
+turn styles of any cuber I know.
+
+48
+00:02:22,760 --> 00:02:26,560
+Notice how much he keeps his\h
+cube in perfect cube shape.
+
+49
+00:02:26,560 --> 00:02:29,920
+Tip number three: don't skip left-hand day.
+
+50
+00:02:29,920 --> 00:02:33,280
+Most algorithms you learn are\h
+for right-hand dominant turning,\h\h
+
+51
+00:02:33,280 --> 00:02:36,960
+which is the way that it should be because\h
+you want to have a stable grip over your\h\h
+
+52
+00:02:36,960 --> 00:02:41,120
+cube with your left hand and then use\h
+your right hand to spam the layers.
+
+53
+00:02:41,120 --> 00:02:45,880
+Switching from a left to right grip too\h
+much during a solve will cost you time.
+
+54
+00:02:45,880 --> 00:02:49,200
+However, if you do not deliberately\h
+practice your left hand turning,\h\h
+
+55
+00:02:49,200 --> 00:02:53,760
+it will fall behind and you will be the\h
+equivalent of a bodybuilder skipping leg day.
+
+56
+00:02:53,760 --> 00:02:57,080
+This is especially important\h
+during F2L where ideally you\h\h
+
+57
+00:02:57,080 --> 00:02:59,960
+do want to solve pairs on the left side as well.
+
+58
+00:02:59,960 --> 00:03:03,920
+If you're not good at left-hand turning,\h
+this will lead to you always rotating to\h\h
+
+59
+00:03:03,920 --> 00:03:07,360
+solve pairs on the right side,\h
+which is a really bad habit.
+
+60
+00:03:07,360 --> 00:03:10,680
+How do you increase the accuracy\h
+and speed of your left hand?
+
+61
+00:03:12,120 --> 00:03:13,920
+Right before I started doing Monkey League,\h\h
+
+62
+00:03:13,920 --> 00:03:20,560
+probably in mid-2020, I mirrored all of my\h
+PLL algorithms and then drilled them lefty.
+
+63
+00:03:20,560 --> 00:03:22,480
+I would never actually use those,\h\h
+
+64
+00:03:22,480 --> 00:03:26,960
+but just drilling them got my left hand to\h
+kind of just work more like my right hand.
+
+65
+00:03:27,680 --> 00:03:33,200
+Another great real-world practice drill is\h
+two-gen L,U scrambles, which are scrambles\h\h
+
+66
+00:03:33,200 --> 00:03:36,880
+where you can solve the entire cube using\h
+only the left layer and the upper layer.
+
+67
+00:03:36,880 --> 00:03:40,720
+This is ideal to not only practice your\h
+left hand turning but also solving pairs\h\h
+
+68
+00:03:40,720 --> 00:03:45,760
+on the left side without rotating,\h
+which we call "two flies in one slap."
+
+69
+00:03:45,760 --> 00:03:48,880
+Tip number four: know when to turn fast.
+
+70
+00:03:48,880 --> 00:03:52,440
+We know that pushing yourself to turn as\h
+fast as possible will increase your peak\h\h
+
+71
+00:03:52,440 --> 00:03:55,960
+turn speed, but it will also cause more lockups.
+
+72
+00:03:55,960 --> 00:03:59,840
+If you strategically dial\h
+it back to a 90% turn speed,\h\h
+
+73
+00:03:59,840 --> 00:04:03,880
+you will still be able to turn\h
+fast without all of the lockups.
+
+74
+00:04:03,880 --> 00:04:06,160
+Would you say in competitions, for example,\h\h
+
+75
+00:04:06,160 --> 00:04:10,760
+the day you got two three-second official\h
+solves, were you turning at 100%?
+
+76
+00:04:10,760 --> 00:04:15,480
+Usually in competition, it's probably\h
+95% because if I try and turn any slower,\h\h
+
+77
+00:04:15,480 --> 00:04:19,040
+then I'm deliberately thinking about\h
+my turning, which then makes me slower.
+
+78
+00:04:19,040 --> 00:04:22,760
+Does that mean at home if you\h
+practice, you turn at 100%?
+
+79
+00:04:22,760 --> 00:04:24,080
+I alternate.
+
+80
+00:04:24,080 --> 00:04:30,240
+I do a few solves where I'm really focusing on\h
+where my grip is and what my finger tricks are,\h\h
+
+81
+00:04:30,240 --> 00:04:34,280
+but then I do a few where I just don't even think.
+
+82
+00:04:34,280 --> 00:04:37,960
+If you are struggling with turn\h
+accuracy even at a 90% speed,\h\h
+
+83
+00:04:37,960 --> 00:04:41,000
+you might want to try this practice\h
+drill where you turn way slower than\h\h
+
+84
+00:04:41,000 --> 00:04:45,560
+you normally would but try to align\h
+every layer as perfectly as possible.
+
+85
+00:04:45,560 --> 00:04:53,080
+This way, you will build the habit of better\h
+aligning your layers even at a faster turn speed.
+
+86
+00:04:53,080 --> 00:04:56,400
+Tip number five: get your priorities straight.
+
+87
+00:04:56,400 --> 00:05:01,200
+If you want to have faster solve times, there are\h
+more things to improve than just turning fast.
+
+88
+00:05:01,200 --> 00:05:03,640
+For example, one of the things is lookahead.
+
+89
+00:05:03,640 --> 00:05:07,560
+Having bursts of 10 TPS but\h
+pausing for a combined one\h\h
+
+90
+00:05:07,560 --> 00:05:13,240
+second in the solve is slower than just\h
+turning 8 TPS but not pausing at all.
+
+91
+00:05:13,920 --> 00:05:17,920
+Deliberately turning slower at a\h
+speed where you can see all the\h\h
+
+92
+00:05:17,920 --> 00:05:22,480
+pieces and not pause is a super\h
+easy way to get fast right away.
+
+93
+00:05:22,480 --> 00:05:26,960
+Your solve knowledge is also an important factor\h
+because turning at six turns per second for a\h\h
+
+94
+00:05:26,960 --> 00:05:32,600
+50-move solution is better than turning 10\h
+turns per second for a 90-move solution.
+
+95
+00:05:32,600 --> 00:05:35,880
+What should you focus on more\h
+early on in your cubing career?
+
+96
+00:05:35,880 --> 00:05:41,880
+You should probably not really worry about\h
+efficiency and just train to have really fast TPS.
+
+97
+00:05:42,400 --> 00:05:45,800
+I think it's easier to get more\h
+efficient when you already have\h\h
+
+98
+00:05:45,800 --> 00:05:50,200
+TPS rather than being efficient\h
+and then trying to develop TPS.
+
+99
+00:05:50,200 --> 00:05:54,440
+While I wouldn't advise you to have terrible\h
+technique at an incredible turn speed,\h\h
+
+100
+00:05:59,000 --> 00:06:03,960
+turning fast and occasionally fixing a bad\h
+habit here and there might be the sweet spot.
+
+101
+00:06:03,960 --> 00:06:07,440
+Tip number six: get yourself a cube that fits you.
+
+102
+00:06:07,440 --> 00:06:11,400
+Cubing hardware has gotten so good\h
+that you can with 100% certainty\h\h
+
+103
+00:06:11,400 --> 00:06:15,680
+turn faster with a modern speed cube\h
+than with one from five years ago.
+
+104
+00:06:15,680 --> 00:06:21,480
+Unless you're using a GAN 14.
+
+105
+00:06:22,080 --> 00:06:27,120
+Great corner cutting combined with core magnets\h
+makes it so that your cube almost automatically\h\h
+
+106
+00:06:27,120 --> 00:06:32,920
+aligns for each turn you do, which will\h
+lead to an overall faster turn speed.
+
+107
+00:06:32,920 --> 00:06:39,320
+Talking about speed right now compared to\h
+years ago, cubes are getting faster and faster.
+
+108
+00:06:39,320 --> 00:06:43,160
+Do you think that actually\h
+brought down the overall average?
+
+109
+00:06:44,480 --> 00:06:46,880
+Definitely in the top 10 in the world, Yihang,\h\h
+
+110
+00:06:46,880 --> 00:06:51,240
+Ruihang definitely capitalizes\h
+off of those fast cubes.
+
+111
+00:06:51,240 --> 00:06:54,800
+If you think your cube is fast, I\h
+guarantee Yihang's cube is faster.
+
+112
+00:06:54,800 --> 00:06:56,200
+That's how fast it is.
+
+113
+00:06:57,480 --> 00:07:01,840
+I went through a stage where I had really slow\h
+cubes, and I could feel myself getting tighter\h\h
+
+114
+00:07:01,840 --> 00:07:07,200
+over the cube because I wanted to put more force\h
+into the turn, which actually made my TPS worse.
+
+115
+00:07:07,200 --> 00:07:11,520
+I suggest that for people starting out and\h
+trying to get faster, get a fast cube and\h\h
+
+116
+00:07:11,520 --> 00:07:17,040
+set it up pretty fast because then it will\h
+train your hands to be loose on the cube.
+
+117
+00:07:17,040 --> 00:07:22,560
+A great example of that is the Yoo Cube\h
+version 2, everyone's favorite cube.
+
+118
+00:07:22,560 --> 00:07:25,240
+There are a lot of options for great speed cubes,\h\h
+
+119
+00:07:25,240 --> 00:07:28,880
+but if you are getting one, make\h
+sure to go to thecubicle.com and\h\h
+
+120
+00:07:28,880 --> 00:07:35,000
+use the discount code "CUBEHEAD" for a\h
+huge discount and a free cubicle logo.
+
+121
+00:07:35,000 --> 00:07:37,240
+However, fast cubes don't work for everyone,\h\h
+
+122
+00:07:37,240 --> 00:07:41,320
+and if you're struggling to adapt to them,\h
+just stick to something that fits you.
+
+123
+00:07:41,320 --> 00:07:45,160
+Luke Garrett's cubes are probably\h
+the slowest I've ever felt,\h\h
+
+124
+00:07:45,160 --> 00:07:49,200
+and he has extremely fast TPS, so anything works.
+
+125
+00:07:49,200 --> 00:07:55,880
+Tip number seven: the better the finger\h
+tricks, the better the potential.
+
+126
+00:07:55,880 --> 00:07:59,880
+For every sequence of moves you\h
+do, you will build muscle memory,\h\h
+
+127
+00:07:59,880 --> 00:08:05,080
+so the more you turn in a certain way, the more\h
+you will get used to that style of turning.
+
+128
+00:08:05,080 --> 00:08:10,120
+Learning new finger tricks can be tricky\h
+(no pun intended) because when you aren't\h\h
+
+129
+00:08:10,120 --> 00:08:15,040
+adjusted to a new finger trick, the old\h
+way of doing something will be faster.
+
+130
+00:08:15,040 --> 00:08:19,640
+What I like to say is there's a\h
+time to train and a time to trust.
+
+131
+00:08:19,640 --> 00:08:24,000
+When you're training, you should\h
+think about your finger tricks,\h\h
+
+132
+00:08:24,000 --> 00:08:27,000
+making sure you're holding the\h
+cube well and turning cleanly.
+
+133
+00:08:27,000 --> 00:08:29,920
+But when you're solving in competition,\h\h
+
+134
+00:08:29,920 --> 00:08:34,840
+that's the time to trust where you basically\h
+cannot be thinking about any finger trick stuff.
+
+135
+00:08:34,840 --> 00:08:39,320
+Once you do unlock a new finger trick,\h
+you can apply it whenever it occurs\h\h
+
+136
+00:08:39,320 --> 00:08:43,440
+in a solve, and you will master it\h
+even more every time it does occur.
+
+137
+00:08:43,440 --> 00:08:46,760
+Your potential turn speed\h
+will be higher than before.
+
+138
+00:08:46,760 --> 00:08:51,800
+The key is to improve your finger tricks early\h
+on, but don't be discouraged if you haven't yet.
+
+139
+00:08:51,800 --> 00:08:54,320
+Even Matty can learn some things here and there.
+
+140
+00:08:54,320 --> 00:08:57,800
+A lot of people do the second\h
+U with their middle finger.
+
+141
+00:08:57,800 --> 00:08:59,440
+Right here, middle,
+
+142
+00:08:59,440 --> 00:09:02,400
+Wait that is so fast.
+
+143
+00:09:02,400 --> 00:09:03,680
+I'm going to switch to that.
+
+144
+00:09:03,680 --> 00:09:06,240
+Okay, I'm actually going to use that.
+
+145
+00:09:06,240 --> 00:09:09,560
+That's pretty sick, thank you.
+
+146
+00:09:09,560 --> 00:09:13,760
+There are so many finger tricks that it doesn't\h
+make sense to include everything in this video.
+
+147
+00:09:13,760 --> 00:09:16,360
+Instead, you might want to check\h
+out this video right here where\h\h
+
+148
+00:09:16,360 --> 00:09:21,280
+I cover all of the finger tricks from\h
+beginner to advanced solving techniques.
+
+149
+00:09:21,280 --> 00:09:25,000
+If you are a cuber, you might want to check\h
+if you know all of the advanced stuff.
+
+150
+00:09:25,000 --> 00:09:28,720
+Hope you learned something in this video\h
+and I will see you in the next one.
+
+151
+00:09:28,720 --> 00:09:33,840
+Keep turning, guys!
+

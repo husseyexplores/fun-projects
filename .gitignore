@@ -2,4 +2,3 @@ dist/
 .wrangler/
 node_modules/
 .env
-projects/rubiks-cube/subs/

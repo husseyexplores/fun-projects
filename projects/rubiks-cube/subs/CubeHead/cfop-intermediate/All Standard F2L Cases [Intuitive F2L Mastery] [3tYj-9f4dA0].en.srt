@@ -1,0 +1,1353 @@
+1
+00:00:00,160 --> 00:00:03,040
+In this video, I’m going to show\h
+you the best intuitive solutions\h\h
+
+2
+00:00:03,040 --> 00:00:07,920
+for all of the 41 standard F2L cases\h
+while applying great finger tricks.
+
+3
+00:00:07,920 --> 00:00:11,680
+So to get the most out of this tutorial,\h
+make sure you’re familiar with beginner\h\h
+
+4
+00:00:11,680 --> 00:00:17,360
+F2L and finger trick basics like home\h
+grip, pinch moves, and push moves.
+
+5
+00:00:17,360 --> 00:00:21,360
+But aside from that, all you need\h
+is a cube and you’re good to go.
+
+6
+00:00:21,360 --> 00:00:24,880
+Standard F2L cases occur when\h
+both of the pieces of the pair\h\h
+
+7
+00:00:24,880 --> 00:00:29,040
+we’re solving are either in the top\h
+layer or stuck in their own slot.
+
+8
+00:00:29,040 --> 00:00:30,960
+So this is a standard case.
+
+9
+00:00:30,960 --> 00:00:34,960
+This is also a standard case because\h
+the corner is stuck in its own slot.
+
+10
+00:00:34,960 --> 00:00:38,880
+But this is not a standard case because\h
+the corner is stuck in a different slot.
+
+11
+00:00:38,880 --> 00:00:41,920
+These standard cases are the\h
+foundation of your F2L knowledge,\h\h
+
+12
+00:00:41,920 --> 00:00:45,760
+as all of the other non-standard cases\h
+will build on the same techniques.
+
+13
+00:00:45,760 --> 00:00:51,200
+Now a common mistake people make is only learning\h
+how to solve these cases in the front right slot.
+
+14
+00:00:51,200 --> 00:00:55,840
+But here’s the problem — some cases are\h
+actually meant to be solved in the front left.
+
+15
+00:00:55,840 --> 00:01:02,160
+The two separate cases I’m showing right now\h
+have the exact same solution, just mirrored.
+
+16
+00:01:02,160 --> 00:01:04,640
+And since you can almost mirror every case,\h\h
+
+17
+00:01:04,640 --> 00:01:08,160
+it means you only need to learn\h
+about half of the 41 cases.
+
+18
+00:01:08,160 --> 00:01:11,280
+Now 20 cases doesn’t sound so bad now, does it?
+
+19
+00:01:11,280 --> 00:01:16,800
+And to quickly tell which side to solve a pair\h
+on, we’re going to look at the edge orientation.
+
+20
+00:01:16,800 --> 00:01:21,440
+When looking at an F2L pair, the\h
+edge can either be good or bad.
+
+21
+00:01:21,440 --> 00:01:25,120
+A good edge has a top color that\h
+matches either the front center or\h\h
+
+22
+00:01:25,120 --> 00:01:28,080
+the opposite color — which in this case is green.
+
+23
+00:01:28,080 --> 00:01:30,240
+This edge is a good edge.
+
+24
+00:01:30,240 --> 00:01:34,480
+And this edge right here is also a good\h
+edge because red is opposite of orange.
+
+25
+00:01:34,480 --> 00:01:39,200
+A bad edge, however, doesn’t match\h
+either the front or back centers.
+
+26
+00:01:39,200 --> 00:01:40,880
+So this is a bad edge.
+
+27
+00:01:40,880 --> 00:01:47,120
+Good edges like this one right here can be\h
+solved using only R-U moves or L-U moves,\h\h
+
+28
+00:01:47,120 --> 00:01:50,720
+which is ideal for fast execution.
+
+29
+00:01:50,720 --> 00:01:55,280
+If you have a bad edge, however — for example,\h
+this edge right here — the simplest fix is to\h\h
+
+30
+00:01:55,280 --> 00:01:59,680
+just rotate to either side, which now\h
+turns the same edge into a good edge.
+
+31
+00:01:59,680 --> 00:02:03,040
+For now, always rotate so the slot\h
+you’re solving into is in the front,\h\h
+
+32
+00:02:03,040 --> 00:02:06,320
+because we’ll cover back slot\h
+solutions in a later video.
+
+33
+00:02:06,320 --> 00:02:10,160
+But before we jump into solutions,\h
+I’m using my new favorite cube right\h\h
+
+34
+00:02:10,160 --> 00:02:14,160
+here — the Moyu Weilong Ferrocore —\h
+which I actually helped co-develop.
+
+35
+00:02:14,160 --> 00:02:16,720
+So if you’re looking for a dope speed cube,\h\h
+
+36
+00:02:16,720 --> 00:02:21,600
+you can grab one at TheCubicle.com, the\h
+best spot for all speedcubing things.
+
+37
+00:02:21,600 --> 00:02:27,680
+And don’t forget, if you ever buy something, to\h
+use discount code CUBEHEAD for a huge discount.
+
+38
+00:02:27,680 --> 00:02:32,720
+Guys, your support helps me to keep making this\h
+video, so thank you so much for considering it.
+
+39
+00:02:32,720 --> 00:02:34,080
+Back to the video.
+
+40
+00:02:34,080 --> 00:02:36,080
+Now if you remember from beginner F2L,\h\h
+
+41
+00:02:36,080 --> 00:02:41,440
+there are four easy inserts — and these\h
+are also part of the 41 standard cases.
+
+42
+00:02:41,440 --> 00:02:43,120
+First off, we have the right pair.
+
+43
+00:02:43,120 --> 00:02:45,200
+And applying edge orientation right here,\h\h
+
+44
+00:02:45,200 --> 00:02:49,280
+you can tell it is a right pair because the\h
+top color of the edge matches the front.
+
+45
+00:02:49,280 --> 00:02:51,680
+So you can solve this using only R and U moves.
+
+46
+00:02:51,680 --> 00:02:53,760
+For the right pair, we just want to move it aside,\h\h
+
+47
+00:02:53,760 --> 00:02:56,880
+open the slot, insert it,\h
+and close it — like that.
+
+48
+00:02:56,880 --> 00:03:00,160
+However, there’s one more insert that I want\h
+to show you, which we call a sledgehammer,\h\h
+
+49
+00:03:00,160 --> 00:03:04,960
+or simply a sledge — because we’re going to\h
+use these moves more often for other cases.
+
+50
+00:03:04,960 --> 00:03:09,680
+For this insert, we just want to first put the\h
+pair in its position, hide it, fix the cross on\h\h
+
+51
+00:03:09,680 --> 00:03:15,200
+the right, and then do an F’ by bracing the middle\h
+layer with your pinky and doing this right here.
+
+52
+00:03:15,200 --> 00:03:17,840
+And if you’re wondering — it is\h
+always better to use a sledge as\h\h
+
+53
+00:03:17,840 --> 00:03:21,280
+an insert when there’s no oriented\h
+yellow edges for your last pair.
+
+54
+00:03:21,280 --> 00:03:25,440
+So if I do a sledge right now, you’ll have\h
+a better chance of getting a good OLL.
+
+55
+00:03:25,440 --> 00:03:28,640
+What’s also handy about the sledge is\h
+that we can use the algorithm from this\h\h
+
+56
+00:03:28,640 --> 00:03:32,400
+angle right here to solve a right\h
+pair when the edge isn’t oriented.
+
+57
+00:03:32,400 --> 00:03:38,400
+We can do the same sequence of moves — putting the\h
+pair in its position, hiding it, fixing the block,\h\h
+
+58
+00:03:38,400 --> 00:03:43,360
+and fixing this block right here — which is a good\h
+way to solve this pair without having to rotate.
+
+59
+00:03:43,360 --> 00:03:45,840
+And we can just mirror these\h
+solutions to a left pair.
+
+60
+00:03:45,840 --> 00:03:49,760
+So a normal insert looks like that.
+
+61
+00:03:49,760 --> 00:03:53,840
+A lefty sledge — like this.
+
+62
+00:03:53,840 --> 00:03:58,960
+And a hedge from this angle\h
+right here — just like that.
+
+63
+00:03:58,960 --> 00:04:02,480
+The other easy insert looks like this\h
+— we have different colors on top.
+
+64
+00:04:02,480 --> 00:04:04,960
+Now for this one, just connect the two pieces,\h\h
+
+65
+00:04:04,960 --> 00:04:08,480
+insert it by using a pinch,\h
+and close the slot — like that.
+
+66
+00:04:08,480 --> 00:04:13,040
+Exactly the same on the left side — just like so.
+
+67
+00:04:13,040 --> 00:04:18,640
+Every case from now on will simply\h
+be setup moves into an easy insert.
+
+68
+00:04:18,640 --> 00:04:22,080
+So during the video, I will show\h
+the setup moves in round brackets\h\h
+
+69
+00:04:22,080 --> 00:04:25,680
+and the easy insert in square brackets,\h
+which makes it easier to follow along.
+
+70
+00:04:25,680 --> 00:04:29,280
+I call this the Intuitive Solution\h
+Formula, because the setup moves\h\h
+
+71
+00:04:29,280 --> 00:04:33,840
+are usually just three moves — and it makes\h
+it really easy to grasp what is happening.
+
+72
+00:04:33,840 --> 00:04:37,840
+Once we have an easy insert, we just\h
+insert it in one of the front slots.
+
+73
+00:04:37,840 --> 00:04:40,320
+The first cases we’re going to cover are when both\h\h
+
+74
+00:04:40,320 --> 00:04:43,680
+of the F2L pieces are in the\h
+top layer but not connected.
+
+75
+00:04:43,680 --> 00:04:46,800
+And the reason we’re starting with these\h
+is that they’re really easy — because\h\h
+
+76
+00:04:46,800 --> 00:04:49,840
+we’re just applying all of the\h
+techniques from beginner F2L.
+
+77
+00:04:49,840 --> 00:04:52,320
+For the first pair, we have the\h
+same color that is facing up.
+
+78
+00:04:52,320 --> 00:04:54,800
+So we want to move the edge next to the corner.
+
+79
+00:04:54,800 --> 00:04:58,080
+The way we do that is by putting\h
+the corner in the back, right here.
+
+80
+00:04:58,080 --> 00:05:00,880
+Hide it, push the edge next to it,\h\h
+
+81
+00:05:00,880 --> 00:05:06,720
+bring the corner back — and now we have\h
+a pair, which we can insert like that.
+
+82
+00:05:06,720 --> 00:05:09,600
+Now remember guys — whenever I’m\h
+solving the orange-blue pair,\h\h
+
+83
+00:05:09,600 --> 00:05:12,240
+I’ll just be doing the mirror\h
+case in the front left slot.
+
+84
+00:05:12,240 --> 00:05:16,400
+So the solution will be exactly the\h
+same, but just using lefty moves.
+
+85
+00:05:16,400 --> 00:05:19,200
+So for this pair right here,\h
+we can just hide the corner,\h\h
+
+86
+00:05:19,200 --> 00:05:22,560
+push the edge next to it,\h
+and then insert the pair.
+
+87
+00:05:22,560 --> 00:05:25,680
+And we can use the exact same\h
+principle for this case right here.
+
+88
+00:05:25,680 --> 00:05:31,440
+We have the same colors facing up — hide the\h
+corner, move the edge next to the corner,\h\h
+
+89
+00:05:31,440 --> 00:05:36,720
+bring the corner back, which creates\h
+a pair — and we can insert it like so.
+
+90
+00:05:36,720 --> 00:05:40,560
+Now we have the mirror case\h
+right here — hiding the corner,\h\h
+
+91
+00:05:40,560 --> 00:05:46,320
+putting the edge next to it, bringing\h
+the corner back, and inserting the pair.
+
+92
+00:05:46,320 --> 00:05:49,360
+For the next disconnected pair, we\h
+have different colors facing up.
+
+93
+00:05:49,360 --> 00:05:53,920
+So this time we want to move the edge right\h
+here so we can form a three-move insert.
+
+94
+00:05:53,920 --> 00:05:56,640
+The way we’re going to do that is\h
+by putting the corner in the back.
+
+95
+00:05:56,640 --> 00:06:00,800
+And if we now hide it, we can push\h
+the edge in its correct position.
+
+96
+00:06:00,800 --> 00:06:05,520
+Then solve this case by pushing it in — like so.
+
+97
+00:06:05,520 --> 00:06:09,920
+For the mirror case, solving it on the left side\h
+— we can once again just hide the corner, push the\h\h
+
+98
+00:06:09,920 --> 00:06:15,760
+edge into position, bring the corner back, and\h
+solve this insert by pushing it in — like so.
+
+99
+00:06:15,760 --> 00:06:18,000
+Now we have four more cases\h
+where white is facing up.
+
+100
+00:06:18,000 --> 00:06:22,720
+These are really simple, because we’re going\h
+to use the same principles as beginner F2L.
+
+101
+00:06:22,720 --> 00:06:27,840
+So — aligning the edge, hiding the\h
+edge, bringing the corner over the edge,\h\h
+
+102
+00:06:27,840 --> 00:06:31,360
+bring it back, and now we have a pair — like so.
+
+103
+00:06:31,360 --> 00:06:36,000
+Now the lefty mirror solution — hiding\h
+the edge, bringing the corner over it,\h\h
+
+104
+00:06:36,000 --> 00:06:39,680
+bringing the corner back, and inserting the pair.
+
+105
+00:06:39,680 --> 00:06:42,720
+This time, the edge is right here\h
+— but we can do the same thing.
+
+106
+00:06:42,720 --> 00:06:49,360
+Align the edge, push the corner over it,\h
+bring the corner back, and insert the pair.
+
+107
+00:06:49,360 --> 00:06:52,240
+And for the mirror case — just align the edge,\h\h
+
+108
+00:06:52,240 --> 00:06:57,920
+hide it, corner over it, bring\h
+it back, and insert the pair.
+
+109
+00:06:57,920 --> 00:07:00,160
+Moving on to the corner-in-slot cases.
+
+110
+00:07:00,160 --> 00:07:04,880
+These cases have the corner we’re solving in the\h
+correct slot, but the edge is in the top layer.
+
+111
+00:07:04,880 --> 00:07:08,880
+Now the first case has a solved corner\h
+and an oriented edge right here.
+
+112
+00:07:08,880 --> 00:07:11,120
+Up until this point, whenever\h
+we had an oriented edge,\h\h
+
+113
+00:07:11,120 --> 00:07:15,200
+we just did two-gen solutions\h
+— just R-U or L-U moves.
+
+114
+00:07:15,200 --> 00:07:17,440
+However, now we’re going\h
+to kind of break this rule,\h\h
+
+115
+00:07:17,440 --> 00:07:20,560
+just because this solution\h
+I find to be way better.
+
+116
+00:07:20,560 --> 00:07:24,560
+So — just putting the edge in the\h
+back, doing a sledgehammer right here,\h\h
+
+117
+00:07:24,560 --> 00:07:28,480
+which sets up a three-move insert\h
+in the front right — just like so.
+
+118
+00:07:28,480 --> 00:07:31,840
+And even though this one has F\h
+moves, it can be done really fast.
+
+119
+00:07:31,840 --> 00:07:35,600
+Now for the mirror solution — this time,\h
+the edge is oriented to the left side.
+
+120
+00:07:35,600 --> 00:07:41,680
+Once again, put it in the back, do a lefty\h
+sledge into this three-move insert — like that.
+
+121
+00:07:41,680 --> 00:07:44,720
+Now for the next corner-in-slot\h
+case, white faces to the left.
+
+122
+00:07:44,720 --> 00:07:47,040
+Notice that if we bring the\h
+corner next to the edge,\h\h
+
+123
+00:07:47,040 --> 00:07:52,240
+we form a pair right here — but we’re not going\h
+to do F moves, because this edge is oriented.
+
+124
+00:07:52,240 --> 00:07:56,960
+What we can do instead is just hide the\h
+edge in the back, bring the corner over it,\h\h
+
+125
+00:07:56,960 --> 00:08:02,240
+and then if we bring it back, it forms a\h
+pair — which we can just insert like so.
+
+126
+00:08:02,240 --> 00:08:05,920
+Exactly the same for the mirror\h
+case — just hiding the edge,\h\h
+
+127
+00:08:05,920 --> 00:08:09,600
+bringing the corner over it,\h
+and then inserting the pair.
+
+128
+00:08:09,600 --> 00:08:13,040
+For the final two corner-in-slot cases\h
+— this time white faces to the right.
+
+129
+00:08:13,040 --> 00:08:16,720
+Notice that we cannot form a pair like\h
+this — so this is a different case.
+
+130
+00:08:16,720 --> 00:08:18,720
+These two colors are not matching.
+
+131
+00:08:18,720 --> 00:08:24,480
+If I bring the corner right here by just taking\h
+it out, we actually set up a three-mover.
+
+132
+00:08:24,480 --> 00:08:31,360
+And notice that this sequence of moves is\h
+just a sexy move into an insert — like that.
+
+133
+00:08:31,360 --> 00:08:36,960
+Then for the mirror case — just doing\h
+a lefty sexy into an insert — like so.
+
+134
+00:08:36,960 --> 00:08:40,400
+Moving on to the cases where the edge\h
+is stuck in the slot we’re solving into,\h\h
+
+135
+00:08:40,400 --> 00:08:42,880
+and the corner is in the top layer.
+
+136
+00:08:42,880 --> 00:08:46,320
+Important to note is — whenever\h
+an edge is in the middle layer,\h\h
+
+137
+00:08:46,320 --> 00:08:48,720
+rotating doesn’t affect edge orientation.
+
+138
+00:08:48,720 --> 00:08:52,960
+Because right here, we have a good edge — the\h
+top color or the front color matches the center.
+
+139
+00:08:52,960 --> 00:08:55,360
+But if we rotate, the same is still true.
+
+140
+00:08:55,360 --> 00:08:59,760
+So for these cases, you never want to rotate —\h
+because it doesn’t help with edge orientation.
+
+141
+00:08:59,760 --> 00:09:03,280
+For the first case, we have a\h
+solved edge and white is facing up.
+
+142
+00:09:03,280 --> 00:09:07,520
+The intuitive solution is basically inserting\h
+the corner from this angle right here,\h\h
+
+143
+00:09:07,520 --> 00:09:11,280
+which sets up this case we’ve seen before.
+
+144
+00:09:11,280 --> 00:09:14,160
+But that solution is basically\h
+just doing three inverse sexy\h\h
+
+145
+00:09:14,160 --> 00:09:16,240
+moves — and that’s how you should memorize it.
+
+146
+00:09:16,240 --> 00:09:19,040
+When the edge is flipped in its\h
+own slot and white is facing up,\h\h
+
+147
+00:09:19,040 --> 00:09:22,320
+it kind of looks like we have\h
+a flipped pair in its own slot.
+
+148
+00:09:22,320 --> 00:09:25,920
+Now the best solution for this\h
+one is actually a little trick.
+
+149
+00:09:25,920 --> 00:09:30,560
+If you put the corner in the back like\h
+that and do a sledgehammer, it sets up\h\h
+
+150
+00:09:30,560 --> 00:09:34,640
+a pair — which we can just straight-up\h
+insert in the front right — like so.
+
+151
+00:09:34,640 --> 00:09:38,400
+When we have a solved edge and white is\h
+facing left, this is a pretty good case.
+
+152
+00:09:38,400 --> 00:09:43,680
+Notice — if I put the corner in the back, we have\h
+blue right here and in the front, blue as well.
+
+153
+00:09:43,680 --> 00:09:46,880
+So if we hide the corner, the\h
+edge will come into the top layer.
+
+154
+00:09:46,880 --> 00:09:52,880
+Then we can just move it next to the corner,\h
+bring the corner back, and insert the pair.
+
+155
+00:09:52,880 --> 00:09:55,040
+This time, white faces to the right.
+
+156
+00:09:55,040 --> 00:10:00,240
+Notice that red is facing up, and if I put the\h
+edge in the top layer, we have blue right here.
+
+157
+00:10:00,240 --> 00:10:01,520
+But with the corner on the left,\h\h
+
+158
+00:10:01,520 --> 00:10:05,680
+we can actually just take out the edge\h
+— and notice we’ve set up a three-mover.
+
+159
+00:10:05,680 --> 00:10:08,560
+So we can just insert that — like so.
+
+160
+00:10:08,560 --> 00:10:12,640
+Now we’re going to see two pretty annoying cases\h
+— where the edge is flipped in its own slot.
+
+161
+00:10:12,640 --> 00:10:15,360
+For the first one, white faces\h
+to the left — and there’s a lot\h\h
+
+162
+00:10:15,360 --> 00:10:18,400
+of things you can actually do to\h
+set it up into an easy insert.
+
+163
+00:10:18,400 --> 00:10:20,480
+Notice here we have different colors,\h\h
+
+164
+00:10:20,480 --> 00:10:23,840
+so I can just take out the edge,\h
+which sets up a three-mover.
+
+165
+00:10:23,840 --> 00:10:27,040
+But even with the corner in the back left\h
+— if I just put the edge in the top layer,\h\h
+
+166
+00:10:27,040 --> 00:10:31,040
+notice we also have an easy insert\h
+right here, which we can take out.
+
+167
+00:10:31,040 --> 00:10:35,280
+However, the solution that I advise you\h
+guys to learn is with the corner in the\h\h
+
+168
+00:10:35,280 --> 00:10:40,880
+back left — setting up this three-mover,\h
+but pushing the corner next to the edge.
+
+169
+00:10:40,880 --> 00:10:44,720
+The reason I think this is the best solution\h
+is because now we have a pair — and generally\h\h
+
+170
+00:10:44,720 --> 00:10:49,040
+speaking, a pair gives you a bit more\h
+freedom with how to insert it and stuff.
+
+171
+00:10:49,040 --> 00:10:52,080
+We could even rotate and insert it to the left.
+
+172
+00:10:52,080 --> 00:10:56,160
+Or, for a rotationless solution, we\h
+can just do a hedge insert — like that.
+
+173
+00:10:56,160 --> 00:10:57,840
+oH nO dOt CaSe.
+
+174
+00:10:57,840 --> 00:11:02,560
+Now when white is facing to the right, we can do a\h
+similar solution with the corner in the back left.
+
+175
+00:11:02,560 --> 00:11:05,600
+However, this time we’re going\h
+to start with doing F moves.
+
+176
+00:11:05,600 --> 00:11:07,760
+Notice that red is facing up right here.
+
+177
+00:11:07,760 --> 00:11:11,520
+If I do an F’ using my thumb,\h
+we set up this three-mover.
+
+178
+00:11:11,520 --> 00:11:14,320
+So if I put the corner\h
+right here and do an F move,\h\h
+
+179
+00:11:14,320 --> 00:11:18,240
+we build this pair right here — and now\h
+we can just insert it with R-U moves.
+
+180
+00:11:18,240 --> 00:11:22,160
+Now, because rotating doesn’t influence\h
+edge orientation for these cases,\h\h
+
+181
+00:11:22,160 --> 00:11:26,720
+I advise you guys to learn the mirror\h
+solutions on the left for all of these cases.
+
+182
+00:11:26,720 --> 00:11:30,400
+I’m not going to repeat myself though,\h
+because they’re exactly the same solutions.
+
+183
+00:11:30,400 --> 00:11:31,760
+But if you want to get an overview,\h\h
+
+184
+00:11:31,760 --> 00:11:35,760
+check the pinned comment — you can\h
+find a PDF with all of the solutions.
+
+185
+00:11:35,760 --> 00:11:40,480
+Now we’ll see the cases where both pieces\h
+are in the top layer — although connected.
+
+186
+00:11:40,480 --> 00:11:42,720
+On average, these aren’t the best cases,\h\h
+
+187
+00:11:42,720 --> 00:11:47,120
+and oftentimes we’ll just set them up into\h
+another pair that we know how to solve.
+
+188
+00:11:47,120 --> 00:11:50,240
+For example, for this case right here,\h
+where we kind of have a pair but the edge\h\h
+
+189
+00:11:50,240 --> 00:11:55,120
+is flipped — we’re just going to insert the\h
+edge, which gives us this case right here.
+
+190
+00:11:55,120 --> 00:12:00,560
+We just want to put the corner in the back and\h
+form a pair, which we can insert — like that.
+
+191
+00:12:00,560 --> 00:12:04,240
+And even though this is a long\h
+solution, it flows extremely well.
+
+192
+00:12:04,240 --> 00:12:08,080
+Now the same solution for the\h
+mirror case — so first of all,\h\h
+
+193
+00:12:08,080 --> 00:12:13,600
+insert the edge, set up a pair, and insert it.
+
+194
+00:12:13,600 --> 00:12:15,920
+Then for this case, we have the edge right here.
+
+195
+00:12:15,920 --> 00:12:17,680
+The solution for this one is pretty easy,\h\h
+
+196
+00:12:17,680 --> 00:12:21,040
+because we can just hide the corner\h
+in the back and move the edge to the\h\h
+
+197
+00:12:21,040 --> 00:12:27,680
+place we want it to be — to set up this easy\h
+insert, which we can just push in — like so.
+
+198
+00:12:27,680 --> 00:12:31,440
+Same on the left side — just hiding the corner,\h\h
+
+199
+00:12:31,440 --> 00:12:35,440
+setting up a three-move insert,\h
+and pushing it in — like so.
+
+200
+00:12:35,440 --> 00:12:38,720
+Now for this case, white faces to the\h
+left, and we have the edge right here.
+
+201
+00:12:38,720 --> 00:12:44,240
+What we want to do is just insert the corner\h
+right here, which sets up into this case.
+
+202
+00:12:44,240 --> 00:12:47,600
+Important for the finger tricks is —\h
+you want to push this insert right here,\h\h
+
+203
+00:12:47,600 --> 00:12:51,040
+so you can alternate your hand\h
+to put this edge in position.
+
+204
+00:12:51,040 --> 00:12:56,320
+Then just solve it by hiding the edge and\h
+forming a pair, which you can insert — like that.
+
+205
+00:12:56,320 --> 00:12:58,400
+Now I know the solution is pretty long,\h\h
+
+206
+00:12:58,400 --> 00:13:03,360
+but this is what we call a TPS spam\h
+— because you can really turn fast.
+
+207
+00:13:03,360 --> 00:13:07,440
+Same solution for the mirror case right here\h
+— so we can once again insert the corner with\h\h
+
+208
+00:13:07,440 --> 00:13:13,120
+a push right here, align the edge, and\h
+then just solve this case right here.
+
+209
+00:13:13,120 --> 00:13:15,840
+Then we have white facing\h
+up, oriented edge right here.
+
+210
+00:13:15,840 --> 00:13:21,520
+It’s pretty easy to set up an easy insert, because\h
+if you just hide the edge, red is now facing up.
+
+211
+00:13:21,520 --> 00:13:25,760
+So we can just move the corner into the\h
+correct spot, and if we bring back the edge,\h\h
+
+212
+00:13:25,760 --> 00:13:31,280
+we have an easy insert — which we can\h
+insert in the front right — like so.
+
+213
+00:13:31,280 --> 00:13:34,400
+Then the mirror solution\h
+right here — hiding the edge,\h\h
+
+214
+00:13:34,400 --> 00:13:39,200
+putting the corner in place, and then\h
+just inserting it in the front left.
+
+215
+00:13:39,200 --> 00:13:40,800
+Then for this case — white facing up.
+
+216
+00:13:40,800 --> 00:13:42,880
+This time, these colors are matching.
+
+217
+00:13:42,880 --> 00:13:46,400
+Once again, we have a TPS spam\h
+solution because it is pretty long.
+
+218
+00:13:46,400 --> 00:13:51,520
+What we want to do is just insert the corner into\h
+its own slot, which sets up this case right here.
+
+219
+00:13:51,520 --> 00:13:55,040
+Now ideally, after inserting\h
+the corner, we want to push\h\h
+
+220
+00:13:55,040 --> 00:13:58,712
+right here — because alternatively,\h
+you’ll really overwork the left hand.
+
+221
+00:13:58,712 --> 00:14:04,560
+Then go into this solution by hiding the\h
+edge and just inserting the pair — like so.
+
+222
+00:14:04,560 --> 00:14:08,080
+And just as a demonstration —\h
+you can do this pretty fast.
+
+223
+00:14:08,080 --> 00:14:11,760
+For the mirror case, we want to do\h
+the same thing — insert the corner,\h\h
+
+224
+00:14:11,760 --> 00:14:16,160
+push, and solve this pair right here.
+
+225
+00:14:16,160 --> 00:14:19,600
+And lastly, we have the worst set of\h
+cases — and that is when both of the\h\h
+
+226
+00:14:19,600 --> 00:14:22,240
+pieces are stuck in the slot you’re solving into.
+
+227
+00:14:22,240 --> 00:14:26,240
+Now the first two cases aren’t that horrible,\h
+because we have a good edge right here.
+
+228
+00:14:26,240 --> 00:14:29,360
+We can just apply the same rule,\h
+which is taking them out in a way\h\h
+
+229
+00:14:29,360 --> 00:14:35,120
+that splits them up — right here — and\h
+then deal with a case we already know.
+
+230
+00:14:35,120 --> 00:14:35,680
+Just like that.
+
+231
+00:14:35,680 --> 00:14:40,320
+So even though it’s a long solution, it’s\h
+just R-U, and you can really spam TPS here.
+
+232
+00:14:40,320 --> 00:14:43,200
+Same this time — but white faces to the right.
+
+233
+00:14:43,200 --> 00:14:48,480
+Split them up, and then deal\h
+with a case we already know.
+
+234
+00:14:48,480 --> 00:14:52,560
+But the next two cases have a flipped edge in\h
+its own slot, so we’ll have to deal with that.
+
+235
+00:14:52,560 --> 00:14:55,280
+Now for the first case — white facing to the left.
+
+236
+00:14:55,280 --> 00:14:57,840
+We just want to split both pieces up.
+
+237
+00:14:57,840 --> 00:15:00,800
+Notice — by putting them in the\h
+top layer, we now have a bad edge.
+
+238
+00:15:00,800 --> 00:15:03,440
+So naturally speaking, we\h
+would rotate to solve it.
+
+239
+00:15:03,440 --> 00:15:05,440
+However, for this case, it actually flows better\h\h
+
+240
+00:15:05,440 --> 00:15:10,240
+to take them out and first set up\h
+the three-move insert — like this.
+
+241
+00:15:10,240 --> 00:15:12,640
+And because we’ve been doing R-U moves so far,\h\h
+
+242
+00:15:12,640 --> 00:15:16,560
+it’s actually a bad idea to rotate to\h
+this side and insert it on the left side.
+
+243
+00:15:16,560 --> 00:15:20,960
+Instead, what we can do is actually\h
+do a U and a rotation — which together\h\h
+
+244
+00:15:20,960 --> 00:15:26,000
+becomes a wide d move — and insert\h
+this pair into the back — like so.
+
+245
+00:15:26,000 --> 00:15:29,920
+Now, we haven’t covered back inserts yet\h
+— I have a separate video about that — but\h\h
+
+246
+00:15:29,920 --> 00:15:32,560
+just follow along, because\h
+this shouldn’t be too hard.
+
+247
+00:15:32,560 --> 00:15:36,000
+And even though this is a long\h
+solution, it flows pretty well.
+
+248
+00:15:36,000 --> 00:15:39,440
+Now, when white is facing to the right — or\h
+when we’re facing the two colors that are\h\h
+
+249
+00:15:39,440 --> 00:15:45,200
+matching — we could once again do this right here\h
+and rotate to solve it in the back or the front.
+
+250
+00:15:45,200 --> 00:15:50,800
+However, what I noticed flows slightly better is\h
+just taking them out as a pair, actually — and\h\h
+
+251
+00:15:50,800 --> 00:15:58,000
+then straight away form a three-mover, like this,\h
+which you can solve in the back — like that.
+
+252
+00:15:58,000 --> 00:16:02,320
+Once again, this might be a bit confusing because\h
+of the back insert, but we’ll cover that later.
+
+253
+00:16:02,320 --> 00:16:03,520
+And then, the final case.
+
+254
+00:16:03,520 --> 00:16:06,000
+We have a flipped edge and a solved corner.
+
+255
+00:16:06,000 --> 00:16:10,960
+For this one, once again, we want to take both\h
+pieces apart and deal with this case right here.
+
+256
+00:16:10,960 --> 00:16:15,040
+Now ideally — once again — because we’re\h
+doing R-U moves and because solving in the\h\h
+
+257
+00:16:15,040 --> 00:16:21,200
+back is usually a good idea, we can do a U and\h
+rotation together, once again by doing a D move.
+
+258
+00:16:21,200 --> 00:16:26,800
+Pair those two up — like this — and\h
+quick spoiler for the next video:
+
+259
+00:16:26,800 --> 00:16:32,000
+When you have a back pair, it’s usually\h
+better to insert it with a U2 flick, like so.
+
+260
+00:16:32,000 --> 00:16:36,000
+Once again, we have a stuck edge — so\h
+rotating doesn’t change the edge orientation.
+
+261
+00:16:36,000 --> 00:16:39,520
+So you might as well just learn how\h
+to solve them from the left side.
+
+262
+00:16:39,520 --> 00:16:44,000
+Since you made it to this point in the video,\h
+I just want to give you a quick applause. 👏
+
+263
+00:16:44,000 --> 00:16:47,280
+But now I quickly want to talk\h
+about how you want to practice this.
+
+264
+00:16:47,280 --> 00:16:51,760
+In your regular solves, you just want to look for\h
+standard cases — for example, this one right here.
+
+265
+00:16:51,760 --> 00:16:53,840
+Look at the edge orientation.
+
+266
+00:16:53,840 --> 00:16:58,400
+We have a good edge right here — but for now,\h
+we only know how to solve in the front slot.
+
+267
+00:16:58,400 --> 00:17:00,080
+So we’ll have to do a double rotation.
+
+268
+00:17:00,080 --> 00:17:03,360
+But if you get it from this angle — for\h
+example, we have a bad edge — rotate\h\h
+
+269
+00:17:03,360 --> 00:17:06,880
+to the side where you know the slot\h
+you’re solving into is in the front.
+
+270
+00:17:06,880 --> 00:17:09,920
+And then just do the solution to that pair.
+
+271
+00:17:09,920 --> 00:17:11,440
+And if you ever get to the point where there\h\h
+
+272
+00:17:11,440 --> 00:17:14,720
+is no standard case — just look\h
+for a pair you’re solving into.
+
+273
+00:17:14,720 --> 00:17:16,080
+This edge is in the wrong slot,\h\h
+
+274
+00:17:16,080 --> 00:17:20,080
+so just take it out so that you can\h
+work on this standard case right now.
+
+275
+00:17:20,080 --> 00:17:22,720
+However, if you want to practice\h
+this more effectively, you can\h\h
+
+276
+00:17:22,720 --> 00:17:26,480
+check out cube.academy — because I\h
+have an overview of all the cases.
+
+277
+00:17:26,480 --> 00:17:31,280
+But even better — there’s a free PDF\h
+with setup moves for each case and all\h\h
+
+278
+00:17:31,280 --> 00:17:35,760
+of the solutions we’re going to take\h
+a look at in the Intuitive F2L videos.
+
+279
+00:17:35,760 --> 00:17:39,280
+So if you ever get to the point where\h
+you want to expand your F2L knowledge,\h\h
+
+280
+00:17:39,280 --> 00:17:43,520
+you can see the Intuitive F2L\h
+video playlist on screen right now.
+
+281
+00:17:43,520 --> 00:17:45,200
+Oh yeah — and buy my cube.
+
+282
+00:17:45,200 --> 00:17:46,800
+Discount code: CUBEHEAD.
+
+283
+00:17:46,800 --> 00:17:48,640
+Huge discount.
+
+284
+00:17:48,640 --> 00:17:49,695
+See you guys. ✌️
+

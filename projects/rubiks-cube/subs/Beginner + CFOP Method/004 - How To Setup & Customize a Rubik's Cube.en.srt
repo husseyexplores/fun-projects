@@ -1,0 +1,992 @@
+1
+00:00:00,080 --> 00:00:04,359
+there are four ways you can customize
+
+2
+00:00:01,880 --> 00:00:06,160
+the way you want your Speed Cube to feel
+
+3
+00:00:04,359 --> 00:00:08,160
+and while it may seem like each new
+
+4
+00:00:06,160 --> 00:00:10,160
+flagship Speed Cube comes with its own
+
+5
+00:00:08,160 --> 00:00:12,360
+new customization system some of which
+
+6
+00:00:10,160 --> 00:00:15,240
+are very confusing I'm looking at you
+
+7
+00:00:12,360 --> 00:00:17,000
+tenun V2 these systems all accomplish
+
+8
+00:00:15,240 --> 00:00:18,920
+the same things in the end so as long as
+
+9
+00:00:17,000 --> 00:00:21,000
+you understand how each of these
+
+10
+00:00:18,920 --> 00:00:22,840
+customization options work then you'll
+
+11
+00:00:21,000 --> 00:00:24,920
+be able to quickly learn to customize
+
+12
+00:00:22,840 --> 00:00:27,279
+any new Cube that you get the first
+
+13
+00:00:24,920 --> 00:00:29,599
+thing to know about is the screw depth
+
+14
+00:00:27,279 --> 00:00:31,720
+this also goes by axis distance or
+
+15
+00:00:29,599 --> 00:00:33,719
+Center piece travel I don't know why
+
+16
+00:00:31,720 --> 00:00:36,239
+there's no standard name for this but if
+
+17
+00:00:33,719 --> 00:00:38,160
+you see any of these words then this is
+
+18
+00:00:36,239 --> 00:00:39,800
+probably what they're talking about the
+
+19
+00:00:38,160 --> 00:00:41,800
+way to adjust the setting is by popping
+
+20
+00:00:39,800 --> 00:00:43,800
+out a center cap and if you see a screw
+
+21
+00:00:41,800 --> 00:00:45,239
+head then this is it sometimes there's
+
+22
+00:00:43,800 --> 00:00:46,960
+more than just the screw head and we'll
+
+23
+00:00:45,239 --> 00:00:48,840
+talk about that later but if you don't
+
+24
+00:00:46,960 --> 00:00:50,840
+see a screw then there are usually two
+
+25
+00:00:48,840 --> 00:00:52,520
+customization systems in here and it
+
+26
+00:00:50,840 --> 00:00:54,320
+usually is the thing closer to the
+
+27
+00:00:52,520 --> 00:00:56,320
+middle and to be sure make sure you
+
+28
+00:00:54,320 --> 00:00:58,519
+check the instruction booklet as long as
+
+29
+00:00:56,320 --> 00:01:00,559
+you can read Chinese or just flip it
+
+30
+00:00:58,519 --> 00:01:02,199
+over for a screw it's clockwise to
+
+31
+00:01:00,559 --> 00:01:04,159
+tighten it and counterclockwise to
+
+32
+00:01:02,199 --> 00:01:06,040
+loosen it and for a different system
+
+33
+00:01:04,159 --> 00:01:08,159
+check the instructions for how it works
+
+34
+00:01:06,040 --> 00:01:10,680
+what the screw depth does is it changes
+
+35
+00:01:08,159 --> 00:01:12,119
+how much each piece is allowed to move
+
+36
+00:01:10,680 --> 00:01:14,159
+the main thing you want to look at when
+
+37
+00:01:12,119 --> 00:01:15,799
+adjusting the screw depth is the corner
+
+38
+00:01:14,159 --> 00:01:17,520
+cutting you can test different amounts
+
+39
+00:01:15,799 --> 00:01:20,119
+of corner cutting as I'm showing here
+
+40
+00:01:17,520 --> 00:01:21,720
+and see whether it's easier or harder or
+
+41
+00:01:20,119 --> 00:01:23,680
+just not even possible on certain
+
+42
+00:01:21,720 --> 00:01:26,159
+settings usually the corner cutting is
+
+43
+00:01:23,680 --> 00:01:27,799
+better when the cube is looser but if
+
+44
+00:01:26,159 --> 00:01:29,439
+you make the cube too loose you'll also
+
+45
+00:01:27,799 --> 00:01:31,240
+have to start worrying about pops and
+
+46
+00:01:29,439 --> 00:01:33,520
+corner twists and the cube just
+
+47
+00:01:31,240 --> 00:01:36,159
+generally feeling very
+
+48
+00:01:33,520 --> 00:01:38,119
+flimsy on newer cubes a piece popping
+
+49
+00:01:36,159 --> 00:01:40,280
+out of the cube during a solve is not
+
+50
+00:01:38,119 --> 00:01:42,280
+very likely but can happen if your cube
+
+51
+00:01:40,280 --> 00:01:43,840
+is too loose what's more likely is
+
+52
+00:01:42,280 --> 00:01:45,479
+Corner twists and this isn't really
+
+53
+00:01:43,840 --> 00:01:47,399
+something you should worry about as you
+
+54
+00:01:45,479 --> 00:01:49,040
+are changing the settings of your Cube
+
+55
+00:01:47,399 --> 00:01:51,119
+but once you find the settings you like
+
+56
+00:01:49,040 --> 00:01:53,040
+then go do a bunch of solves and if this
+
+57
+00:01:51,119 --> 00:01:55,119
+happens very often then you should
+
+58
+00:01:53,040 --> 00:01:57,119
+tighten it you'll also want every side
+
+59
+00:01:55,119 --> 00:01:58,799
+of the cube to have the same screw depth
+
+60
+00:01:57,119 --> 00:02:00,680
+which is easy if there is a number
+
+61
+00:01:58,799 --> 00:02:02,399
+system but if there are screws it can be
+
+62
+00:02:00,680 --> 00:02:04,520
+hard to tell if the sides are even so
+
+63
+00:02:02,399 --> 00:02:06,280
+what I do is I pull apart at the edges
+
+64
+00:02:04,520 --> 00:02:08,000
+and push in on the other side and this
+
+65
+00:02:06,280 --> 00:02:10,239
+Compares blue and green here where you
+
+66
+00:02:08,000 --> 00:02:11,520
+can see that green is a lot looser and
+
+67
+00:02:10,239 --> 00:02:13,959
+this is what it would look like for two
+
+68
+00:02:11,520 --> 00:02:15,879
+sides that are roughly even the next
+
+69
+00:02:13,959 --> 00:02:17,920
+setting is the spring strength or
+
+70
+00:02:15,879 --> 00:02:20,040
+compression or tension basically
+
+71
+00:02:17,920 --> 00:02:21,959
+anything to do with springs now spring
+
+72
+00:02:20,040 --> 00:02:24,160
+customization is not available in every
+
+73
+00:02:21,959 --> 00:02:25,920
+single Cube if it is available it's
+
+74
+00:02:24,160 --> 00:02:28,000
+usually the setting under the center cap
+
+75
+00:02:25,920 --> 00:02:29,640
+that is closer to the outside and this
+
+76
+00:02:28,000 --> 00:02:31,280
+works differently on pretty much every
+
+77
+00:02:29,640 --> 00:02:33,480
+sing Le Cube so you'll have to go read
+
+78
+00:02:31,280 --> 00:02:35,599
+the instructions or watch my review on
+
+79
+00:02:33,480 --> 00:02:37,680
+that Cube where I show how it works the
+
+80
+00:02:35,599 --> 00:02:40,080
+purpose of the springs in the cube is to
+
+81
+00:02:37,680 --> 00:02:42,040
+not allow all the pieces to move freely
+
+82
+00:02:40,080 --> 00:02:44,159
+within the space that they can move
+
+83
+00:02:42,040 --> 00:02:46,159
+instead the force of the spring pulls
+
+84
+00:02:44,159 --> 00:02:48,560
+all of the pieces into the center so
+
+85
+00:02:46,159 --> 00:02:50,040
+it's almost like gravity on the cube and
+
+86
+00:02:48,560 --> 00:02:52,840
+when you change the strength of the
+
+87
+00:02:50,040 --> 00:02:54,800
+Springs it changes how strong this force
+
+88
+00:02:52,840 --> 00:02:57,040
+is and what makes this different from
+
+89
+00:02:54,800 --> 00:02:59,400
+the screw depth is it doesn't change how
+
+90
+00:02:57,040 --> 00:03:01,360
+far the pieces can move only how easily
+
+91
+00:02:59,400 --> 00:03:03,360
+it can move move within that space if
+
+92
+00:03:01,360 --> 00:03:05,319
+you have a cube without Springs then the
+
+93
+00:03:03,360 --> 00:03:07,640
+pieces can freely move wherever they
+
+94
+00:03:05,319 --> 00:03:09,440
+want however the cube won't fall apart
+
+95
+00:03:07,640 --> 00:03:11,200
+because the screws are holding it all
+
+96
+00:03:09,440 --> 00:03:14,280
+together and somehow even without
+
+97
+00:03:11,200 --> 00:03:17,519
+Springs a cube can still corner cut but
+
+98
+00:03:14,280 --> 00:03:19,599
+the pieces will jiggle around so it has
+
+99
+00:03:17,519 --> 00:03:21,519
+some overlapping effects with the screw
+
+100
+00:03:19,599 --> 00:03:23,480
+depth but the main thing that it does is
+
+101
+00:03:21,519 --> 00:03:25,400
+it affects the flexibility of how this
+
+102
+00:03:23,480 --> 00:03:27,200
+Cube feels if you make the Springs
+
+103
+00:03:25,400 --> 00:03:28,840
+stronger the cube will feel more stable
+
+104
+00:03:27,200 --> 00:03:30,799
+and if you make the Springs weaker then
+
+105
+00:03:28,840 --> 00:03:32,040
+the cube will feel more flexible so
+
+106
+00:03:30,799 --> 00:03:34,000
+you'll just want to set this one
+
+107
+00:03:32,040 --> 00:03:35,879
+depending on your preferences because
+
+108
+00:03:34,000 --> 00:03:38,080
+neither stable nor flexible is
+
+109
+00:03:35,879 --> 00:03:39,879
+necessarily better than the other oh and
+
+110
+00:03:38,080 --> 00:03:41,560
+if you have an older system you can
+
+111
+00:03:39,879 --> 00:03:43,400
+technically change this but you'll need
+
+112
+00:03:41,560 --> 00:03:45,120
+a different set of Springs you'll have
+
+113
+00:03:43,400 --> 00:03:47,000
+to take out the screw in Springs and
+
+114
+00:03:45,120 --> 00:03:49,640
+switch in different Springs which is a
+
+115
+00:03:47,000 --> 00:03:51,599
+very tedious process next you can also
+
+116
+00:03:49,640 --> 00:03:53,400
+customize the magnet strength this
+
+117
+00:03:51,599 --> 00:03:55,799
+setting is usually found on the outside
+
+118
+00:03:53,400 --> 00:03:57,439
+of the cube on the edge pieces each
+
+119
+00:03:55,799 --> 00:03:59,439
+system looks a little different but they
+
+120
+00:03:57,439 --> 00:04:02,159
+generally are pretty straightforward and
+
+121
+00:03:59,439 --> 00:04:03,480
+again some cubes don't have this system
+
+122
+00:04:02,159 --> 00:04:05,360
+one thing that it does is it can
+
+123
+00:04:03,480 --> 00:04:07,480
+perfectly align the layers on each of
+
+124
+00:04:05,360 --> 00:04:09,560
+your turns now this mainly affects flick
+
+125
+00:04:07,480 --> 00:04:11,439
+layers as if you're turning the sides
+
+126
+00:04:09,560 --> 00:04:12,640
+here your hand has full control and it
+
+127
+00:04:11,439 --> 00:04:14,560
+doesn't really matter that there are
+
+128
+00:04:12,640 --> 00:04:16,199
+magnets the other thing and I would say
+
+129
+00:04:14,560 --> 00:04:18,040
+the more important thing that it does is
+
+130
+00:04:16,199 --> 00:04:20,079
+it stabilizes any layers that you are
+
+131
+00:04:18,040 --> 00:04:21,680
+not holding as you do turns you're not
+
+132
+00:04:20,079 --> 00:04:23,600
+perfectly holding the rest of the cube
+
+133
+00:04:21,680 --> 00:04:26,000
+that isn't turning and sometimes it can
+
+134
+00:04:23,600 --> 00:04:27,960
+miss aign on a non-magnetic Cube making
+
+135
+00:04:26,000 --> 00:04:29,880
+some of your turns harder however the
+
+136
+00:04:27,960 --> 00:04:31,240
+magnets really help hold the cube in it
+
+137
+00:04:29,880 --> 00:04:33,440
+Cube shape so you don't have to use
+
+138
+00:04:31,240 --> 00:04:35,360
+Corner cutting too much the magnets can
+
+139
+00:04:33,440 --> 00:04:37,039
+also affect the speed of the cube as of
+
+140
+00:04:35,360 --> 00:04:39,120
+course if you have stronger magnets then
+
+141
+00:04:37,039 --> 00:04:40,759
+the layers will click into place better
+
+142
+00:04:39,120 --> 00:04:42,840
+and therefore you need more Force to get
+
+143
+00:04:40,759 --> 00:04:44,600
+a turn started they can also especially
+
+144
+00:04:42,840 --> 00:04:46,240
+slow down the slice layers because as
+
+145
+00:04:44,600 --> 00:04:48,360
+you turn this you're going across two
+
+146
+00:04:46,240 --> 00:04:50,039
+layers of magnets at once which means
+
+147
+00:04:48,360 --> 00:04:52,080
+that these turns can be harder if your
+
+148
+00:04:50,039 --> 00:04:54,639
+magnet strength is too high my advice
+
+149
+00:04:52,080 --> 00:04:57,639
+for magnets is to only make the magnets
+
+150
+00:04:54,639 --> 00:04:59,840
+as strong as they need to be but not any
+
+151
+00:04:57,639 --> 00:05:01,440
+stronger the reason for this is while it
+
+152
+00:04:59,840 --> 00:05:03,199
+is true that stronger magnets will help
+
+153
+00:05:01,440 --> 00:05:05,160
+the turns align a little better and
+
+154
+00:05:03,199 --> 00:05:07,280
+weaker magnets won't when you are
+
+155
+00:05:05,160 --> 00:05:09,639
+turning very fast that doesn't really
+
+156
+00:05:07,280 --> 00:05:11,639
+affect things I don't think having the
+
+157
+00:05:09,639 --> 00:05:13,800
+layers be able to align perfectly really
+
+158
+00:05:11,639 --> 00:05:15,440
+helps with mistakes much what's more
+
+159
+00:05:13,800 --> 00:05:17,000
+important is not feeling like the cube
+
+160
+00:05:15,440 --> 00:05:18,840
+is flimsy while you're turning and that
+
+161
+00:05:17,000 --> 00:05:21,199
+the magnets aren't so strong that they
+
+162
+00:05:18,840 --> 00:05:24,000
+control the cube more than you do and
+
+163
+00:05:21,199 --> 00:05:25,880
+finally there is lube or lubricant I
+
+164
+00:05:24,000 --> 00:05:27,800
+usually start by adding weight one from
+
+165
+00:05:25,880 --> 00:05:29,479
+Speed Cube shop as it lasts a long time
+
+166
+00:05:27,800 --> 00:05:31,800
+and keeps your Cube feeling good I have
+
+167
+00:05:29,479 --> 00:05:33,840
+a video on exactly how I do this and at
+
+168
+00:05:31,800 --> 00:05:35,800
+the time I used weight 5 but I think I
+
+169
+00:05:33,840 --> 00:05:37,440
+prefer weight one now as I've changed my
+
+170
+00:05:35,800 --> 00:05:39,840
+preferences to like slightly faster
+
+171
+00:05:37,440 --> 00:05:41,560
+cubes and if it's for a cube that is
+
+172
+00:05:39,840 --> 00:05:43,479
+pretty much too fast already then this
+
+173
+00:05:41,560 --> 00:05:44,880
+might just be all I need but for cubes
+
+174
+00:05:43,479 --> 00:05:46,919
+that start out a little slower I'll
+
+175
+00:05:44,880 --> 00:05:48,360
+often add something else as well I add
+
+176
+00:05:46,919 --> 00:05:50,680
+Martian if I want the cube to be a
+
+177
+00:05:48,360 --> 00:05:52,120
+little bit faster lunar is like Martian
+
+178
+00:05:50,680 --> 00:05:54,280
+but it just makes the Cube even faster
+
+179
+00:05:52,120 --> 00:05:55,840
+than that and stardust makes my cubes
+
+180
+00:05:54,280 --> 00:05:57,080
+faster than the speed of light and you
+
+181
+00:05:55,840 --> 00:05:59,000
+don't really need a guide on how to
+
+182
+00:05:57,080 --> 00:06:00,880
+apply these it says right here just six
+
+183
+00:05:59,000 --> 00:06:04,800
+drops breaking can enjoy and all you got
+
+184
+00:06:00,880 --> 00:06:08,520
+to do is just drip it into the
+
+185
+00:06:04,800 --> 00:06:10,400
+cube like that but I mainly use Stardust
+
+186
+00:06:08,520 --> 00:06:12,720
+for bigger cubes as I want these just to
+
+187
+00:06:10,400 --> 00:06:15,080
+be as fast as possible you'll use Lube
+
+188
+00:06:12,720 --> 00:06:17,000
+mainly to control the speed of the cube
+
+189
+00:06:15,080 --> 00:06:19,440
+it can also affect the feel of it a
+
+190
+00:06:17,000 --> 00:06:21,400
+little bit and by feel I mean like the
+
+191
+00:06:19,440 --> 00:06:23,160
+texture of the insides when you turn the
+
+192
+00:06:21,400 --> 00:06:25,160
+cube I don't really care about that part
+
+193
+00:06:23,160 --> 00:06:26,919
+so I don't know much about it so for me
+
+194
+00:06:25,160 --> 00:06:29,319
+Lube is just controlling if the cube
+
+195
+00:06:26,919 --> 00:06:31,000
+turns fast or slow and keep in mind the
+
+196
+00:06:29,319 --> 00:06:32,639
+fast fter you make your Cube the more
+
+197
+00:06:31,000 --> 00:06:34,800
+often you'll have to relbe it to keep
+
+198
+00:06:32,639 --> 00:06:36,759
+that speed now with all these options it
+
+199
+00:06:34,800 --> 00:06:38,800
+can be overwhelming how you're going to
+
+200
+00:06:36,759 --> 00:06:40,680
+approach this here is the order that I
+
+201
+00:06:38,800 --> 00:06:42,319
+recommend going in work on the screw
+
+202
+00:06:40,680 --> 00:06:44,400
+depth first because this affects the
+
+203
+00:06:42,319 --> 00:06:46,560
+most important things such as popping
+
+204
+00:06:44,400 --> 00:06:48,479
+Corner twisting and Corner cutting think
+
+205
+00:06:46,560 --> 00:06:50,840
+about screw depth as setting the limit
+
+206
+00:06:48,479 --> 00:06:52,360
+on what your Cube can and cannot do and
+
+207
+00:06:50,840 --> 00:06:54,479
+then everything else is a minor
+
+208
+00:06:52,360 --> 00:06:55,919
+adjustment within that next set the
+
+209
+00:06:54,479 --> 00:06:57,840
+spring compression to give you the type
+
+210
+00:06:55,919 --> 00:07:00,120
+of flexibility that you want whether you
+
+211
+00:06:57,840 --> 00:07:02,360
+want a more flexible or a more stable
+
+212
+00:07:00,120 --> 00:07:04,240
+Cube then set the magnet strength in a
+
+213
+00:07:02,360 --> 00:07:05,720
+way that complement this and don't just
+
+214
+00:07:04,240 --> 00:07:07,360
+set it to what makes the magnets feel
+
+215
+00:07:05,720 --> 00:07:08,560
+nice you'll want to do fast turns to
+
+216
+00:07:07,360 --> 00:07:10,360
+help you determine if the magnet
+
+217
+00:07:08,560 --> 00:07:11,720
+settings are good because if the magnets
+
+218
+00:07:10,360 --> 00:07:13,360
+are too strong they can restrict your
+
+219
+00:07:11,720 --> 00:07:15,360
+turning and if they are too weak then
+
+220
+00:07:13,360 --> 00:07:16,919
+your Cube won't feel stable and then
+
+221
+00:07:15,360 --> 00:07:18,639
+apply Lube in a way that fits your
+
+222
+00:07:16,919 --> 00:07:21,400
+turning style whether you want this Cube
+
+223
+00:07:18,639 --> 00:07:23,639
+to be faster or slower oh and why did I
+
+224
+00:07:21,400 --> 00:07:25,840
+say the tangin V2 system was bad well
+
+225
+00:07:23,639 --> 00:07:28,520
+that's because there's a screw and a
+
+226
+00:07:25,840 --> 00:07:30,440
+number system both for screw depth and
+
+227
+00:07:28,520 --> 00:07:32,520
+this doesn't make any sense because the
+
+228
+00:07:30,440 --> 00:07:34,000
+whole point of the number system is to
+
+229
+00:07:32,520 --> 00:07:36,039
+prevent you from getting inconsistent
+
+230
+00:07:34,000 --> 00:07:38,479
+screw settings but you still have a
+
+231
+00:07:36,039 --> 00:07:40,879
+screw so you can still mess it up in the
+
+232
+00:07:38,479 --> 00:07:42,879
+core you can only adjust the screws and
+
+233
+00:07:40,879 --> 00:07:45,400
+the Springs yet there are three
+
+234
+00:07:42,879 --> 00:07:47,400
+different customization settings in here
+
+235
+00:07:45,400 --> 00:07:49,479
+that makes no sense if you're wondering
+
+236
+00:07:47,400 --> 00:07:51,000
+about the specific Cube that you have or
+
+237
+00:07:49,479 --> 00:07:52,680
+you're wondering which settings I use
+
+238
+00:07:51,000 --> 00:07:54,720
+for any Cube then you can watch the
+
+239
+00:07:52,680 --> 00:07:56,240
+separate review I have on that Cube
+
+240
+00:07:54,720 --> 00:07:58,159
+assuming I've made a review on it
+
+241
+00:07:56,240 --> 00:08:00,080
+usually if a cube isn't that great then
+
+242
+00:07:58,159 --> 00:08:01,599
+I don't make a review on it so yeah if
+
+243
+00:08:00,080 --> 00:08:03,360
+there's no review on it that's how you
+
+244
+00:08:01,599 --> 00:08:05,080
+know your Cube sucks just kidding don't
+
+245
+00:08:03,360 --> 00:08:06,599
+get mad at me anyway if you have any
+
+246
+00:08:05,080 --> 00:08:08,520
+more questions then feel free to leave
+
+247
+00:08:06,599 --> 00:08:12,680
+it in the comments thanks for watching
+
+248
+00:08:08,520 --> 00:08:12,680
+and I'll see you all next time
+

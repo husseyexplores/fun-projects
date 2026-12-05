@@ -1,0 +1,1136 @@
+1
+00:00:01,160 --> 00:00:04,440
+the cross can always be done in eight
+
+2
+00:00:02,760 --> 00:00:06,000
+moves or less at least that's what I
+
+3
+00:00:04,440 --> 00:00:07,520
+heard if you have trouble solving the
+
+4
+00:00:06,000 --> 00:00:08,960
+cross efficiently then I'm here to help
+
+5
+00:00:07,520 --> 00:00:10,400
+you first of all make sure you're
+
+6
+00:00:08,960 --> 00:00:12,040
+solving the cross on the bottom every
+
+7
+00:00:10,400 --> 00:00:13,480
+time if you do it on the top that will
+
+8
+00:00:12,040 --> 00:00:14,960
+slow you down because you won't be able
+
+9
+00:00:13,480 --> 00:00:16,840
+to look ahead into your first pair as
+
+10
+00:00:14,960 --> 00:00:18,520
+easily and you'll have to do a rotation
+
+11
+00:00:16,840 --> 00:00:20,359
+after you finish the cross so please
+
+12
+00:00:18,520 --> 00:00:21,600
+make sure you do the cross on the bottom
+
+13
+00:00:20,359 --> 00:00:23,359
+and now that we've gotten that out of
+
+14
+00:00:21,600 --> 00:00:26,240
+the way here are seven tips to help you
+
+15
+00:00:23,359 --> 00:00:29,000
+with your cross number one ignore the
+
+16
+00:00:26,240 --> 00:00:30,720
+center pieces so this is a very basic
+
+17
+00:00:29,000 --> 00:00:32,320
+idea but I still see a lot of people do
+
+18
+00:00:30,720 --> 00:00:34,559
+it so you have to make sure that you
+
+19
+00:00:32,320 --> 00:00:36,800
+solve the cross and then align all of
+
+20
+00:00:34,559 --> 00:00:38,920
+the colors so for example here we have
+
+21
+00:00:36,800 --> 00:00:40,480
+blue with the blue Center here and here
+
+22
+00:00:38,920 --> 00:00:42,640
+we have orange with the orange Center
+
+23
+00:00:40,480 --> 00:00:44,320
+here so what that means is blue goes to
+
+24
+00:00:42,640 --> 00:00:46,480
+the right of orange so instead of
+
+25
+00:00:44,320 --> 00:00:48,960
+solving orange taking out blue and then
+
+26
+00:00:46,480 --> 00:00:50,920
+inserting blue like that instead you can
+
+27
+00:00:48,960 --> 00:00:52,399
+just solve blue and then move it over
+
+28
+00:00:50,920 --> 00:00:53,960
+like that now that seems a little bit
+
+29
+00:00:52,399 --> 00:00:55,840
+obvious but then if you don't plan out
+
+30
+00:00:53,960 --> 00:00:57,879
+your entire cross during inspection what
+
+31
+00:00:55,840 --> 00:00:59,359
+people tend to do is take pieces out and
+
+32
+00:00:57,879 --> 00:01:01,079
+reinsert them on top of the correct
+
+33
+00:00:59,359 --> 00:01:03,039
+Center what you should do instead is
+
+34
+00:01:01,079 --> 00:01:04,439
+solve the entire cross and then align
+
+35
+00:01:03,039 --> 00:01:06,400
+all of them with the
+
+36
+00:01:04,439 --> 00:01:07,720
+center all right so here's the same
+
+37
+00:01:06,400 --> 00:01:09,920
+cross again and we'll do the entire
+
+38
+00:01:07,720 --> 00:01:11,080
+cross this time so here's orange and to
+
+39
+00:01:09,920 --> 00:01:12,840
+the right of orange if you check the
+
+40
+00:01:11,080 --> 00:01:14,600
+centers should be blue so blue can go
+
+41
+00:01:12,840 --> 00:01:16,560
+here and to the right of blue should be
+
+42
+00:01:14,600 --> 00:01:18,520
+red and lastly we have green which goes
+
+43
+00:01:16,560 --> 00:01:20,240
+to the right of red now let's do that
+
+44
+00:01:18,520 --> 00:01:23,000
+entire cross solution so insert the blue
+
+45
+00:01:20,240 --> 00:01:25,280
+one insert the red one and then insert
+
+46
+00:01:23,000 --> 00:01:27,400
+the green one into
+
+47
+00:01:25,280 --> 00:01:30,400
+here and then after we have solved the
+
+48
+00:01:27,400 --> 00:01:33,079
+cross you're going to line it number two
+
+49
+00:01:30,400 --> 00:01:35,320
+the three move insert so the three move
+
+50
+00:01:33,079 --> 00:01:37,880
+insert is when you have a cross Edge
+
+51
+00:01:35,320 --> 00:01:39,840
+like this in the top layer so white is
+
+52
+00:01:37,880 --> 00:01:41,720
+facing to the side not to the top and
+
+53
+00:01:39,840 --> 00:01:42,840
+then it needs to go over here and you
+
+54
+00:01:41,720 --> 00:01:45,439
+can do
+
+55
+00:01:42,840 --> 00:01:46,640
+this so going over here if the cross
+
+56
+00:01:45,439 --> 00:01:48,200
+Edge was on the right side instead you
+
+57
+00:01:46,640 --> 00:01:50,159
+just do the same thing with your right
+
+58
+00:01:48,200 --> 00:01:51,560
+hand so this is something you want to
+
+59
+00:01:50,159 --> 00:01:53,119
+look out for during inspection if you
+
+60
+00:01:51,560 --> 00:01:54,920
+can do three cross edges easily and the
+
+61
+00:01:53,119 --> 00:01:56,719
+last one just ends up like this then no
+
+62
+00:01:54,920 --> 00:01:58,039
+problem you can do this very quickly and
+
+63
+00:01:56,719 --> 00:02:01,520
+it doesn't even feel like three moves
+
+64
+00:01:58,039 --> 00:02:04,360
+because it's so fast number three use
+
+65
+00:02:01,520 --> 00:02:05,960
+one piece to insert another piece so you
+
+66
+00:02:04,360 --> 00:02:07,520
+can use the insertion of one piece in
+
+67
+00:02:05,960 --> 00:02:09,800
+order to insert another piece at the
+
+68
+00:02:07,520 --> 00:02:11,200
+same time and that usually happens when
+
+69
+00:02:09,800 --> 00:02:13,680
+you have a cross piece that can be
+
+70
+00:02:11,200 --> 00:02:15,440
+inserted in one move and so here we have
+
+71
+00:02:13,680 --> 00:02:17,280
+green solved so we want to solve blue to
+
+72
+00:02:15,440 --> 00:02:19,200
+right here now instead of doing blue
+
+73
+00:02:17,280 --> 00:02:20,840
+like that and then doing uh the red one
+
+74
+00:02:19,200 --> 00:02:23,360
+like this with the three mover that I
+
+75
+00:02:20,840 --> 00:02:25,440
+just talked about instead you can put
+
+76
+00:02:23,360 --> 00:02:26,920
+the red one on top of the blue one here
+
+77
+00:02:25,440 --> 00:02:28,040
+and then move it down like that so that
+
+78
+00:02:26,920 --> 00:02:29,959
+is just a pattern you'll have to
+
+79
+00:02:28,040 --> 00:02:31,400
+recognize during inspection uh that
+
+80
+00:02:29,959 --> 00:02:33,720
+you'll see over and over so you'll be
+
+81
+00:02:31,400 --> 00:02:36,120
+able to become very comfortable with it
+
+82
+00:02:33,720 --> 00:02:38,160
+number four don't move the piece move
+
+83
+00:02:36,120 --> 00:02:40,120
+the cross so here let's take a look at
+
+84
+00:02:38,160 --> 00:02:41,720
+this cross we have all of the pieces
+
+85
+00:02:40,120 --> 00:02:43,519
+done except for the blue one now how
+
+86
+00:02:41,720 --> 00:02:45,959
+should we insert this so there's two
+
+87
+00:02:43,519 --> 00:02:48,480
+ways of going about it one is to remove
+
+88
+00:02:45,959 --> 00:02:51,120
+the blue piece from the bottom layers
+
+89
+00:02:48,480 --> 00:02:52,480
+and then insert it with F2 now that's
+
+90
+00:02:51,120 --> 00:02:54,120
+okay but a better way to do it is
+
+91
+00:02:52,480 --> 00:02:55,840
+instead of moving the blue piece let's
+
+92
+00:02:54,120 --> 00:02:57,360
+move the entire cross cuz you know you
+
+93
+00:02:55,840 --> 00:03:00,560
+can get the blue piece into here in one
+
+94
+00:02:57,360 --> 00:03:02,080
+move so you can just move the cross over
+
+95
+00:03:00,560 --> 00:03:03,720
+get the blue piece in there and then
+
+96
+00:03:02,080 --> 00:03:05,959
+move the cross
+
+97
+00:03:03,720 --> 00:03:07,680
+back now let's take another example and
+
+98
+00:03:05,959 --> 00:03:09,120
+try to apply these Concepts so here
+
+99
+00:03:07,680 --> 00:03:11,120
+again there are three solved and we want
+
+100
+00:03:09,120 --> 00:03:13,080
+to solve the red one it needs to go over
+
+101
+00:03:11,120 --> 00:03:15,120
+here so the thing you shouldn't do which
+
+102
+00:03:13,080 --> 00:03:17,959
+is the most obvious thing actually is to
+
+103
+00:03:15,120 --> 00:03:20,080
+take it out like that and then insert it
+
+104
+00:03:17,959 --> 00:03:22,080
+like that so there are two better ways
+
+105
+00:03:20,080 --> 00:03:24,080
+to insert this actually one of them is
+
+106
+00:03:22,080 --> 00:03:25,840
+what I've just talked about to move the
+
+107
+00:03:24,080 --> 00:03:28,560
+cross so you can get the red into the
+
+108
+00:03:25,840 --> 00:03:30,799
+empty spot and then move the cross back
+
+109
+00:03:28,560 --> 00:03:32,400
+and the last way that is also good is to
+
+110
+00:03:30,799 --> 00:03:34,560
+use what I talked about earlier which is
+
+111
+00:03:32,400 --> 00:03:37,040
+using one piece to insert another piece
+
+112
+00:03:34,560 --> 00:03:39,799
+so uh you can move the blue piece uh
+
+113
+00:03:37,040 --> 00:03:43,040
+over like this and then insert the red
+
+114
+00:03:39,799 --> 00:03:43,040
+and then put the blue piece
+
+115
+00:03:50,840 --> 00:03:56,519
+back number five plan out the entire
+
+116
+00:03:53,959 --> 00:03:57,879
+cross during inspection so ideally you
+
+117
+00:03:56,519 --> 00:04:00,000
+want to be able to plan out the entire
+
+118
+00:03:57,879 --> 00:04:01,519
+cross during inspection and not rely on
+
+119
+00:04:00,000 --> 00:04:03,599
+looking at the pieces in order to do the
+
+120
+00:04:01,519 --> 00:04:05,000
+cross anymore of course this may not be
+
+121
+00:04:03,599 --> 00:04:06,439
+possible if you have not practiced the
+
+122
+00:04:05,000 --> 00:04:08,640
+other steps as much but once you have an
+
+123
+00:04:06,439 --> 00:04:11,200
+efficient cross then this should be very
+
+124
+00:04:08,640 --> 00:04:12,840
+easy to do with practice so the reason
+
+125
+00:04:11,200 --> 00:04:15,360
+that this is important is just like when
+
+126
+00:04:12,840 --> 00:04:16,440
+you look at f2l pairs you don't want to
+
+127
+00:04:15,360 --> 00:04:18,000
+think about the pair that you're
+
+128
+00:04:16,440 --> 00:04:19,519
+currently doing because that will hinder
+
+129
+00:04:18,000 --> 00:04:20,600
+your look ahead same thing goes for the
+
+130
+00:04:19,519 --> 00:04:21,840
+cross you don't want to think about the
+
+131
+00:04:20,600 --> 00:04:23,400
+cross because it'll hinder your look
+
+132
+00:04:21,840 --> 00:04:26,560
+ahead into the next step which is the
+
+133
+00:04:23,400 --> 00:04:28,400
+first F2 pair so here for example uh you
+
+134
+00:04:26,560 --> 00:04:30,759
+want to be able to do first pair and
+
+135
+00:04:28,400 --> 00:04:32,080
+your cross without a pause in between
+
+136
+00:04:30,759 --> 00:04:34,680
+and that is only possible if you can do
+
+137
+00:04:32,080 --> 00:04:37,440
+your cross um without thinking about it
+
+138
+00:04:34,680 --> 00:04:37,440
+so here we
+
+139
+00:04:37,800 --> 00:04:43,400
+go so first pair and the cross and um so
+
+140
+00:04:41,520 --> 00:04:44,800
+I can look ahead to my first pair during
+
+141
+00:04:43,400 --> 00:04:47,759
+the cross and that ensures that there's
+
+142
+00:04:44,800 --> 00:04:50,639
+no unnecessary pause in between number
+
+143
+00:04:47,759 --> 00:04:52,600
+six watch example solves so unlike
+
+144
+00:04:50,639 --> 00:04:54,520
+solving last layer cases or solving f2l
+
+145
+00:04:52,600 --> 00:04:56,320
+cases you can't really divide the cross
+
+146
+00:04:54,520 --> 00:04:58,120
+into cases which is why it's so hard to
+
+147
+00:04:56,320 --> 00:04:59,840
+teach uh it just takes a lot of
+
+148
+00:04:58,120 --> 00:05:00,960
+experience to be able to see enough cas
+
+149
+00:04:59,840 --> 00:05:02,320
+is that you can come up with a new
+
+150
+00:05:00,960 --> 00:05:03,759
+solution every time you get a different
+
+151
+00:05:02,320 --> 00:05:05,960
+cross cuz chances are you're not going
+
+152
+00:05:03,759 --> 00:05:07,000
+to get the same cross more than once uh
+
+153
+00:05:05,960 --> 00:05:08,440
+that's why it's important to watch
+
+154
+00:05:07,000 --> 00:05:10,360
+example solves so that you're not
+
+155
+00:05:08,440 --> 00:05:12,320
+looking at specific cross Solutions but
+
+156
+00:05:10,360 --> 00:05:14,360
+you're looking at the ideas that faster
+
+157
+00:05:12,320 --> 00:05:15,919
+cubers have with efficient crosses and
+
+158
+00:05:14,360 --> 00:05:18,120
+how you can achieve an efficient cross
+
+159
+00:05:15,919 --> 00:05:19,639
+just by learning what they have to say
+
+160
+00:05:18,120 --> 00:05:21,479
+and with that being said before we get
+
+161
+00:05:19,639 --> 00:05:23,800
+to our last tip here are some example
+
+162
+00:05:21,479 --> 00:05:25,960
+solves I will do a total of four example
+
+163
+00:05:23,800 --> 00:05:27,160
+solves and I will do only the cross so
+
+164
+00:05:25,960 --> 00:05:29,319
+if you try to come up with your own
+
+165
+00:05:27,160 --> 00:05:31,160
+Solution by doing the scramble before I
+
+166
+00:05:29,319 --> 00:05:32,600
+actually show my solution then I think
+
+167
+00:05:31,160 --> 00:05:34,039
+you'd be able to learn a lot more from
+
+168
+00:05:32,600 --> 00:05:35,560
+this all right so here's the first
+
+169
+00:05:34,039 --> 00:05:37,759
+scramble and remember to scramble white
+
+170
+00:05:35,560 --> 00:05:38,919
+top and green front so you can pause the
+
+171
+00:05:37,759 --> 00:05:40,919
+video now if you want to figure out your
+
+172
+00:05:38,919 --> 00:05:44,080
+own solution but I'm going to talk about
+
+173
+00:05:40,919 --> 00:05:46,160
+the solution now so I have red here and
+
+174
+00:05:44,080 --> 00:05:47,800
+green here uh green goes to the right of
+
+175
+00:05:46,160 --> 00:05:49,880
+red as you can see in the centers so I
+
+176
+00:05:47,800 --> 00:05:52,440
+will do RP Prime as my first move and
+
+177
+00:05:49,880 --> 00:05:56,319
+then I will do these two next so after
+
+178
+00:05:52,440 --> 00:05:58,280
+RP Prime I will probably do a d to avoid
+
+179
+00:05:56,319 --> 00:06:00,240
+a cube rotation then start to insert
+
+180
+00:05:58,280 --> 00:06:02,400
+orange over here uh because that goes
+
+181
+00:06:00,240 --> 00:06:04,639
+opposite of red now on the way down for
+
+182
+00:06:02,400 --> 00:06:06,639
+orange uh you should recognize this
+
+183
+00:06:04,639 --> 00:06:08,360
+pattern and see that I can put Blue on
+
+184
+00:06:06,639 --> 00:06:10,800
+top of orange and then continue going
+
+185
+00:06:08,360 --> 00:06:12,280
+down and insert blue then do a D2 to
+
+186
+00:06:10,800 --> 00:06:14,599
+finish the
+
+187
+00:06:12,280 --> 00:06:17,000
+cross so here's my solution again a
+
+188
+00:06:14,599 --> 00:06:17,000
+little bit
+
+189
+00:06:18,639 --> 00:06:23,759
+faster here's the second scramble first
+
+190
+00:06:21,720 --> 00:06:25,280
+of all blue is good so I don't
+
+191
+00:06:23,759 --> 00:06:26,759
+necessarily have to do blue first cuz
+
+192
+00:06:25,280 --> 00:06:28,000
+it's already aligned so I could do the
+
+193
+00:06:26,759 --> 00:06:29,919
+aligning of the Cross of the end and
+
+194
+00:06:28,000 --> 00:06:34,639
+then insert blue that's just an idea I
+
+195
+00:06:29,919 --> 00:06:37,039
+have right now um so I could insert
+
+196
+00:06:34,639 --> 00:06:38,319
+orange and green cuz orange goes to the
+
+197
+00:06:37,039 --> 00:06:40,319
+right of green like that so I could
+
+198
+00:06:38,319 --> 00:06:42,520
+insert orange and green like that and
+
+199
+00:06:40,319 --> 00:06:45,000
+then red also goes in so what I can do
+
+200
+00:06:42,520 --> 00:06:47,800
+is I know red needs to go over here uh
+
+201
+00:06:45,000 --> 00:06:49,880
+so I can take red out move the cross and
+
+202
+00:06:47,800 --> 00:06:51,560
+then put red back in So now that is
+
+203
+00:06:49,880 --> 00:06:54,080
+opposite orange and then just solve blue
+
+204
+00:06:51,560 --> 00:06:58,360
+last so align the cross and insert blue
+
+205
+00:06:54,080 --> 00:06:58,360
+so here it is again a little bit faster
+
+206
+00:07:02,800 --> 00:07:08,879
+all right here's the third scramble okay
+
+207
+00:07:05,240 --> 00:07:11,039
+so I have green already here blue here
+
+208
+00:07:08,879 --> 00:07:12,400
+um all right what I'm going to do is I
+
+209
+00:07:11,039 --> 00:07:14,520
+know that I'll have to do a d move at
+
+210
+00:07:12,400 --> 00:07:16,840
+some point to put the red one into the
+
+211
+00:07:14,520 --> 00:07:18,960
+left of green cuz red goes to the left
+
+212
+00:07:16,840 --> 00:07:21,280
+of green before I do that I know that
+
+213
+00:07:18,960 --> 00:07:22,879
+blue goes to the left of red so I can
+
+214
+00:07:21,280 --> 00:07:25,000
+move blue like that and now I'll have
+
+215
+00:07:22,879 --> 00:07:27,280
+blue to the left of red and I'll just
+
+216
+00:07:25,000 --> 00:07:30,360
+have to insert them both so orange goes
+
+217
+00:07:27,280 --> 00:07:32,440
+in last and I can align the cross over
+
+218
+00:07:30,360 --> 00:07:34,400
+here but the green over here red goes in
+
+219
+00:07:32,440 --> 00:07:37,440
+here blue goes in here lastly just do
+
+220
+00:07:34,400 --> 00:07:41,800
+orange so align the cross and do
+
+221
+00:07:37,440 --> 00:07:41,800
+orange so here it is again a little bit
+
+222
+00:07:44,720 --> 00:07:50,440
+faster and here's the last
+
+223
+00:07:47,000 --> 00:07:52,199
+scramble okay so uh orange is good red
+
+224
+00:07:50,440 --> 00:07:54,840
+is good cuz I can just go here across
+
+225
+00:07:52,199 --> 00:07:57,680
+from Orange and
+
+226
+00:07:54,840 --> 00:07:59,199
+uh so I know that blue uh will need to
+
+227
+00:07:57,680 --> 00:08:00,720
+go over here cuz it goes to the right of
+
+228
+00:07:59,199 --> 00:08:03,879
+Orange and green will need to go over
+
+229
+00:08:00,720 --> 00:08:05,400
+here so um there are a few ways I can
+
+230
+00:08:03,879 --> 00:08:06,720
+think of to do this so what I would
+
+231
+00:08:05,400 --> 00:08:08,280
+probably do just cuz it's the most
+
+232
+00:08:06,720 --> 00:08:10,879
+finger trick friendly is first of all
+
+233
+00:08:08,280 --> 00:08:12,639
+insert red then insert blue using the
+
+234
+00:08:10,879 --> 00:08:16,560
+three moves that I talked about so like
+
+235
+00:08:12,639 --> 00:08:19,800
+that and then for green lastly um I
+
+236
+00:08:16,560 --> 00:08:20,800
+would do D2 to bring it spot over and
+
+237
+00:08:19,800 --> 00:08:23,319
+then
+
+238
+00:08:20,800 --> 00:08:24,240
+do uh frime to put it in and then align
+
+239
+00:08:23,319 --> 00:08:28,879
+the
+
+240
+00:08:24,240 --> 00:08:28,879
+cross all right and faster
+
+241
+00:08:30,400 --> 00:08:33,279
+so of course there are a lot of example
+
+242
+00:08:31,800 --> 00:08:34,760
+solves out there to go watch a lot of
+
+243
+00:08:33,279 --> 00:08:36,320
+the best cubers in the world have done
+
+244
+00:08:34,760 --> 00:08:38,120
+example solves so you can go watch how
+
+245
+00:08:36,320 --> 00:08:40,120
+they do their across but you can only
+
+246
+00:08:38,120 --> 00:08:42,760
+get so much from watching so this leads
+
+247
+00:08:40,120 --> 00:08:45,320
+into the next Point number seven spend a
+
+248
+00:08:42,760 --> 00:08:46,720
+few minutes per day practicing so if you
+
+249
+00:08:45,320 --> 00:08:48,440
+really want to improve the cross you
+
+250
+00:08:46,720 --> 00:08:50,000
+just need to build up an intuition of
+
+251
+00:08:48,440 --> 00:08:51,440
+how the pieces interact with each other
+
+252
+00:08:50,000 --> 00:08:52,959
+and how you can manipulate them so that
+
+253
+00:08:51,440 --> 00:08:54,519
+you can get them to go in in a very few
+
+254
+00:08:52,959 --> 00:08:57,240
+number of
+
+255
+00:08:54,519 --> 00:08:58,920
+moves so what I used to do is just hand
+
+256
+00:08:57,240 --> 00:09:02,360
+scramble up the cube and see what I
+
+257
+00:08:58,920 --> 00:09:04,360
+would do with the cross and uh see what
+
+258
+00:09:02,360 --> 00:09:06,920
+Creative Solutions I can come up with so
+
+259
+00:09:04,360 --> 00:09:10,959
+for example here um orange green and
+
+260
+00:09:06,920 --> 00:09:13,560
+blue and red here so I could uh I could
+
+261
+00:09:10,959 --> 00:09:15,560
+do blue like this and then green like
+
+262
+00:09:13,560 --> 00:09:17,279
+this and then orange and then lastly
+
+263
+00:09:15,560 --> 00:09:18,800
+insert red like that so then you can
+
+264
+00:09:17,279 --> 00:09:20,800
+just scramble it up again and see how
+
+265
+00:09:18,800 --> 00:09:22,079
+you solve the cross and you only have to
+
+266
+00:09:20,800 --> 00:09:23,720
+do this for a few minutes every day it
+
+267
+00:09:22,079 --> 00:09:25,200
+doesn't take that much as long as you
+
+268
+00:09:23,720 --> 00:09:28,279
+keep practicing it so here I could do
+
+269
+00:09:25,200 --> 00:09:29,920
+orange then green and then uh insert
+
+270
+00:09:28,279 --> 00:09:33,240
+blue like this
+
+271
+00:09:29,920 --> 00:09:34,680
+and then insert red like that so it just
+
+272
+00:09:33,240 --> 00:09:37,040
+takes practice like this this is what I
+
+273
+00:09:34,680 --> 00:09:38,600
+did uh a few minutes per day a long time
+
+274
+00:09:37,040 --> 00:09:40,519
+ago back when I used to practice the
+
+275
+00:09:38,600 --> 00:09:41,959
+cross a lot and now once you get good at
+
+276
+00:09:40,519 --> 00:09:43,480
+it your cross Solutions will be as good
+
+277
+00:09:41,959 --> 00:09:45,720
+as the best in the world it doesn't take
+
+278
+00:09:43,480 --> 00:09:47,120
+so much as long as you really put time
+
+279
+00:09:45,720 --> 00:09:48,560
+into it and you really want to get
+
+280
+00:09:47,120 --> 00:09:50,000
+better at it and of course keep
+
+281
+00:09:48,560 --> 00:09:51,800
+practicing because if you don't practice
+
+282
+00:09:50,000 --> 00:09:53,200
+you won't improve and I hope your
+
+283
+00:09:51,800 --> 00:09:57,360
+improvement goes well thank you for
+
+284
+00:09:53,200 --> 00:09:57,360
+watching and I'll see you next time
+

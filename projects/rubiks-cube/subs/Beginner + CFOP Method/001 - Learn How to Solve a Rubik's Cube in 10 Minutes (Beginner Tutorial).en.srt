@@ -1,0 +1,1252 @@
+1
+00:00:00,719 --> 00:00:04,480
+so if you've never solved a cube before
+
+2
+00:00:02,240 --> 00:00:06,000
+it may seem impossibly hard but today
+
+3
+00:00:04,480 --> 00:00:07,919
+i'll be teaching you a method that i
+
+4
+00:00:06,000 --> 00:00:09,440
+used to teach many people who did not
+
+5
+00:00:07,919 --> 00:00:10,880
+believe they'd ever be able to solve the
+
+6
+00:00:09,440 --> 00:00:12,400
+cube and if anything along the way
+
+7
+00:00:10,880 --> 00:00:14,320
+becomes unclear and you need more
+
+8
+00:00:12,400 --> 00:00:15,599
+examples then you can check the example
+
+9
+00:00:14,320 --> 00:00:17,279
+solve which i have a link to in the
+
+10
+00:00:15,599 --> 00:00:20,880
+description with that being said it's
+
+11
+00:00:17,279 --> 00:00:20,880
+time for you to solve your first cube
+
+12
+00:00:21,439 --> 00:00:25,279
+so the first thing you do is find the
+
+13
+00:00:23,119 --> 00:00:26,640
+white center piece and hold that on top
+
+14
+00:00:25,279 --> 00:00:28,480
+next what you do is solve the white
+
+15
+00:00:26,640 --> 00:00:30,640
+cross but we also need the colors on the
+
+16
+00:00:28,480 --> 00:00:32,880
+side to line up so here's how you do it
+
+17
+00:00:30,640 --> 00:00:34,079
+find a white piece on the bottom layer
+
+18
+00:00:32,880 --> 00:00:36,000
+like this one
+
+19
+00:00:34,079 --> 00:00:37,600
+but not this one this one is a corner
+
+20
+00:00:36,000 --> 00:00:39,600
+piece it has three colors on it we want
+
+21
+00:00:37,600 --> 00:00:41,200
+these ones these edge ones in the middle
+
+22
+00:00:39,600 --> 00:00:43,040
+so we're going to take this one
+
+23
+00:00:41,200 --> 00:00:44,800
+make sure you have the white on top take
+
+24
+00:00:43,040 --> 00:00:46,640
+this piece from the bottom and just move
+
+25
+00:00:44,800 --> 00:00:48,239
+it along the bottom until you find that
+
+26
+00:00:46,640 --> 00:00:49,600
+it's underneath the correct colored
+
+27
+00:00:48,239 --> 00:00:52,160
+center because this one's white and
+
+28
+00:00:49,600 --> 00:00:53,920
+green and this one is a green center so
+
+29
+00:00:52,160 --> 00:00:55,600
+then what you do once it's there is just
+
+30
+00:00:53,920 --> 00:00:58,800
+move it up to the top by turning the
+
+31
+00:00:55,600 --> 00:01:00,320
+green face 180 degrees so basically just
+
+32
+00:00:58,800 --> 00:01:02,000
+do that until you solve the entire white
+
+33
+00:01:00,320 --> 00:01:03,440
+cross and these colors on the side also
+
+34
+00:01:02,000 --> 00:01:05,519
+line up but i'm going to show you what
+
+35
+00:01:03,440 --> 00:01:07,760
+might happen that will be a bit tricky
+
+36
+00:01:05,519 --> 00:01:10,000
+so here i have found a white and orange
+
+37
+00:01:07,760 --> 00:01:11,360
+piece so i will move it down along the
+
+38
+00:01:10,000 --> 00:01:13,840
+bottom until it's under the orange
+
+39
+00:01:11,360 --> 00:01:16,000
+center and then turn it 180 degrees
+
+40
+00:01:13,840 --> 00:01:17,439
+until it's on the top but these colors
+
+41
+00:01:16,000 --> 00:01:19,600
+should be switched so what you do in
+
+42
+00:01:17,439 --> 00:01:20,960
+this case is move this over to the side
+
+43
+00:01:19,600 --> 00:01:23,040
+here like this
+
+44
+00:01:20,960 --> 00:01:26,400
+and then turn the top
+
+45
+00:01:23,040 --> 00:01:28,720
+counterclockwise move this up here
+
+46
+00:01:26,400 --> 00:01:30,400
+and then put everything back and lastly
+
+47
+00:01:28,720 --> 00:01:32,000
+what could happen is you're looking for
+
+48
+00:01:30,400 --> 00:01:34,000
+the last piece of the cross and it's not
+
+49
+00:01:32,000 --> 00:01:35,600
+anywhere on the bottom uh it might be in
+
+50
+00:01:34,000 --> 00:01:37,200
+the middle here so if it's in the middle
+
+51
+00:01:35,600 --> 00:01:38,720
+what you can do is just move it into the
+
+52
+00:01:37,200 --> 00:01:40,960
+bottom we'll move it down into the
+
+53
+00:01:38,720 --> 00:01:43,200
+bottom move it out of the way so that we
+
+54
+00:01:40,960 --> 00:01:46,079
+can fix this cross piece and now you can
+
+55
+00:01:43,200 --> 00:01:47,200
+just solve it as usual
+
+56
+00:01:46,079 --> 00:01:48,880
+all right once you've solved the whole
+
+57
+00:01:47,200 --> 00:01:50,640
+cross make sure all these side collars
+
+58
+00:01:48,880 --> 00:01:52,640
+match up with the centers as well then
+
+59
+00:01:50,640 --> 00:01:53,759
+just turn the cube upside down so now
+
+60
+00:01:52,640 --> 00:01:55,360
+i'm going to teach you a really
+
+61
+00:01:53,759 --> 00:01:56,960
+important sequence of four moves that
+
+62
+00:01:55,360 --> 00:01:58,880
+will help you with everything else in
+
+63
+00:01:56,960 --> 00:02:00,240
+the cube so just hold the cube like i am
+
+64
+00:01:58,880 --> 00:02:01,439
+put your left thumb on the front here
+
+65
+00:02:00,240 --> 00:02:04,240
+and then put your right thumb on the
+
+66
+00:02:01,439 --> 00:02:06,240
+bottom fingers up here and then do this
+
+67
+00:02:04,240 --> 00:02:08,319
+turn the right side up turn the top with
+
+68
+00:02:06,240 --> 00:02:09,440
+your right hand like that turn the right
+
+69
+00:02:08,319 --> 00:02:10,640
+side down
+
+70
+00:02:09,440 --> 00:02:12,080
+and then turn the top with your left
+
+71
+00:02:10,640 --> 00:02:14,400
+hand like this
+
+72
+00:02:12,080 --> 00:02:16,560
+now just repeat that so right side up
+
+73
+00:02:14,400 --> 00:02:19,440
+push with right hand right side down
+
+74
+00:02:16,560 --> 00:02:19,440
+push with left hand
+
+75
+00:02:20,720 --> 00:02:23,680
+so do it a few times so you can do it
+
+76
+00:02:22,239 --> 00:02:24,879
+quick and now we're also going to be
+
+77
+00:02:23,680 --> 00:02:26,160
+learning how to do that with our left
+
+78
+00:02:24,879 --> 00:02:28,239
+hand because it's going to be important
+
+79
+00:02:26,160 --> 00:02:29,920
+as well so hold your left hand like this
+
+80
+00:02:28,239 --> 00:02:31,599
+right thumb on front and then move up
+
+81
+00:02:29,920 --> 00:02:34,400
+with your left hand push with your left
+
+82
+00:02:31,599 --> 00:02:35,360
+hand move down and push with your right
+
+83
+00:02:34,400 --> 00:02:37,120
+hand
+
+84
+00:02:35,360 --> 00:02:40,480
+up push with left
+
+85
+00:02:37,120 --> 00:02:40,480
+down push with right
+
+86
+00:02:41,200 --> 00:02:44,560
+okay so once you can do both of those
+
+87
+00:02:42,800 --> 00:02:46,560
+we're now going to be solving the rest
+
+88
+00:02:44,560 --> 00:02:48,160
+of the white side so what you have to do
+
+89
+00:02:46,560 --> 00:02:50,080
+is look in the top for a corner with
+
+90
+00:02:48,160 --> 00:02:51,680
+white on it such as this one and then
+
+91
+00:02:50,080 --> 00:02:53,599
+look at the other colors on it as well
+
+92
+00:02:51,680 --> 00:02:55,519
+this is green and this is orange so
+
+93
+00:02:53,599 --> 00:02:57,040
+these three make up one piece and so we
+
+94
+00:02:55,519 --> 00:02:59,120
+have to look at where that needs to go
+
+95
+00:02:57,040 --> 00:03:00,640
+so it goes between the white green and
+
+96
+00:02:59,120 --> 00:03:01,440
+orange centers
+
+97
+00:03:00,640 --> 00:03:04,400
+white
+
+98
+00:03:01,440 --> 00:03:06,080
+orange green so it goes over here so
+
+99
+00:03:04,400 --> 00:03:08,560
+we're going to move the top until it
+
+100
+00:03:06,080 --> 00:03:10,480
+goes right on top of where it should go
+
+101
+00:03:08,560 --> 00:03:13,360
+and then now you can insert this into
+
+102
+00:03:10,480 --> 00:03:15,040
+here using two different ways and uh one
+
+103
+00:03:13,360 --> 00:03:17,040
+way is by holding it on the right side
+
+104
+00:03:15,040 --> 00:03:19,840
+like this and then doing the right hand
+
+105
+00:03:17,040 --> 00:03:22,239
+four moves one two three four
+
+106
+00:03:19,840 --> 00:03:23,519
+and oh it just happened to be solved but
+
+107
+00:03:22,239 --> 00:03:25,280
+sometimes you'll have to repeat it
+
+108
+00:03:23,519 --> 00:03:27,680
+before it ends up being solved so here's
+
+109
+00:03:25,280 --> 00:03:30,080
+another example here's white green red
+
+110
+00:03:27,680 --> 00:03:31,599
+so it goes between white green and red
+
+111
+00:03:30,080 --> 00:03:32,959
+centers so we're going to move the top
+
+112
+00:03:31,599 --> 00:03:35,040
+until it goes right up above where it
+
+113
+00:03:32,959 --> 00:03:36,560
+should go and then we're going to repeat
+
+114
+00:03:35,040 --> 00:03:38,720
+those moves but this time that's on the
+
+115
+00:03:36,560 --> 00:03:40,959
+left side so we could actually do that
+
+116
+00:03:38,720 --> 00:03:42,159
+with our left hand so
+
+117
+00:03:40,959 --> 00:03:43,440
+once
+
+118
+00:03:42,159 --> 00:03:45,040
+not solved yet
+
+119
+00:03:43,440 --> 00:03:47,440
+twice
+
+120
+00:03:45,040 --> 00:03:48,640
+three times and there we go now
+
+121
+00:03:47,440 --> 00:03:50,159
+something that might happen is you have
+
+122
+00:03:48,640 --> 00:03:51,599
+a corner that's stuck on the bottom here
+
+123
+00:03:50,159 --> 00:03:53,360
+and you need to take it out in order to
+
+124
+00:03:51,599 --> 00:03:55,040
+keep solving so that happens you can
+
+125
+00:03:53,360 --> 00:03:58,159
+just hold it here and then take it out
+
+126
+00:03:55,040 --> 00:04:01,439
+using the same moves so like that
+
+127
+00:03:58,159 --> 00:04:02,959
+and then you can just go on as usual
+
+128
+00:04:01,439 --> 00:04:04,560
+okay so once you've done that for every
+
+129
+00:04:02,959 --> 00:04:06,400
+corner then just check to make sure all
+
+130
+00:04:04,560 --> 00:04:08,080
+these colors here are also correct and
+
+131
+00:04:06,400 --> 00:04:09,120
+then we're gonna go on to the second
+
+132
+00:04:08,080 --> 00:04:10,480
+layer so
+
+133
+00:04:09,120 --> 00:04:12,640
+this part
+
+134
+00:04:10,480 --> 00:04:14,560
+so since the top center here is yellow
+
+135
+00:04:12,640 --> 00:04:16,639
+your first job is to find an edge piece
+
+136
+00:04:14,560 --> 00:04:18,320
+one of these pieces on the top that
+
+137
+00:04:16,639 --> 00:04:19,680
+don't have yellow on it in this case
+
+138
+00:04:18,320 --> 00:04:21,919
+it's going to be this one over here it's
+
+139
+00:04:19,680 --> 00:04:24,320
+got blue and orange so just put it on
+
+140
+00:04:21,919 --> 00:04:26,880
+the front and then move it around so
+
+141
+00:04:24,320 --> 00:04:30,400
+that it matches up with the center
+
+142
+00:04:26,880 --> 00:04:32,080
+now this is orange and blue so blue's on
+
+143
+00:04:30,400 --> 00:04:34,080
+the right greens on the left for the
+
+144
+00:04:32,080 --> 00:04:35,759
+centers so since it's orange and blue it
+
+145
+00:04:34,080 --> 00:04:37,520
+needs to go over to the right side it
+
+146
+00:04:35,759 --> 00:04:38,960
+needs to go over here so since it needs
+
+147
+00:04:37,520 --> 00:04:40,639
+to go to the right the first thing we're
+
+148
+00:04:38,960 --> 00:04:42,720
+actually going to do is move it away
+
+149
+00:04:40,639 --> 00:04:44,560
+move it towards the left side like that
+
+150
+00:04:42,720 --> 00:04:47,440
+then what we do this you'll just have to
+
+151
+00:04:44,560 --> 00:04:49,199
+memorize take this corner out using your
+
+152
+00:04:47,440 --> 00:04:50,720
+right hand so again using those four
+
+153
+00:04:49,199 --> 00:04:53,120
+moves that i taught earlier
+
+154
+00:04:50,720 --> 00:04:54,960
+one two three four
+
+155
+00:04:53,120 --> 00:04:57,680
+now we're going to reinsert this corner
+
+156
+00:04:54,960 --> 00:04:59,840
+but using our left hand so like this
+
+157
+00:04:57,680 --> 00:05:01,120
+one two three four
+
+158
+00:04:59,840 --> 00:05:02,880
+and then there we go
+
+159
+00:05:01,120 --> 00:05:04,479
+and then another example here we have a
+
+160
+00:05:02,880 --> 00:05:07,360
+non-yellow edge on top it's got red and
+
+161
+00:05:04,479 --> 00:05:09,840
+blue so match up the front color red
+
+162
+00:05:07,360 --> 00:05:11,520
+with the red center and this has blue on
+
+163
+00:05:09,840 --> 00:05:13,280
+it so the right side is green the left
+
+164
+00:05:11,520 --> 00:05:15,280
+side is blue so it must be going to the
+
+165
+00:05:13,280 --> 00:05:17,120
+left side so it needs to go to the left
+
+166
+00:05:15,280 --> 00:05:19,280
+side you follow the same rules as before
+
+167
+00:05:17,120 --> 00:05:21,280
+just the other way so if you need to go
+
+168
+00:05:19,280 --> 00:05:24,080
+to the left push to the right first like
+
+169
+00:05:21,280 --> 00:05:26,560
+that and then take out this left corner
+
+170
+00:05:24,080 --> 00:05:28,000
+with your left hand
+
+171
+00:05:26,560 --> 00:05:29,120
+and then put it back in using your right
+
+172
+00:05:28,000 --> 00:05:31,360
+hand so make sure you're holding it like
+
+173
+00:05:29,120 --> 00:05:31,360
+this
+
+174
+00:05:31,600 --> 00:05:34,400
+and there we go so just like with the
+
+175
+00:05:33,120 --> 00:05:36,320
+corners if you find that an edge is
+
+176
+00:05:34,400 --> 00:05:38,080
+already in there uh just take another
+
+177
+00:05:36,320 --> 00:05:39,520
+piece such as like any random piece and
+
+178
+00:05:38,080 --> 00:05:41,120
+then put it in there so you should know
+
+179
+00:05:39,520 --> 00:05:42,960
+how to put pieces in there and then this
+
+180
+00:05:41,120 --> 00:05:46,000
+one will come out and then you can just
+
+181
+00:05:42,960 --> 00:05:47,280
+do it as usual after that
+
+182
+00:05:46,000 --> 00:05:49,280
+all right so once you finish the first
+
+183
+00:05:47,280 --> 00:05:51,440
+two layers next we'll be doing the top
+
+184
+00:05:49,280 --> 00:05:53,360
+cross the yellow cross so we're just
+
+185
+00:05:51,440 --> 00:05:55,440
+looking at the edges and if you see that
+
+186
+00:05:53,360 --> 00:05:57,680
+you have no edges already done then it's
+
+187
+00:05:55,440 --> 00:06:00,160
+just a dot and then what you do is you
+
+188
+00:05:57,680 --> 00:06:01,680
+turn the front clockwise like this
+
+189
+00:06:00,160 --> 00:06:05,440
+then do the right handed four moves that
+
+190
+00:06:01,680 --> 00:06:07,680
+i taught earlier so one two three four
+
+191
+00:06:05,440 --> 00:06:09,280
+and then undo that front move
+
+192
+00:06:07,680 --> 00:06:10,960
+we're gonna ignore the corners here if
+
+193
+00:06:09,280 --> 00:06:13,680
+you see that you have like an l shape
+
+194
+00:06:10,960 --> 00:06:15,360
+then put that on the top left and then
+
+195
+00:06:13,680 --> 00:06:16,479
+do it again so
+
+196
+00:06:15,360 --> 00:06:18,560
+like this
+
+197
+00:06:16,479 --> 00:06:20,639
+and then four moves
+
+198
+00:06:18,560 --> 00:06:21,919
+and then undo so now if you get a
+
+199
+00:06:20,639 --> 00:06:23,919
+horizontal line make sure you're not
+
+200
+00:06:21,919 --> 00:06:27,199
+holding a vertical if it's horizontal
+
+201
+00:06:23,919 --> 00:06:27,199
+then you would just do that again
+
+202
+00:06:30,560 --> 00:06:33,520
+once the cross is done just like with
+
+203
+00:06:32,000 --> 00:06:35,919
+the first cross we want to try and line
+
+204
+00:06:33,520 --> 00:06:37,919
+up as many pieces as we can so here i've
+
+205
+00:06:35,919 --> 00:06:39,759
+lined up green and orange but i have not
+
+206
+00:06:37,919 --> 00:06:41,360
+lined up the other two so you're either
+
+207
+00:06:39,759 --> 00:06:43,120
+going to be able to line up all four in
+
+208
+00:06:41,360 --> 00:06:44,880
+which case great you're done this step
+
+209
+00:06:43,120 --> 00:06:46,319
+or you can only line up two so you want
+
+210
+00:06:44,880 --> 00:06:48,639
+to hold these two solved ones so that
+
+211
+00:06:46,319 --> 00:06:50,639
+one's at the back and one's at the right
+
+212
+00:06:48,639 --> 00:06:52,080
+now if you can't do that if they are
+
+213
+00:06:50,639 --> 00:06:53,599
+across from each other then just do this
+
+214
+00:06:52,080 --> 00:06:55,680
+algorithm from anywhere and this
+
+215
+00:06:53,599 --> 00:06:57,759
+algorithm goes like this so you move the
+
+216
+00:06:55,680 --> 00:06:59,360
+right side up you move this pair of
+
+217
+00:06:57,759 --> 00:07:00,960
+pieces pay attention to this pair you
+
+218
+00:06:59,360 --> 00:07:02,960
+move it to the left then you put the
+
+219
+00:07:00,960 --> 00:07:04,240
+right side back down then you keep
+
+220
+00:07:02,960 --> 00:07:06,000
+moving this to the left all the way
+
+221
+00:07:04,240 --> 00:07:08,240
+tilts on the very left side and then you
+
+222
+00:07:06,000 --> 00:07:12,000
+move the right side up again and put it
+
+223
+00:07:08,240 --> 00:07:12,880
+all the way back in so like that
+
+224
+00:07:12,000 --> 00:07:15,199
+all right so if you've done that
+
+225
+00:07:12,880 --> 00:07:17,840
+correctly you should now be able to line
+
+226
+00:07:15,199 --> 00:07:17,840
+up everything
+
+227
+00:07:18,160 --> 00:07:21,840
+all right the next step is to get all of
+
+228
+00:07:19,680 --> 00:07:23,599
+the corners into the correct spot so
+
+229
+00:07:21,840 --> 00:07:26,240
+this one you can see it's yellow orange
+
+230
+00:07:23,599 --> 00:07:27,360
+blue and it's got yellow blue red
+
+231
+00:07:26,240 --> 00:07:29,039
+centers around it so it's not in the
+
+232
+00:07:27,360 --> 00:07:31,759
+right spot this one's not in the right
+
+233
+00:07:29,039 --> 00:07:33,680
+spot this one is in the right spot
+
+234
+00:07:31,759 --> 00:07:36,240
+yellow orange green
+
+235
+00:07:33,680 --> 00:07:37,599
+yellow orange green now if all of them
+
+236
+00:07:36,240 --> 00:07:39,599
+are in the right spot already then
+
+237
+00:07:37,599 --> 00:07:41,759
+you're done this step but if only one is
+
+238
+00:07:39,599 --> 00:07:44,000
+correct then hold it on the front right
+
+239
+00:07:41,759 --> 00:07:45,440
+if none are correct then just do this
+
+240
+00:07:44,000 --> 00:07:47,199
+algorithm from anywhere and the
+
+241
+00:07:45,440 --> 00:07:49,520
+algorithm goes like this turn the top
+
+242
+00:07:47,199 --> 00:07:50,879
+with your right hand right side up
+
+243
+00:07:49,520 --> 00:07:53,680
+same thing with your left hand turn with
+
+244
+00:07:50,879 --> 00:07:55,759
+your left hand left side up now all the
+
+245
+00:07:53,680 --> 00:07:57,680
+same thing again but downwards turn the
+
+246
+00:07:55,759 --> 00:07:59,039
+top of the right hand right side down
+
+247
+00:07:57,680 --> 00:08:00,960
+turn the top with your left hand left
+
+248
+00:07:59,039 --> 00:08:02,000
+side down all right so this one's still
+
+249
+00:08:00,960 --> 00:08:03,599
+in the right spot so just keep your
+
+250
+00:08:02,000 --> 00:08:05,440
+finger on that and check all the other
+
+251
+00:08:03,599 --> 00:08:07,840
+ones and nope they're not in the right
+
+252
+00:08:05,440 --> 00:08:09,599
+spot yet so then just do it again
+
+253
+00:08:07,840 --> 00:08:12,080
+right hand right side up
+
+254
+00:08:09,599 --> 00:08:14,879
+left hand left side up right hand right
+
+255
+00:08:12,080 --> 00:08:16,560
+side down left hand left side down and
+
+256
+00:08:14,879 --> 00:08:18,080
+then now every corner is in the right
+
+257
+00:08:16,560 --> 00:08:21,280
+spot but not necessarily flipped
+
+258
+00:08:18,080 --> 00:08:23,039
+correctly as you can see from these two
+
+259
+00:08:21,280 --> 00:08:25,360
+um so every corner is in the right spot
+
+260
+00:08:23,039 --> 00:08:28,000
+now and so once you get to this step you
+
+261
+00:08:25,360 --> 00:08:29,120
+should turn everything upside down so
+
+262
+00:08:28,000 --> 00:08:30,639
+get all these corners in the bottom
+
+263
+00:08:29,120 --> 00:08:32,080
+layer and now we're just going to solve
+
+264
+00:08:30,639 --> 00:08:33,360
+them one by one but make sure you pay
+
+265
+00:08:32,080 --> 00:08:34,880
+attention to how this works because if
+
+266
+00:08:33,360 --> 00:08:36,399
+you make a mistake you could mess up the
+
+267
+00:08:34,880 --> 00:08:38,159
+whole cube okay so we're going to start
+
+268
+00:08:36,399 --> 00:08:39,360
+by solving this bottom right corner so
+
+269
+00:08:38,159 --> 00:08:41,599
+we're going to do those four moves with
+
+270
+00:08:39,360 --> 00:08:43,120
+our right hand until this one is solved
+
+271
+00:08:41,599 --> 00:08:44,480
+so one
+
+272
+00:08:43,120 --> 00:08:46,000
+two
+
+273
+00:08:44,480 --> 00:08:47,120
+three
+
+274
+00:08:46,000 --> 00:08:48,800
+four
+
+275
+00:08:47,120 --> 00:08:50,160
+and there it is it's solved so once
+
+276
+00:08:48,800 --> 00:08:51,680
+you've done that then start doing the
+
+277
+00:08:50,160 --> 00:08:53,920
+next corner but make sure you bring the
+
+278
+00:08:51,680 --> 00:08:55,839
+next corner over by turning the bottom
+
+279
+00:08:53,920 --> 00:08:57,279
+layer don't rotate the whole cube or
+
+280
+00:08:55,839 --> 00:08:59,120
+you'll mess things up so just turn the
+
+281
+00:08:57,279 --> 00:09:01,760
+bottom layer over to get the next corner
+
+282
+00:08:59,120 --> 00:09:01,760
+and then repeat
+
+283
+00:09:05,120 --> 00:09:10,399
+and now that one solved so bring over
+
+284
+00:09:06,720 --> 00:09:10,399
+the next one repeat
+
+285
+00:09:10,560 --> 00:09:14,240
+this one solved bring over the next one
+
+286
+00:09:15,040 --> 00:09:18,399
+and then
+
+287
+00:09:15,920 --> 00:09:18,399
+there you go
+
+288
+00:09:19,120 --> 00:09:22,320
+so if you're new to this channel what i
+
+289
+00:09:20,560 --> 00:09:24,000
+do here is make tutorials on how to get
+
+290
+00:09:22,320 --> 00:09:25,760
+faster at the rubik's cube as well as
+
+291
+00:09:24,000 --> 00:09:28,720
+different things like blindfolded one
+
+292
+00:09:25,760 --> 00:09:30,000
+hand bigger cubes like 4x4 and 5x5 so
+
+293
+00:09:28,720 --> 00:09:31,760
+you can check the description below for
+
+294
+00:09:30,000 --> 00:09:33,680
+any of those videos as well as a video
+
+295
+00:09:31,760 --> 00:09:35,440
+to a full example solved using the
+
+296
+00:09:33,680 --> 00:09:36,959
+beginner method in case anything you
+
+297
+00:09:35,440 --> 00:09:38,160
+think needs to be cleared up and if you
+
+298
+00:09:36,959 --> 00:09:39,600
+have a question about anything you can
+
+299
+00:09:38,160 --> 00:09:41,680
+leave it in the comments and i actually
+
+300
+00:09:39,600 --> 00:09:42,959
+do reply to most of them and lastly if
+
+301
+00:09:41,680 --> 00:09:44,240
+you like what you see here and you'd
+
+302
+00:09:42,959 --> 00:09:46,000
+like to support my channel then i'd
+
+303
+00:09:44,240 --> 00:09:48,800
+really appreciate it if you checked out
+
+304
+00:09:46,000 --> 00:09:50,399
+patreon.com jperm so anyway that's it
+
+305
+00:09:48,800 --> 00:09:52,160
+thank you for watching and i'll see you
+
+306
+00:09:50,399 --> 00:09:53,680
+guys next time all right now i'm doing a
+
+307
+00:09:52,160 --> 00:09:55,040
+full example solve but i assume you
+
+308
+00:09:53,680 --> 00:09:56,560
+already have the general idea of how all
+
+309
+00:09:55,040 --> 00:09:58,240
+these work so i'm just going to go a
+
+310
+00:09:56,560 --> 00:09:59,839
+little bit faster so here i'm just
+
+311
+00:09:58,240 --> 00:10:01,040
+trying to solve the white cross orange
+
+312
+00:09:59,839 --> 00:10:04,720
+is already done
+
+313
+00:10:01,040 --> 00:10:04,720
+uh here i have green
+

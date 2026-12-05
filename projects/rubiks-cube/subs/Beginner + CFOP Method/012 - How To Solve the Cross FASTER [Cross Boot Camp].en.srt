@@ -1,0 +1,1420 @@
+1
+00:00:00,000 --> 00:00:03,120
+hey guys today i'll be showing you how
+
+2
+00:00:01,439 --> 00:00:04,960
+to make the cross efficiently but also
+
+3
+00:00:03,120 --> 00:00:06,240
+focus on how to make it quickly this
+
+4
+00:00:04,960 --> 00:00:07,759
+means that sometimes we'll be doing
+
+5
+00:00:06,240 --> 00:00:09,840
+things that make it faster but won't
+
+6
+00:00:07,759 --> 00:00:11,679
+necessarily save moves now before we get
+
+7
+00:00:09,840 --> 00:00:13,280
+into this i have two videos about how to
+
+8
+00:00:11,679 --> 00:00:15,120
+make the cross more efficiently the
+
+9
+00:00:13,280 --> 00:00:16,880
+first video covers more basic tips like
+
+10
+00:00:15,120 --> 00:00:18,320
+holding the cross on the bottom and
+
+11
+00:00:16,880 --> 00:00:19,760
+ignoring the centers when you create the
+
+12
+00:00:18,320 --> 00:00:21,520
+cross and the second one has more
+
+13
+00:00:19,760 --> 00:00:23,039
+specific concepts such as making two
+
+14
+00:00:21,520 --> 00:00:24,560
+pieces at once or the replacement
+
+15
+00:00:23,039 --> 00:00:26,560
+technique i highly recommend watching
+
+16
+00:00:24,560 --> 00:00:28,160
+those videos before this video today so
+
+17
+00:00:26,560 --> 00:00:30,000
+that you can try to apply those concepts
+
+18
+00:00:28,160 --> 00:00:31,439
+before you see what i would do so this
+
+19
+00:00:30,000 --> 00:00:33,280
+scramble was done white top and green
+
+20
+00:00:31,439 --> 00:00:35,280
+front and i highly recommend that before
+
+21
+00:00:33,280 --> 00:00:37,040
+you watch what i do try to figure out
+
+22
+00:00:35,280 --> 00:00:38,559
+which side you would face when you begin
+
+23
+00:00:37,040 --> 00:00:40,000
+and also what finger tricks you would do
+
+24
+00:00:38,559 --> 00:00:42,399
+as those are very important for making
+
+25
+00:00:40,000 --> 00:00:44,160
+the cross fast besides just saving moves
+
+26
+00:00:42,399 --> 00:00:46,079
+so now what i would do the idea for this
+
+27
+00:00:44,160 --> 00:00:48,000
+cross is i'm going to try and solve
+
+28
+00:00:46,079 --> 00:00:49,440
+orange and red as quickly as i can
+
+29
+00:00:48,000 --> 00:00:51,360
+because they are the bad pieces and blue
+
+30
+00:00:49,440 --> 00:00:53,600
+and green are pretty good so i will move
+
+31
+00:00:51,360 --> 00:00:54,320
+orange in like this and then move green
+
+32
+00:00:53,600 --> 00:00:56,640
+in
+
+33
+00:00:54,320 --> 00:00:58,399
+red is now a better piece i can align
+
+34
+00:00:56,640 --> 00:01:00,480
+the bottom to insert red to its spot and
+
+35
+00:00:58,399 --> 00:01:01,920
+then align the bottom and put blue in
+
+36
+00:01:00,480 --> 00:01:03,520
+now one little problem in the finger
+
+37
+00:01:01,920 --> 00:01:05,439
+tricks is if i do this very
+
+38
+00:01:03,520 --> 00:01:07,280
+straightforward like this then there's a
+
+39
+00:01:05,439 --> 00:01:09,760
+lot of regrips there and so it would be
+
+40
+00:01:07,280 --> 00:01:12,080
+much faster if i did this and then did a
+
+41
+00:01:09,760 --> 00:01:13,920
+reverse ring finger push for f here and
+
+42
+00:01:12,080 --> 00:01:15,439
+then put in green and then from here
+
+43
+00:01:13,920 --> 00:01:17,759
+blue and red just requires me to regrip
+
+44
+00:01:15,439 --> 00:01:19,119
+my left hand and do this
+
+45
+00:01:17,759 --> 00:01:21,600
+after each cross i'll show you how to do
+
+46
+00:01:19,119 --> 00:01:23,200
+it quickly and just as a benchmark you
+
+47
+00:01:21,600 --> 00:01:24,799
+don't have to do the cross as fast as
+
+48
+00:01:23,200 --> 00:01:26,720
+i'm going to do it but you usually want
+
+49
+00:01:24,799 --> 00:01:28,479
+your cross to be just over 10 of your
+
+50
+00:01:26,720 --> 00:01:30,159
+time so if you average 10 seconds you
+
+51
+00:01:28,479 --> 00:01:31,680
+want your crosses to generally be just
+
+52
+00:01:30,159 --> 00:01:33,520
+over one second if you average 20
+
+53
+00:01:31,680 --> 00:01:34,960
+seconds then just over two seconds and
+
+54
+00:01:33,520 --> 00:01:36,320
+so on but keep in mind it's going to be
+
+55
+00:01:34,960 --> 00:01:37,920
+a little bit longer because of the stack
+
+56
+00:01:36,320 --> 00:01:41,560
+matt start and stop so here's the first
+
+57
+00:01:37,920 --> 00:01:41,560
+cross solution faster
+
+58
+00:01:44,560 --> 00:01:48,399
+now scramble 2 try to think of what you
+
+59
+00:01:46,320 --> 00:01:50,960
+would do before i actually do it
+
+60
+00:01:48,399 --> 00:01:53,439
+but here what i would do is i would
+
+61
+00:01:50,960 --> 00:01:55,280
+insert red next to blue first and then i
+
+62
+00:01:53,439 --> 00:01:57,360
+would move orange over and use that to
+
+63
+00:01:55,280 --> 00:01:58,799
+carry green in and i would face red to
+
+64
+00:01:57,360 --> 00:02:00,880
+do all of this again so that i don't
+
+65
+00:01:58,799 --> 00:02:03,040
+have to use b moves actually that was my
+
+66
+00:02:00,880 --> 00:02:05,119
+first thought to do red and then orange
+
+67
+00:02:03,040 --> 00:02:06,640
+green but there is a slight optimization
+
+68
+00:02:05,119 --> 00:02:08,879
+you can do and that is instead to do
+
+69
+00:02:06,640 --> 00:02:12,479
+orange green first and do red last so
+
+70
+00:02:08,879 --> 00:02:12,479
+here's the first cross solution i showed
+
+71
+00:02:13,920 --> 00:02:17,040
+and here's the second one
+
+72
+00:02:18,480 --> 00:02:21,599
+so as it turns out the second one is a
+
+73
+00:02:20,160 --> 00:02:23,840
+lot better than the first one and the
+
+74
+00:02:21,599 --> 00:02:25,599
+reason for that is because of what move
+
+75
+00:02:23,840 --> 00:02:27,040
+it begins with if you're serious about
+
+76
+00:02:25,599 --> 00:02:28,400
+competition then this is something you
+
+77
+00:02:27,040 --> 00:02:30,400
+should think about because it definitely
+
+78
+00:02:28,400 --> 00:02:32,319
+applies to when you use a stackmat timer
+
+79
+00:02:30,400 --> 00:02:34,319
+so the first solution began with l2 and
+
+80
+00:02:32,319 --> 00:02:36,239
+the second solution began with u prime
+
+81
+00:02:34,319 --> 00:02:38,239
+now u prime is a much easier move to
+
+82
+00:02:36,239 --> 00:02:41,440
+begin with when picking the cube off of
+
+83
+00:02:38,239 --> 00:02:43,200
+the table versus l2 because with l2 when
+
+84
+00:02:41,440 --> 00:02:44,800
+you have the cube on the table one of
+
+85
+00:02:43,200 --> 00:02:46,400
+your fingers has to slip underneath the
+
+86
+00:02:44,800 --> 00:02:47,840
+cube which requires you to pick it up
+
+87
+00:02:46,400 --> 00:02:49,760
+with one hand and then put it on with
+
+88
+00:02:47,840 --> 00:02:51,360
+the other hand before doing any moves
+
+89
+00:02:49,760 --> 00:02:53,280
+versus with u prime you can just do it
+
+90
+00:02:51,360 --> 00:02:55,200
+right away the best moves to begin your
+
+91
+00:02:53,280 --> 00:02:57,200
+cross with are either u moves or d moves
+
+92
+00:02:55,200 --> 00:02:59,040
+and r moves and l moves are okay but r2
+
+93
+00:02:57,200 --> 00:03:00,959
+and l2 are not quite as good and you
+
+94
+00:02:59,040 --> 00:03:02,319
+always do not want to start with f or b
+
+95
+00:03:00,959 --> 00:03:03,760
+moves because that guarantees you'll
+
+96
+00:03:02,319 --> 00:03:05,760
+have to put one of your hands underneath
+
+97
+00:03:03,760 --> 00:03:07,280
+the cube now scramble three again i
+
+98
+00:03:05,760 --> 00:03:09,200
+recommend trying this before you see
+
+99
+00:03:07,280 --> 00:03:11,120
+what i would do but here what i would do
+
+100
+00:03:09,200 --> 00:03:13,200
+is notice that green and red are pretty
+
+101
+00:03:11,120 --> 00:03:14,640
+bad but they are next to each other in
+
+102
+00:03:13,200 --> 00:03:16,319
+the correct order and when they're like
+
+103
+00:03:14,640 --> 00:03:18,480
+that you can insert them together like
+
+104
+00:03:16,319 --> 00:03:20,159
+this but i'm not going to do that just
+
+105
+00:03:18,480 --> 00:03:22,239
+yet because that does turn orange into a
+
+106
+00:03:20,159 --> 00:03:23,760
+bad piece since these are the only two
+
+107
+00:03:22,239 --> 00:03:25,840
+in the bottom layer i can turn the
+
+108
+00:03:23,760 --> 00:03:28,239
+bottom any way i want before i do what
+
+109
+00:03:25,840 --> 00:03:30,879
+i'm about to do so instead
+
+110
+00:03:28,239 --> 00:03:32,799
+i could move it like this and now orange
+
+111
+00:03:30,879 --> 00:03:34,480
+and green actually set up together when
+
+112
+00:03:32,799 --> 00:03:36,799
+insert orange so that first move that's
+
+113
+00:03:34,480 --> 00:03:40,959
+going to do the green red thing we'll
+
+114
+00:03:36,799 --> 00:03:43,280
+also put in orange so i'm going to
+
+115
+00:03:40,959 --> 00:03:44,640
+face orange when i begin this because
+
+116
+00:03:43,280 --> 00:03:46,480
+i'm going to turn three layers and i'm
+
+117
+00:03:44,640 --> 00:03:47,680
+going to not turn the b layer when i do
+
+118
+00:03:46,480 --> 00:03:49,519
+it this way
+
+119
+00:03:47,680 --> 00:03:50,720
+next align the bottom and line the top
+
+120
+00:03:49,519 --> 00:03:54,159
+insert blue
+
+121
+00:03:50,720 --> 00:03:54,159
+here's the third cross done quickly
+
+122
+00:03:56,159 --> 00:03:59,439
+scramble number four
+
+123
+00:03:57,680 --> 00:04:00,959
+this one's extremely easy orange and
+
+124
+00:03:59,439 --> 00:04:03,599
+green are done red is already at the
+
+125
+00:04:00,959 --> 00:04:05,120
+bottom so one move from done and putting
+
+126
+00:04:03,599 --> 00:04:07,120
+in these two do not affect putting in
+
+127
+00:04:05,120 --> 00:04:08,799
+blue so really it's just about how i'm
+
+128
+00:04:07,120 --> 00:04:10,799
+going to pick to start this in terms of
+
+129
+00:04:08,799 --> 00:04:12,799
+finger tricks and here i see two great
+
+130
+00:04:10,799 --> 00:04:14,640
+ways of doing it one way involves a b
+
+131
+00:04:12,799 --> 00:04:17,280
+move but it's not so bad so if i start
+
+132
+00:04:14,640 --> 00:04:18,959
+with a red front i can do d and then
+
+133
+00:04:17,280 --> 00:04:20,639
+since my left hand is doing d during
+
+134
+00:04:18,959 --> 00:04:22,960
+that time my right hand can just go into
+
+135
+00:04:20,639 --> 00:04:24,080
+here and do b prime to insert orange and
+
+136
+00:04:22,960 --> 00:04:25,680
+then green
+
+137
+00:04:24,080 --> 00:04:27,120
+and blue
+
+138
+00:04:25,680 --> 00:04:29,199
+now another great way of doing this is
+
+139
+00:04:27,120 --> 00:04:30,639
+by facing green to start and then i'm
+
+140
+00:04:29,199 --> 00:04:32,800
+going to have an easier time putting in
+
+141
+00:04:30,639 --> 00:04:35,040
+orange and green is still pretty easy so
+
+142
+00:04:32,800 --> 00:04:37,440
+d and now just insert orange and green
+
+143
+00:04:35,040 --> 00:04:38,880
+like that and now for blue it looks like
+
+144
+00:04:37,440 --> 00:04:40,560
+i'll need b moves but it's actually
+
+145
+00:04:38,880 --> 00:04:42,800
+faster although it takes one more move
+
+146
+00:04:40,560 --> 00:04:45,520
+but still faster to align the bottom
+
+147
+00:04:42,800 --> 00:04:47,919
+instead to get blue in here so from here
+
+148
+00:04:45,520 --> 00:04:51,360
+my hand goes like this i'll do d
+
+149
+00:04:47,919 --> 00:04:53,120
+l2 d prime for this quad solution d b
+
+150
+00:04:51,360 --> 00:04:55,440
+prime is a little unreliable to begin
+
+151
+00:04:53,120 --> 00:04:56,960
+with so i would prefer since there's
+
+152
+00:04:55,440 --> 00:04:58,880
+stackmat you have to pick up the cube
+
+153
+00:04:56,960 --> 00:05:01,120
+i'd prefer having this
+
+154
+00:04:58,880 --> 00:05:03,680
+one go in with r prime so that would be
+
+155
+00:05:01,120 --> 00:05:03,680
+done like this
+
+156
+00:05:03,990 --> 00:05:07,759
+[Music]
+
+157
+00:05:05,360 --> 00:05:09,759
+for scramble 5 here we have orange and
+
+158
+00:05:07,759 --> 00:05:11,680
+green both bad at the bottom but luckily
+
+159
+00:05:09,759 --> 00:05:13,759
+they go in in the right order here which
+
+160
+00:05:11,680 --> 00:05:15,440
+means that we can use one to influence
+
+161
+00:05:13,759 --> 00:05:18,080
+the other and put them in now i do
+
+162
+00:05:15,440 --> 00:05:19,840
+notice that if i were to go this way
+
+163
+00:05:18,080 --> 00:05:21,680
+then i end up with blue and red here
+
+164
+00:05:19,840 --> 00:05:23,360
+which is pretty good because then i can
+
+165
+00:05:21,680 --> 00:05:24,720
+insert blue and red together that way
+
+166
+00:05:23,360 --> 00:05:26,240
+but it's actually better if i go the
+
+167
+00:05:24,720 --> 00:05:28,080
+other direction i can put orange and
+
+168
+00:05:26,240 --> 00:05:29,520
+green in like that and then i get red
+
+169
+00:05:28,080 --> 00:05:31,199
+and blue here which is just two more
+
+170
+00:05:29,520 --> 00:05:32,880
+moves as it turns out for the scramble
+
+171
+00:05:31,199 --> 00:05:35,120
+you have to do b moves no matter what
+
+172
+00:05:32,880 --> 00:05:37,440
+and the way to minimize the bad effect
+
+173
+00:05:35,120 --> 00:05:39,440
+of b moves is to make sure that you
+
+174
+00:05:37,440 --> 00:05:41,520
+aren't re-gripping just as you do a b
+
+175
+00:05:39,440 --> 00:05:43,759
+move like that for example if i do b
+
+176
+00:05:41,520 --> 00:05:45,280
+that's not very good but if i do rb
+
+177
+00:05:43,759 --> 00:05:46,800
+that's pretty good because my hand
+
+178
+00:05:45,280 --> 00:05:49,759
+already happened to be in the right spot
+
+179
+00:05:46,800 --> 00:05:51,280
+for that and also if i do r prime b or r
+
+180
+00:05:49,759 --> 00:05:52,560
+prime b prime then that's also pretty
+
+181
+00:05:51,280 --> 00:05:54,320
+good because my ring finger is in the
+
+182
+00:05:52,560 --> 00:05:55,759
+right spot to do it so can you find a
+
+183
+00:05:54,320 --> 00:05:57,759
+way to do that cross solution there are
+
+184
+00:05:55,759 --> 00:05:59,520
+two ways you could face where that b
+
+185
+00:05:57,759 --> 00:06:01,039
+move is not much of a hindrance now if
+
+186
+00:05:59,520 --> 00:06:02,800
+we face red instead then the b move
+
+187
+00:06:01,039 --> 00:06:04,400
+looks pretty good so we just have to do
+
+188
+00:06:02,800 --> 00:06:05,840
+it like this
+
+189
+00:06:04,400 --> 00:06:07,759
+because of that r prime it makes our
+
+190
+00:06:05,840 --> 00:06:09,520
+ring finger ready to do b prime and then
+
+191
+00:06:07,759 --> 00:06:11,280
+now we can just do these two
+
+192
+00:06:09,520 --> 00:06:12,479
+and one more possibility is if you face
+
+193
+00:06:11,280 --> 00:06:14,319
+blue but i'll let you try that for
+
+194
+00:06:12,479 --> 00:06:15,759
+yourself so for this graph solution if
+
+195
+00:06:14,319 --> 00:06:18,240
+you were to do it facing red to begin
+
+196
+00:06:15,759 --> 00:06:19,919
+with i highly recommend you don't put
+
+197
+00:06:18,240 --> 00:06:21,199
+white on the bottom to begin and the
+
+198
+00:06:19,919 --> 00:06:23,120
+reason for that is because you have to
+
+199
+00:06:21,199 --> 00:06:25,120
+start with f prime and like i said f and
+
+200
+00:06:23,120 --> 00:06:26,800
+b moves are the worst to begin with
+
+201
+00:06:25,120 --> 00:06:29,120
+because when you start with f prime like
+
+202
+00:06:26,800 --> 00:06:30,800
+this you have to get one of your hands
+
+203
+00:06:29,120 --> 00:06:32,000
+underneath the cube or or you can do it
+
+204
+00:06:30,800 --> 00:06:33,600
+with the thumb move like this but i
+
+205
+00:06:32,000 --> 00:06:35,280
+don't find that reliable as the start to
+
+206
+00:06:33,600 --> 00:06:37,600
+a solve so if you put white on front
+
+207
+00:06:35,280 --> 00:06:39,970
+instead f is here and b is here so i'll
+
+208
+00:06:37,600 --> 00:06:41,120
+start with it like this
+
+209
+00:06:39,970 --> 00:06:43,120
+[Music]
+
+210
+00:06:41,120 --> 00:06:45,280
+so here's scramble six and here what i
+
+211
+00:06:43,120 --> 00:06:47,120
+notice is that orange and red are bad
+
+212
+00:06:45,280 --> 00:06:48,720
+but green is sitting on top of them and
+
+213
+00:06:47,120 --> 00:06:51,280
+when you have something like this then
+
+214
+00:06:48,720 --> 00:06:52,960
+what you can do is use your insert of
+
+215
+00:06:51,280 --> 00:06:54,800
+green in order to affect both of these
+
+216
+00:06:52,960 --> 00:06:56,479
+as you go so based on the centers we
+
+217
+00:06:54,800 --> 00:06:58,240
+need red on the left of green right now
+
+218
+00:06:56,479 --> 00:07:00,160
+we have orange so as we insert green to
+
+219
+00:06:58,240 --> 00:07:00,960
+the bottom here we can move red over
+
+220
+00:07:00,160 --> 00:07:03,599
+here
+
+221
+00:07:00,960 --> 00:07:05,440
+and then orange goes then here and
+
+222
+00:07:03,599 --> 00:07:07,440
+lastly we have blue and so we can just
+
+223
+00:07:05,440 --> 00:07:09,039
+align the cross and insert it like this
+
+224
+00:07:07,440 --> 00:07:11,199
+one mistake i see a lot of intermediate
+
+225
+00:07:09,039 --> 00:07:13,440
+solvers do is for this pattern it's
+
+226
+00:07:11,199 --> 00:07:15,360
+usually not the best thing to have this
+
+227
+00:07:13,440 --> 00:07:17,599
+face the front it's most intuitive
+
+228
+00:07:15,360 --> 00:07:19,440
+having everything here and avoiding b
+
+229
+00:07:17,599 --> 00:07:21,280
+moves but actually in this case usually
+
+230
+00:07:19,440 --> 00:07:22,880
+it's best to do a b move so how i'm
+
+231
+00:07:21,280 --> 00:07:25,599
+going to do this solution is instead by
+
+232
+00:07:22,880 --> 00:07:27,680
+facing green or blue just to have this
+
+233
+00:07:25,599 --> 00:07:29,919
+on the side and in this case i'm going
+
+234
+00:07:27,680 --> 00:07:31,360
+to face blue so that this last one can
+
+235
+00:07:29,919 --> 00:07:33,120
+insert into the front instead of into
+
+236
+00:07:31,360 --> 00:07:35,280
+the back so in this case what i would do
+
+237
+00:07:33,120 --> 00:07:37,840
+is insert this one into the back like
+
+238
+00:07:35,280 --> 00:07:38,960
+that and then continue and insert orange
+
+239
+00:07:37,840 --> 00:07:40,960
+and then
+
+240
+00:07:38,960 --> 00:07:42,720
+like this so that significantly reduces
+
+241
+00:07:40,960 --> 00:07:44,639
+the re-grips compared to if i had this
+
+242
+00:07:42,720 --> 00:07:47,120
+on the front and did this and then had
+
+243
+00:07:44,639 --> 00:07:50,479
+to re-grip up to the top so this
+
+244
+00:07:47,120 --> 00:07:50,479
+cross-facing blue to begin with
+
+245
+00:07:52,639 --> 00:07:56,639
+all right for scramble number seven here
+
+246
+00:07:54,639 --> 00:07:58,400
+orange is good at the bottom blue is
+
+247
+00:07:56,639 --> 00:08:00,400
+ready to go in right next to it and
+
+248
+00:07:58,400 --> 00:08:02,560
+correctly relative to orange
+
+249
+00:08:00,400 --> 00:08:04,479
+red is here on top so we can align the
+
+250
+00:08:02,560 --> 00:08:06,479
+bottom afterwards to do red
+
+251
+00:08:04,479 --> 00:08:08,800
+so like this and then as we do red we
+
+252
+00:08:06,479 --> 00:08:11,199
+can insert any bad piece from the top on
+
+253
+00:08:08,800 --> 00:08:12,639
+top of it so like this
+
+254
+00:08:11,199 --> 00:08:14,879
+and then insert green and align the
+
+255
+00:08:12,639 --> 00:08:14,879
+cross
+
+256
+00:08:15,550 --> 00:08:18,240
+[Music]
+
+257
+00:08:16,720 --> 00:08:20,400
+okay scramble eight and this one's
+
+258
+00:08:18,240 --> 00:08:23,199
+actually a bit tricky because we have
+
+259
+00:08:20,400 --> 00:08:26,319
+three bad pieces here and orange and
+
+260
+00:08:23,199 --> 00:08:28,160
+blue or green and blue as a pair don't
+
+261
+00:08:26,319 --> 00:08:29,520
+go well together because if i were to do
+
+262
+00:08:28,160 --> 00:08:31,280
+orange or blue together like that you do
+
+263
+00:08:29,520 --> 00:08:32,959
+end up in the wrong positions my first
+
+264
+00:08:31,280 --> 00:08:34,880
+thought was red and green go well
+
+265
+00:08:32,959 --> 00:08:36,479
+together because if i do this and set
+
+266
+00:08:34,880 --> 00:08:38,240
+them up with each other
+
+267
+00:08:36,479 --> 00:08:40,000
+then but i end up with orange and blue
+
+268
+00:08:38,240 --> 00:08:41,919
+being in really bad spots and there is
+
+269
+00:08:40,000 --> 00:08:43,599
+also putting blue on top of red to get
+
+270
+00:08:41,919 --> 00:08:45,120
+green as a good piece but again there's
+
+271
+00:08:43,599 --> 00:08:46,560
+not a great way to do this the last
+
+272
+00:08:45,120 --> 00:08:48,080
+thing i thought of for this cross is by
+
+273
+00:08:46,560 --> 00:08:49,440
+doing red and blue a different way which
+
+274
+00:08:48,080 --> 00:08:50,800
+is like this
+
+275
+00:08:49,440 --> 00:08:52,560
+and again that sets up green to be
+
+276
+00:08:50,800 --> 00:08:54,399
+pretty nice and in this case it's
+
+277
+00:08:52,560 --> 00:08:56,560
+actually good because green will push in
+
+278
+00:08:54,399 --> 00:08:58,959
+orange by itself so we just align the
+
+279
+00:08:56,560 --> 00:09:00,320
+cross insert green and insert orange
+
+280
+00:08:58,959 --> 00:09:01,839
+like that
+
+281
+00:09:00,320 --> 00:09:02,959
+and i had to face blue while doing that
+
+282
+00:09:01,839 --> 00:09:07,320
+because the first three moves don't
+
+283
+00:09:02,959 --> 00:09:07,320
+really work while facing any other side
+
+284
+00:09:08,800 --> 00:09:14,560
+so scramble nine um in this one we have
+
+285
+00:09:11,760 --> 00:09:16,320
+orange and blue that are pretty much
+
+286
+00:09:14,560 --> 00:09:18,240
+ready to go relative to each other so
+
+287
+00:09:16,320 --> 00:09:20,560
+there are two really good ways you could
+
+288
+00:09:18,240 --> 00:09:22,640
+do this cross one way is by aligning red
+
+289
+00:09:20,560 --> 00:09:24,560
+to dissolve blue and orange and that
+
+290
+00:09:22,640 --> 00:09:27,120
+doesn't put green in a bad spot so if i
+
+291
+00:09:24,560 --> 00:09:28,720
+just do this if i do orange first or
+
+292
+00:09:27,120 --> 00:09:30,160
+blue first is fine i think doing blue
+
+293
+00:09:28,720 --> 00:09:32,800
+first is better because it avoids a
+
+294
+00:09:30,160 --> 00:09:35,040
+later double move so i do that and then
+
+295
+00:09:32,800 --> 00:09:36,720
+insert green and do the last one with my
+
+296
+00:09:35,040 --> 00:09:38,399
+left hand so that i don't have to
+
+297
+00:09:36,720 --> 00:09:40,080
+re-grip this right hand the other good
+
+298
+00:09:38,399 --> 00:09:41,519
+way of doing this cross is noticing that
+
+299
+00:09:40,080 --> 00:09:43,360
+inserting green actually just leaves
+
+300
+00:09:41,519 --> 00:09:44,800
+orange and blue really nicely next to
+
+301
+00:09:43,360 --> 00:09:46,240
+each other on top so i just need to
+
+302
+00:09:44,800 --> 00:09:48,399
+insert green to the correct spot by
+
+303
+00:09:46,240 --> 00:09:50,560
+doing d2 and then inserting
+
+304
+00:09:48,399 --> 00:09:52,000
+and then i will do orange and blue
+
+305
+00:09:50,560 --> 00:09:54,160
+like this
+
+306
+00:09:52,000 --> 00:09:57,279
+and then align the cross so this cross
+
+307
+00:09:54,160 --> 00:09:57,279
+doing blue and orange first
+
+308
+00:09:58,959 --> 00:10:02,760
+or doing green first
+
+309
+00:10:04,480 --> 00:10:07,519
+whoops
+
+310
+00:10:05,600 --> 00:10:10,560
+all right scramble number 10 and in this
+
+311
+00:10:07,519 --> 00:10:12,079
+one orange and blue both go in next to
+
+312
+00:10:10,560 --> 00:10:13,519
+each other correctly and if you put an
+
+313
+00:10:12,079 --> 00:10:15,440
+orange you get green set up nicely as
+
+314
+00:10:13,519 --> 00:10:17,519
+well so there are two very good obvious
+
+315
+00:10:15,440 --> 00:10:19,519
+ways to do the cross here and one is
+
+316
+00:10:17,519 --> 00:10:21,680
+with the replacement technique which is
+
+317
+00:10:19,519 --> 00:10:23,360
+these three are set up well so just
+
+318
+00:10:21,680 --> 00:10:25,279
+ignore red because it barely moves when
+
+319
+00:10:23,360 --> 00:10:27,920
+you do this so we can just do all of
+
+320
+00:10:25,279 --> 00:10:29,839
+these and again you have to face green
+
+321
+00:10:27,920 --> 00:10:32,480
+because if we face any other side we get
+
+322
+00:10:29,839 --> 00:10:33,279
+b moves so we're going to do this and
+
+323
+00:10:32,480 --> 00:10:35,360
+then
+
+324
+00:10:33,279 --> 00:10:38,240
+red now just goes in last so align the
+
+325
+00:10:35,360 --> 00:10:39,839
+cross putting red and d2 another great
+
+326
+00:10:38,240 --> 00:10:41,839
+way to do this cross is say orange and
+
+327
+00:10:39,839 --> 00:10:44,160
+blue are correct ignore green for now
+
+328
+00:10:41,839 --> 00:10:46,320
+and also red is correct so we are going
+
+329
+00:10:44,160 --> 00:10:49,120
+to solve these three and do green last
+
+330
+00:10:46,320 --> 00:10:50,720
+so we can do this and this only works
+
+331
+00:10:49,120 --> 00:10:52,160
+when you have inspected to the point
+
+332
+00:10:50,720 --> 00:10:53,839
+where you see that the last piece does
+
+333
+00:10:52,160 --> 00:10:55,680
+end up in a nice spot so don't just do
+
+334
+00:10:53,839 --> 00:10:57,279
+this randomly for three pieces the only
+
+335
+00:10:55,680 --> 00:10:59,120
+reason i'm saying three pieces and do
+
+336
+00:10:57,279 --> 00:11:00,320
+the last one last is because i already
+
+337
+00:10:59,120 --> 00:11:02,399
+knew the last one was going to be in a
+
+338
+00:11:00,320 --> 00:11:04,399
+good spot so if we start by ignoring red
+
+339
+00:11:02,399 --> 00:11:06,079
+first the first move would be f so again
+
+340
+00:11:04,399 --> 00:11:08,560
+i'm going to hold the cube like this to
+
+341
+00:11:06,079 --> 00:11:08,560
+begin with
+
+342
+00:11:10,720 --> 00:11:13,360
+and if i ignore green first then i'll
+
+343
+00:11:12,079 --> 00:11:14,800
+hold it like this because i want my
+
+344
+00:11:13,360 --> 00:11:17,760
+first move to be your d and this one
+
+345
+00:11:14,800 --> 00:11:17,760
+starts to d like that
+
+346
+00:11:19,600 --> 00:11:22,800
+so make sure you really apply these in
+
+347
+00:11:21,120 --> 00:11:24,399
+yourselves because efficiency is not
+
+348
+00:11:22,800 --> 00:11:26,160
+everything you really want to make sure
+
+349
+00:11:24,399 --> 00:11:28,079
+that you're turning can be as fast as
+
+350
+00:11:26,160 --> 00:11:29,360
+possible using the best habits all of
+
+351
+00:11:28,079 --> 00:11:30,880
+these cross solutions had no cube
+
+352
+00:11:29,360 --> 00:11:32,800
+rotations and please don't use cube
+
+353
+00:11:30,880 --> 00:11:34,480
+rotations in your cross there's always a
+
+354
+00:11:32,800 --> 00:11:38,440
+better way to do it thanks for watching
+
+355
+00:11:34,480 --> 00:11:38,440
+and i'll see you guys next time
+

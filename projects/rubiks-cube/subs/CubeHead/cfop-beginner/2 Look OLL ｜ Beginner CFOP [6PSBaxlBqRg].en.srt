@@ -1,0 +1,551 @@
+1
+00:00:00,120 --> 00:00:03,000
+OLL is the third step of the CFOP method
+
+2
+00:00:03,000 --> 00:00:05,640
+and stands for "Orientation of the Last Layer"
+
+3
+00:00:05,640 --> 00:00:09,600
+the goal of OLL is to create a\h
+yellow face after finishing F2L
+
+4
+00:00:09,600 --> 00:00:11,760
+to do this you look at the pattern of the yellow\h\h
+
+5
+00:00:11,760 --> 00:00:16,180
+last layer pieces and perform an\h
+algorithm that solves that case t
+
+6
+00:00:16,180 --> 00:00:21,440
+he problem is that there are 57 cases in total and\h
+while you could learn an algorithm for each case
+
+7
+00:00:21,440 --> 00:00:23,480
+if you're starting out you don't want to do this
+
+8
+00:00:23,480 --> 00:00:28,320
+so instead I'm going to teach you nine algorithms\h
+for which you can always do OLL in two steps
+
+9
+00:00:28,320 --> 00:00:31,440
+or sometimes just one step if\h
+you already have a yellow cross
+
+10
+00:00:31,440 --> 00:00:33,520
+and I'll also show you a way how you can just use\h\h
+
+11
+00:00:33,520 --> 00:00:37,600
+four algorithms to always do\h
+OLL in three steps or fewer
+
+12
+00:00:37,600 --> 00:00:41,480
+just like in the beginner method the\h
+first step is to create a yellow cross
+
+13
+00:00:41,480 --> 00:00:44,440
+and by the way this is a good tip, but\h
+for any of the cases we're going to get
+
+14
+00:00:44,440 --> 00:00:46,000
+if you want to get them in the right position\h\h
+
+15
+00:00:46,000 --> 00:00:48,560
+don't rotate your cube but\h
+just turn the upper layer
+
+16
+00:00:48,560 --> 00:00:58,560
+if you have a line make sure you keep it\h
+horizontal and you do F (R U R' U') F'
+
+17
+00:00:58,560 --> 00:01:02,200
+that creates a cross and and now that you're\h
+a cuber it's time that I call it what it is
+
+18
+00:01:02,200 --> 00:01:05,480
+it's F sexy move F'
+
+19
+00:01:06,080 --> 00:01:07,440
+this creates a cross
+
+20
+00:01:07,440 --> 00:01:09,000
+once again looking at the yellow edges
+
+21
+00:01:09,000 --> 00:01:12,520
+if you have a hook hold it\h
+in the bottom right like so
+
+22
+00:01:12,520 --> 00:01:14,280
+and the algorithm is pretty much the same
+
+23
+00:01:14,280 --> 00:01:16,960
+the only difference is that\h
+instead of doing an F move
+
+24
+00:01:16,960 --> 00:01:21,640
+we start with a wide f move like\h
+an F with the middle layer as well
+
+25
+00:01:21,640 --> 00:01:26,160
+so f ( sexy move ) f'
+
+26
+00:01:26,720 --> 00:01:27,920
+this creates a cross
+
+27
+00:01:27,920 --> 00:01:29,400
+and finally if you only have a dot
+
+28
+00:01:29,400 --> 00:01:32,480
+it doesn't matter what angle you\h
+do it from because it is a dot
+
+29
+00:01:32,480 --> 00:01:37,040
+you can just do what you do for\h
+the line case which is F (sexy) F'
+
+30
+00:01:37,040 --> 00:01:40,880
+and then it's in the position to do what\h
+you would do for a hook case which is
+
+31
+00:01:40,880 --> 00:01:42,760
+f (sexy) f'
+
+32
+00:01:43,440 --> 00:01:47,320
+next up I'm going to teach you two\h
+algorithms that you need for a three look OLL
+
+33
+00:01:47,320 --> 00:01:49,640
+but these are really easy once\h
+again and one of them you already\h\h
+
+34
+00:01:49,640 --> 00:01:51,800
+know from The Beginner's method which is this one
+
+35
+00:01:51,800 --> 00:01:52,920
+and that's a Sune
+
+36
+00:01:52,920 --> 00:01:55,200
+how you recognize it, it kind of looks like a\h\h
+
+37
+00:01:55,200 --> 00:01:58,520
+fish right here and the yellow\h
+sticker right here faces to you
+
+38
+00:01:58,520 --> 00:02:00,480
+that's how you know you have a Sune
+
+39
+00:02:00,480 --> 00:02:02,160
+the algorithm goes like this:
+
+40
+00:02:02,160 --> 00:02:03,640
+take out the pair
+
+41
+00:02:03,640 --> 00:02:05,120
+realign the cross
+
+42
+00:02:05,120 --> 00:02:06,560
+put it in the back
+
+43
+00:02:06,560 --> 00:02:08,080
+open the slot again
+
+44
+00:02:08,080 --> 00:02:11,080
+reinserting it and closing it again
+
+45
+00:02:11,080 --> 00:02:12,840
+that creates the yellow face
+
+46
+00:02:12,840 --> 00:02:17,600
+now the next case is if you have a fish but\h
+the yellow sticker right here doesn't face you
+
+47
+00:02:17,600 --> 00:02:19,200
+it faces to the side
+
+48
+00:02:19,200 --> 00:02:20,320
+if you have this you do U2
+
+49
+00:02:20,840 --> 00:02:24,680
+if the fish is in that position like the fins\h
+right here, the yellow sticker faces to you
+
+50
+00:02:24,680 --> 00:02:26,640
+the algorithm is pretty\h
+much the same but in Reverse
+
+51
+00:02:26,640 --> 00:02:28,480
+so let me explain how it goes
+
+52
+00:02:28,480 --> 00:02:33,120
+you do R U2 first so you put the\h
+pair in the back straight away
+
+53
+00:02:33,120 --> 00:02:38,120
+you realign the cross you move the\h
+pair closer and then you insert it
+
+54
+00:02:38,120 --> 00:02:42,440
+so using just the four algorithms I just\h
+showed you you can already do three look OLL
+
+55
+00:02:42,440 --> 00:02:43,520
+let me explain how that goes
+
+56
+00:02:43,520 --> 00:02:45,240
+so Step One is creating a cross
+
+57
+00:02:45,240 --> 00:02:48,720
+I have a line so I do F (sexy) F'
+
+58
+00:02:48,720 --> 00:02:53,520
+sometimes like in this case you already get\h
+a Sune so in this case it is only two look
+
+59
+00:02:53,520 --> 00:02:57,520
+but if after creating the yellow cross\h
+you have two yellow Corners facing up
+
+60
+00:02:57,520 --> 00:03:02,120
+you want to make sure that the sticker\h
+in the the left front is also yellow
+
+61
+00:03:02,120 --> 00:03:05,200
+so this is not yellow, this is not yellow,\h\h
+
+62
+00:03:05,200 --> 00:03:08,160
+but make sure that the sticker\h
+in the front left is yellow
+
+63
+00:03:08,160 --> 00:03:13,360
+then you can do a Sune which will create\h
+one of the two Sunes you just learned
+
+64
+00:03:13,360 --> 00:03:16,640
+and if you created a yellow cross\h
+with no yellow Corners facing up
+
+65
+00:03:16,640 --> 00:03:17,320
+like here
+
+66
+00:03:17,320 --> 00:03:20,560
+make sure that the sticker in\h
+the left front faces to the side
+
+67
+00:03:20,560 --> 00:03:23,040
+so right now this yellow sticker faces to the side
+
+68
+00:03:23,040 --> 00:03:25,080
+not like this, but like this
+
+69
+00:03:25,080 --> 00:03:29,480
+if you then do a Sune you will create\h
+one of the Sune cases you already know
+
+70
+00:03:29,480 --> 00:03:30,960
+but if you want to do everything 2 look
+
+71
+00:03:30,960 --> 00:03:32,360
+which I really advise you to do
+
+72
+00:03:32,360 --> 00:03:34,160
+I'm going to teach you five more algorithms
+
+73
+00:03:34,160 --> 00:03:37,840
+and I'm going to do my best to explain\h
+them in a way that they're easy to remember
+
+74
+00:03:37,840 --> 00:03:41,200
+the first case is a cross case\h
+with two headlights on either side
+
+75
+00:03:41,200 --> 00:03:44,680
+so make sure they face to the\h
+left and the right like so
+
+76
+00:03:44,680 --> 00:03:48,720
+the algorithm is really similar to a Sune,\h
+so just keep track of the pair once again
+
+77
+00:03:48,720 --> 00:03:51,720
+so take out the pair, put it in the back
+
+78
+00:03:51,720 --> 00:03:55,000
+be like "I'm going to reinsert\h
+it, no I'm not going to do it"
+
+79
+00:03:55,000 --> 00:03:57,040
+put it back in the back
+
+80
+00:03:57,040 --> 00:03:59,400
+and then insert it from there
+
+81
+00:03:59,400 --> 00:04:02,960
+next next up we have the cross case\h
+but these two stickers face outwards
+
+82
+00:04:02,960 --> 00:04:05,320
+so we have these two on the\h
+left and this one faces you
+
+83
+00:04:05,320 --> 00:04:08,680
+the algorithm is really easy to remember\h
+because we have a lot of similar moves
+
+84
+00:04:08,680 --> 00:04:13,560
+so we start with R U2 and I advise you\h
+to not let go of this face right now
+
+85
+00:04:13,560 --> 00:04:20,680
+because we have R2 U' R2 U' R2 once again
+
+86
+00:04:20,680 --> 00:04:25,120
+and this time we just reinsert the pair so U2 R
+
+87
+00:04:25,120 --> 00:04:25,560
+just like
+
+88
+00:04:25,560 --> 00:04:27,120
+that next up we have this case right here
+
+89
+00:04:27,120 --> 00:04:31,160
+so we have this big block right here\h
+and the these two stickers face outward
+
+90
+00:04:31,160 --> 00:04:33,720
+so keep them on the left this sticker facing you
+
+91
+00:04:33,720 --> 00:04:39,320
+and we start with a sexy move but the first\h
+move is a wide move so we do r U R' U'
+
+92
+00:04:41,600 --> 00:04:46,840
+and looking at this block, we kind of\h
+want to resolve everything we do r'
+
+93
+00:04:46,840 --> 00:04:49,680
+so that brings this block like that then we\h\h
+
+94
+00:04:49,680 --> 00:04:56,720
+can do F R F' which finishes the\h
+cross again and the yellow face
+
+95
+00:04:56,720 --> 00:04:59,800
+now if you know previous algorithm,\h
+you pretty much know this case as well
+
+96
+00:04:59,800 --> 00:05:04,480
+because it is the same algorithm but the\h
+last F' is put in the front this time
+
+97
+00:05:04,480 --> 00:05:08,840
+so for this case we have two corners facing\h
+up and this yellow sticker facing you
+
+98
+00:05:08,840 --> 00:05:12,200
+so we cannot do it from this side,\h
+we need to do it from this side
+
+99
+00:05:15,860 --> 00:05:27,140
+then we do the same as previous algorithm\h
+so r U R' U' r' F R just like that
+
+100
+00:05:27,140 --> 00:05:29,540
+so this time once again we have this Yellow Block
+
+101
+00:05:29,540 --> 00:05:32,420
+but right now these two yellow\h
+stickers create headlights
+
+102
+00:05:32,420 --> 00:05:35,420
+so they're not facing outwards\h
+but we have headlights
+
+103
+00:05:35,420 --> 00:05:37,420
+make sure the headlights face you
+
+104
+00:05:37,420 --> 00:05:41,660
+and for this algorithm I advise\h
+you to follow my hand movements
+
+105
+00:05:41,660 --> 00:05:46,460
+because it's going to be way easier and way\h
+faster if you do it exactly the same as I show you
+
+106
+00:05:46,460 --> 00:05:49,260
+the algorithm is pretty difficult\h
+but there is some symmetry in it\h\h
+
+107
+00:05:49,260 --> 00:05:51,460
+so just do it a couple of times\h
+and you'll get the hang of it
+
+108
+00:05:51,460 --> 00:05:54,940
+so starting with thumb on the\h
+bottom we're going to do an R2
+
+109
+00:05:54,940 --> 00:05:58,220
+and then we can use our\h
+left ring finger for D move
+
+110
+00:05:59,020 --> 00:06:04,580
+R' U2 R which pretty much\h
+puts this pair in the back
+
+111
+00:06:04,580 --> 00:06:10,020
+and then we can use the ring finger of\h
+our right hand to do a D' just like that
+
+112
+00:06:10,020 --> 00:06:14,980
+and right now we just\h
+reinsert this pair so R' U2 R'
+
+113
+00:06:15,780 --> 00:06:16,540
+yellow face
+
+114
+00:06:16,540 --> 00:06:18,820
+so right now every time you finish with F2L
+
+115
+00:06:18,820 --> 00:06:20,420
+just look at the yellow pieces
+
+116
+00:06:20,420 --> 00:06:23,260
+look at the yellow edges create a cross
+
+117
+00:06:23,260 --> 00:06:29,820
+and then use one of the algorithms I showed before\h
+and you'll be able to finish OLL in two steps
+
+118
+00:06:29,820 --> 00:06:34,180
+to finish the cube now we only need to\h
+do PLL the last step of the CFOP method
+
+119
+00:06:34,180 --> 00:06:35,980
+for that check the video right here
+
+120
+00:06:35,980 --> 00:06:38,460
+and remember guys if you want\h
+to buy yourself a Speed Cube go\h\h
+
+121
+00:06:38,460 --> 00:06:42,940
+to thecubicle.com and use discount code\h
+"CUBEHEAD" for a HUUUUUGGEEEEEE discount
+

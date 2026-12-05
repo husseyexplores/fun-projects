@@ -1,0 +1,1260 @@
+1
+00:00:00,000 --> 00:00:04,319
+number one find all the cross pieces
+
+2
+00:00:02,399 --> 00:00:05,920
+before you start solving when an
+
+3
+00:00:04,319 --> 00:00:07,839
+advanced cuber looks at the scrambled
+
+4
+00:00:05,920 --> 00:00:10,320
+cube they will always find all of the
+
+5
+00:00:07,839 --> 00:00:13,120
+cross pieces before starting their solve
+
+6
+00:00:10,320 --> 00:00:14,960
+and then just solve all of them at once
+
+7
+00:00:13,120 --> 00:00:16,480
+this can seem like an impossible level
+
+8
+00:00:14,960 --> 00:00:18,480
+of planning but it's much easier to
+
+9
+00:00:16,480 --> 00:00:20,320
+reach that level if you begin early with
+
+10
+00:00:18,480 --> 00:00:22,480
+good habits and find all the cross
+
+11
+00:00:20,320 --> 00:00:24,320
+pieces before you start solving even if
+
+12
+00:00:22,480 --> 00:00:26,240
+you cannot plan what to do with every
+
+13
+00:00:24,320 --> 00:00:27,760
+single piece just knowing where they all
+
+14
+00:00:26,240 --> 00:00:29,519
+are can really help out with the
+
+15
+00:00:27,760 --> 00:00:31,519
+beginner method the easiest one to solve
+
+16
+00:00:29,519 --> 00:00:33,920
+is red because we just put it under red
+
+17
+00:00:31,519 --> 00:00:35,520
+and move it up and before doing that if
+
+18
+00:00:33,920 --> 00:00:37,200
+you just look at your other cross pieces
+
+19
+00:00:35,520 --> 00:00:39,360
+you can see that green is roughly going
+
+20
+00:00:37,200 --> 00:00:41,440
+to stay here and blue starts on the
+
+21
+00:00:39,360 --> 00:00:44,000
+right side of red and it's not going to
+
+22
+00:00:41,440 --> 00:00:46,160
+change that so once you move up red you
+
+23
+00:00:44,000 --> 00:00:47,760
+can then just select to do green or blue
+
+24
+00:00:46,160 --> 00:00:49,520
+without having to look around the cube
+
+25
+00:00:47,760 --> 00:00:51,280
+again for your next piece finding all
+
+26
+00:00:49,520 --> 00:00:53,280
+the pieces before you get started can
+
+27
+00:00:51,280 --> 00:00:55,440
+also help you avoid to tunnel vision on
+
+28
+00:00:53,280 --> 00:00:57,600
+the easiest case and instead try and set
+
+29
+00:00:55,440 --> 00:00:59,440
+up an easier entire cross in this
+
+30
+00:00:57,600 --> 00:01:01,520
+example a lot of beginners will start by
+
+31
+00:00:59,440 --> 00:01:03,440
+solving red but you can notice first
+
+32
+00:01:01,520 --> 00:01:05,760
+that orange and green being right next
+
+33
+00:01:03,440 --> 00:01:07,920
+to each other is really convenient for
+
+34
+00:01:05,760 --> 00:01:10,400
+later so if we do that first and then
+
+35
+00:01:07,920 --> 00:01:13,200
+solve red the cross gets much easier and
+
+36
+00:01:10,400 --> 00:01:14,799
+once you solve red green and orange you
+
+37
+00:01:13,200 --> 00:01:16,320
+don't have to look for blue because we
+
+38
+00:01:14,799 --> 00:01:18,400
+know that it was just right here from
+
+39
+00:01:16,320 --> 00:01:20,000
+the start if you start every solve by
+
+40
+00:01:18,400 --> 00:01:21,840
+finding your cross pieces and trying to
+
+41
+00:01:20,000 --> 00:01:23,680
+keep track of roughly where they are it
+
+42
+00:01:21,840 --> 00:01:25,600
+makes peace relationships much easier to
+
+43
+00:01:23,680 --> 00:01:27,680
+visualize in the future one common
+
+44
+00:01:25,600 --> 00:01:29,600
+technique is solving one piece in order
+
+45
+00:01:27,680 --> 00:01:31,920
+to replace a different piece so that can
+
+46
+00:01:29,600 --> 00:01:33,600
+be solved more easily it's very hard to
+
+47
+00:01:31,920 --> 00:01:36,240
+see these things if you always focus on
+
+48
+00:01:33,600 --> 00:01:38,240
+one piece at a time number two proper
+
+49
+00:01:36,240 --> 00:01:40,000
+turning technique and finger tricks you
+
+50
+00:01:38,240 --> 00:01:42,560
+want to turn the cube fast so you have
+
+51
+00:01:40,000 --> 00:01:44,320
+to avoid wrist turns like this the best
+
+52
+00:01:42,560 --> 00:01:46,560
+way to hold the cube is with thumbs on
+
+53
+00:01:44,320 --> 00:01:48,399
+front and middle and ring finger on the
+
+54
+00:01:46,560 --> 00:01:50,320
+back we're still going to use wrist
+
+55
+00:01:48,399 --> 00:01:52,720
+turns but only for the right side and
+
+56
+00:01:50,320 --> 00:01:54,560
+the left side no other turn is allowed
+
+57
+00:01:52,720 --> 00:01:56,479
+to be wrist turn instead you turn the
+
+58
+00:01:54,560 --> 00:01:58,799
+top with your index fingers you turn the
+
+59
+00:01:56,479 --> 00:02:00,880
+bottom with your ring fingers the front
+
+60
+00:01:58,799 --> 00:02:02,560
+can be done with index finger or thumb
+
+61
+00:02:00,880 --> 00:02:04,719
+with either hand depending on the
+
+62
+00:02:02,560 --> 00:02:06,079
+situation with just those simple turning
+
+63
+00:02:04,719 --> 00:02:09,840
+techniques you can do a lot of
+
+64
+00:02:06,079 --> 00:02:09,840
+algorithms quite quickly
+
+65
+00:02:10,239 --> 00:02:13,680
+those are just the basics and of course
+
+66
+00:02:12,000 --> 00:02:15,920
+there is more to learn like double
+
+67
+00:02:13,680 --> 00:02:17,599
+flicks and double flick on the bottom
+
+68
+00:02:15,920 --> 00:02:19,840
+and turning the front like this turning
+
+69
+00:02:17,599 --> 00:02:22,000
+the top like that middle layer turns
+
+70
+00:02:19,840 --> 00:02:23,760
+double middle layer turns the most basic
+
+71
+00:02:22,000 --> 00:02:25,920
+turning technique and finger tricks will
+
+72
+00:02:23,760 --> 00:02:27,920
+get your algorithms decently fast but
+
+73
+00:02:25,920 --> 00:02:29,920
+you definitely can get them faster with
+
+74
+00:02:27,920 --> 00:02:31,440
+more advanced finger tricks and that is
+
+75
+00:02:29,920 --> 00:02:33,120
+something to learn later on you should
+
+76
+00:02:31,440 --> 00:02:34,560
+not learn all of it at once but if you
+
+77
+00:02:33,120 --> 00:02:37,360
+want to see what they are then you can
+
+78
+00:02:34,560 --> 00:02:39,680
+check out my finger tricks video
+
+79
+00:02:37,360 --> 00:02:41,440
+number three get a good speedcube the
+
+80
+00:02:39,680 --> 00:02:42,800
+cube that i use is custom setup by
+
+81
+00:02:41,440 --> 00:02:45,519
+speedcubeshop and is linked in the
+
+82
+00:02:42,800 --> 00:02:47,440
+description it is 25 which is on the
+
+83
+00:02:45,519 --> 00:02:49,200
+slightly cheaper end there are a lot of
+
+84
+00:02:47,440 --> 00:02:51,200
+good cubes you can get at varying price
+
+85
+00:02:49,200 --> 00:02:53,200
+ranges and if you have any of these then
+
+86
+00:02:51,200 --> 00:02:54,640
+they are probably good enough if you
+
+87
+00:02:53,200 --> 00:02:56,720
+have a cube and you don't know if it's
+
+88
+00:02:54,640 --> 00:02:58,800
+good it should be able to corner cut
+
+89
+00:02:56,720 --> 00:03:00,480
+which means turning when not aligned
+
+90
+00:02:58,800 --> 00:03:02,000
+this is called regular corner cutting
+
+91
+00:03:00,480 --> 00:03:03,280
+and this is called reverse corner
+
+92
+00:03:02,000 --> 00:03:05,280
+cutting where that piece should get
+
+93
+00:03:03,280 --> 00:03:07,360
+caught but it just goes anyway also it
+
+94
+00:03:05,280 --> 00:03:09,200
+needs to be able to turn relatively fast
+
+95
+00:03:07,360 --> 00:03:11,519
+and you don't want pieces popping out on
+
+96
+00:03:09,200 --> 00:03:13,280
+their own and you want it to be lubed i
+
+97
+00:03:11,519 --> 00:03:15,280
+like weight one as a general purpose
+
+98
+00:03:13,280 --> 00:03:17,200
+lube and lunar if you want a cube to be
+
+99
+00:03:15,280 --> 00:03:18,800
+faster than it already is if you don't
+
+100
+00:03:17,200 --> 00:03:21,120
+lube your cube it builds up dust and
+
+101
+00:03:18,800 --> 00:03:22,959
+slowly goes from good to bad sorry i
+
+102
+00:03:21,120 --> 00:03:25,440
+couldn't find my rubik's brand this is
+
+103
+00:03:22,959 --> 00:03:26,799
+my rubik's impossible having a cube that
+
+104
+00:03:25,440 --> 00:03:28,239
+doesn't turn well will force you to
+
+105
+00:03:26,799 --> 00:03:30,080
+constantly realign because it just
+
+106
+00:03:28,239 --> 00:03:32,080
+doesn't corner cut so you'll make a lot
+
+107
+00:03:30,080 --> 00:03:33,599
+of habits of slight readjustments and
+
+108
+00:03:32,080 --> 00:03:35,280
+that is just not something that you need
+
+109
+00:03:33,599 --> 00:03:37,360
+to do on a speedcube and it will slow
+
+110
+00:03:35,280 --> 00:03:39,519
+you down so get a good speedcube and
+
+111
+00:03:37,360 --> 00:03:42,000
+learn how to do stuff properly number
+
+112
+00:03:39,519 --> 00:03:44,239
+four look for patterns when memorizing
+
+113
+00:03:42,000 --> 00:03:46,640
+algorithms algorithms can be very long
+
+114
+00:03:44,239 --> 00:03:48,879
+and memorizing all that information many
+
+115
+00:03:46,640 --> 00:03:50,799
+times over can be very difficult without
+
+116
+00:03:48,879 --> 00:03:52,879
+some memory shortcuts one technique is
+
+117
+00:03:50,799 --> 00:03:54,879
+looking for hand movement patterns how i
+
+118
+00:03:52,879 --> 00:03:56,799
+memorize this algorithm is i start by
+
+119
+00:03:54,879 --> 00:03:58,720
+moving the right side up turn the top
+
+120
+00:03:56,799 --> 00:04:01,599
+twice and now it's just going to be
+
+121
+00:03:58,720 --> 00:04:03,840
+alternating right hand up and down twice
+
+122
+00:04:01,599 --> 00:04:06,000
+and the left hand is just going to move
+
+123
+00:04:03,840 --> 00:04:09,120
+one at a time so it's going to be two
+
+124
+00:04:06,000 --> 00:04:11,200
+here and then push once two here push
+
+125
+00:04:09,120 --> 00:04:13,519
+once two here and then once you get to
+
+126
+00:04:11,200 --> 00:04:15,599
+this point then you do double turn and
+
+127
+00:04:13,519 --> 00:04:17,199
+this so there's the entire midsection
+
+128
+00:04:15,599 --> 00:04:19,120
+which is just repetition and the
+
+129
+00:04:17,199 --> 00:04:21,040
+beginning and end are just reverses of
+
+130
+00:04:19,120 --> 00:04:23,199
+each other another technique is watching
+
+131
+00:04:21,040 --> 00:04:25,360
+blocks so as we do this algorithm i'm
+
+132
+00:04:23,199 --> 00:04:27,600
+going to watch the front left block and
+
+133
+00:04:25,360 --> 00:04:30,639
+see where it goes so i do the front turn
+
+134
+00:04:27,600 --> 00:04:32,160
+and then i'm going to move it in here
+
+135
+00:04:30,639 --> 00:04:34,240
+turn the top with my left hand i just
+
+136
+00:04:32,160 --> 00:04:36,400
+memorize that and then move this one
+
+137
+00:04:34,240 --> 00:04:38,639
+back and undo that front turn in the
+
+138
+00:04:36,400 --> 00:04:40,960
+second half i watch this pair i'm going
+
+139
+00:04:38,639 --> 00:04:43,680
+to take it out like this and then put it
+
+140
+00:04:40,960 --> 00:04:45,440
+back in like this
+
+141
+00:04:43,680 --> 00:04:47,680
+in some algorithms you can use both
+
+142
+00:04:45,440 --> 00:04:49,680
+techniques the jperm has the four moves
+
+143
+00:04:47,680 --> 00:04:51,759
+from the beginner method but it also has
+
+144
+00:04:49,680 --> 00:04:53,440
+a really similar thing right before it
+
+145
+00:04:51,759 --> 00:04:55,759
+which you can do
+
+146
+00:04:53,440 --> 00:04:57,199
+like this with your left hand doing that
+
+147
+00:04:55,759 --> 00:04:59,360
+then your left hand just does the same
+
+148
+00:04:57,199 --> 00:05:01,440
+thing right here and that covers the
+
+149
+00:04:59,360 --> 00:05:03,919
+first eight moves the last few moves are
+
+150
+00:05:01,440 --> 00:05:05,919
+just solving this block to the square
+
+151
+00:05:03,919 --> 00:05:07,360
+and then putting this one back where it
+
+152
+00:05:05,919 --> 00:05:09,759
+is solved
+
+153
+00:05:07,360 --> 00:05:12,080
+number five what to do when you cannot
+
+154
+00:05:09,759 --> 00:05:13,680
+find a piece with practice you'll be
+
+155
+00:05:12,080 --> 00:05:15,440
+pretty good at noticing the pieces you
+
+156
+00:05:13,680 --> 00:05:17,680
+want that are in view and just solving
+
+157
+00:05:15,440 --> 00:05:19,360
+them but if you don't see the piece that
+
+158
+00:05:17,680 --> 00:05:21,440
+you want then you need to know where
+
+159
+00:05:19,360 --> 00:05:22,960
+your blind spots are if you are solving
+
+160
+00:05:21,440 --> 00:05:25,360
+the cross and you don't see your last
+
+161
+00:05:22,960 --> 00:05:27,360
+cross piece your blind spot is the four
+
+162
+00:05:25,360 --> 00:05:29,520
+pieces at the back ideally you should
+
+163
+00:05:27,360 --> 00:05:31,199
+follow tip number one and have tracked
+
+164
+00:05:29,520 --> 00:05:32,960
+all your cross pieces but even if you
+
+165
+00:05:31,199 --> 00:05:34,720
+didn't then you can know right away it
+
+166
+00:05:32,960 --> 00:05:36,320
+is just at the back and if you are
+
+167
+00:05:34,720 --> 00:05:38,560
+looking for a piece that goes with this
+
+168
+00:05:36,320 --> 00:05:40,160
+and you can't find it then it of course
+
+169
+00:05:38,560 --> 00:05:42,560
+is going to be at the back because those
+
+170
+00:05:40,160 --> 00:05:45,440
+are the pieces you cannot see
+
+171
+00:05:42,560 --> 00:05:47,280
+number six reduce cube rotations a key
+
+172
+00:05:45,440 --> 00:05:49,199
+rotation is just turning the whole cube
+
+173
+00:05:47,280 --> 00:05:50,720
+to help you find pieces or reposition
+
+174
+00:05:49,199 --> 00:05:52,400
+your hands we want to avoid cube
+
+175
+00:05:50,720 --> 00:05:54,160
+rotations because they are slow and
+
+176
+00:05:52,400 --> 00:05:55,680
+don't accomplish any turns on the cube
+
+177
+00:05:54,160 --> 00:05:57,520
+one example of how to avoid key
+
+178
+00:05:55,680 --> 00:05:59,280
+rotations is during the first two layers
+
+179
+00:05:57,520 --> 00:06:00,800
+no matter what method you use you want
+
+180
+00:05:59,280 --> 00:06:02,800
+to turn the top to help you find new
+
+181
+00:06:00,800 --> 00:06:04,720
+pieces usually just turning the top will
+
+182
+00:06:02,800 --> 00:06:06,560
+help you find pieces you want and if you
+
+183
+00:06:04,720 --> 00:06:08,319
+did a cube rotation instead you could
+
+184
+00:06:06,560 --> 00:06:10,160
+still find it but that is just slower
+
+185
+00:06:08,319 --> 00:06:11,840
+and same idea for the last layer you
+
+186
+00:06:10,160 --> 00:06:13,759
+don't have to do this before making the
+
+187
+00:06:11,840 --> 00:06:15,680
+cross on top instead you can just turn
+
+188
+00:06:13,759 --> 00:06:18,479
+the top and then start
+
+189
+00:06:15,680 --> 00:06:20,479
+number seven do time solves and untimed
+
+190
+00:06:18,479 --> 00:06:21,840
+solves if you want to get faster of
+
+191
+00:06:20,479 --> 00:06:23,199
+course you have to time yourselves
+
+192
+00:06:21,840 --> 00:06:25,039
+because you have to know how fast you're
+
+193
+00:06:23,199 --> 00:06:27,120
+going and whether something you're doing
+
+194
+00:06:25,039 --> 00:06:28,960
+is or isn't fast and you also need to
+
+195
+00:06:27,120 --> 00:06:31,759
+force yourself to go fast and that is
+
+196
+00:06:28,960 --> 00:06:34,479
+what the timer is for however the timer
+
+197
+00:06:31,759 --> 00:06:36,560
+can also be your worst enemy as a
+
+198
+00:06:34,479 --> 00:06:38,720
+speedcuber who's trying to improve your
+
+199
+00:06:36,560 --> 00:06:41,520
+goal should be to get as fast as
+
+200
+00:06:38,720 --> 00:06:43,680
+possible eventually but what happens for
+
+201
+00:06:41,520 --> 00:06:46,000
+a lot of cubers is as soon as you put a
+
+202
+00:06:43,680 --> 00:06:48,880
+timer in front of them the goal becomes
+
+203
+00:06:46,000 --> 00:06:50,639
+make this solve as fast as possible and
+
+204
+00:06:48,880 --> 00:06:52,800
+you see the pros solving the cross on
+
+205
+00:06:50,639 --> 00:06:54,639
+the bottom but maybe you'll just do
+
+206
+00:06:52,800 --> 00:06:57,199
+cross on top for now because you're not
+
+207
+00:06:54,639 --> 00:06:58,960
+very good at cross at the bottom oh this
+
+208
+00:06:57,199 --> 00:07:00,720
+f2l case you learned how to solve it
+
+209
+00:06:58,960 --> 00:07:02,400
+recently but you can't remember right
+
+210
+00:07:00,720 --> 00:07:04,160
+now so maybe you'll just do the old way
+
+211
+00:07:02,400 --> 00:07:06,319
+that you used to do it if you take the
+
+212
+00:07:04,160 --> 00:07:08,000
+timer away it makes it much easier to
+
+213
+00:07:06,319 --> 00:07:09,919
+think clearly about what you should be
+
+214
+00:07:08,000 --> 00:07:11,840
+doing and that is solving the case as
+
+215
+00:07:09,919 --> 00:07:14,000
+efficiently as you know how to do
+
+216
+00:07:11,840 --> 00:07:15,759
+practicing without a timer makes it much
+
+217
+00:07:14,000 --> 00:07:17,759
+easier to do what you think you should
+
+218
+00:07:15,759 --> 00:07:20,080
+be doing instead of just what you are
+
+219
+00:07:17,759 --> 00:07:22,000
+used to now that doesn't mean an untimed
+
+220
+00:07:20,080 --> 00:07:24,080
+solve needs to be a slow solve you can
+
+221
+00:07:22,000 --> 00:07:25,840
+still try to do it fast but stop if
+
+222
+00:07:24,080 --> 00:07:28,000
+you're in a moment where you think you
+
+223
+00:07:25,840 --> 00:07:29,840
+could do something better like right
+
+224
+00:07:28,000 --> 00:07:32,080
+here do i really need to look at this
+
+225
+00:07:29,840 --> 00:07:34,960
+side or can i just deduce that that is
+
+226
+00:07:32,080 --> 00:07:36,639
+red and move on to solving it these are
+
+227
+00:07:34,960 --> 00:07:38,800
+the little thoughts that you can have in
+
+228
+00:07:36,639 --> 00:07:40,880
+untimed solves and not be punished for
+
+229
+00:07:38,800 --> 00:07:43,120
+while if you are timing yourself then it
+
+230
+00:07:40,880 --> 00:07:45,360
+makes it really hard to think this way
+
+231
+00:07:43,120 --> 00:07:48,240
+number eight learning something new will
+
+232
+00:07:45,360 --> 00:07:49,919
+make you slower and that is okay
+
+233
+00:07:48,240 --> 00:07:52,080
+this is a type of comment i get on my
+
+234
+00:07:49,919 --> 00:07:54,240
+f2l videos all the time why does
+
+235
+00:07:52,080 --> 00:07:56,560
+learning f2l make me slower i just want
+
+236
+00:07:54,240 --> 00:07:59,199
+to do my beginner method stuff one piece
+
+237
+00:07:56,560 --> 00:08:01,440
+at a time well the thing with f2l is at
+
+238
+00:07:59,199 --> 00:08:04,080
+first it feels like okay put this at the
+
+239
+00:08:01,440 --> 00:08:06,080
+specific spot and then move it that way
+
+240
+00:08:04,080 --> 00:08:08,000
+and then get the corner on top of it
+
+241
+00:08:06,080 --> 00:08:10,479
+move it back and then solve this case
+
+242
+00:08:08,000 --> 00:08:13,360
+which goes like that but eventually it
+
+243
+00:08:10,479 --> 00:08:15,360
+becomes oh hey it's this one i know how
+
+244
+00:08:13,360 --> 00:08:16,319
+to do that one i also know how to do
+
+245
+00:08:15,360 --> 00:08:17,840
+this one
+
+246
+00:08:16,319 --> 00:08:19,680
+this also applies to last layer
+
+247
+00:08:17,840 --> 00:08:21,440
+algorithms i need this edge here and
+
+248
+00:08:19,680 --> 00:08:23,680
+they swap i need these two corners to
+
+249
+00:08:21,440 --> 00:08:25,680
+swap okay i will do the one that goes
+
+250
+00:08:23,680 --> 00:08:27,599
+like this with the left hand here then
+
+251
+00:08:25,680 --> 00:08:29,520
+with the left hand here and then solve
+
+252
+00:08:27,599 --> 00:08:31,759
+this block and then solve this block and
+
+253
+00:08:29,520 --> 00:08:34,479
+now i am done but eventually it's just
+
+254
+00:08:31,759 --> 00:08:36,000
+oh that pattern i do this thing
+
+255
+00:08:34,479 --> 00:08:38,080
+learning anything new is going to make
+
+256
+00:08:36,000 --> 00:08:40,320
+you slower because you have no practice
+
+257
+00:08:38,080 --> 00:08:42,880
+in it in fact i made a whole video where
+
+258
+00:08:40,320 --> 00:08:45,440
+i just did a bunch of technically easy
+
+259
+00:08:42,880 --> 00:08:47,600
+challenges but i failed pretty hard at a
+
+260
+00:08:45,440 --> 00:08:50,080
+lot of them just because they were new
+
+261
+00:08:47,600 --> 00:08:52,640
+to me the only way to overcome this is
+
+262
+00:08:50,080 --> 00:08:54,800
+practice and repetition number nine
+
+263
+00:08:52,640 --> 00:08:56,640
+being color neutral a lot of people
+
+264
+00:08:54,800 --> 00:08:58,320
+including myself teach by starting with
+
+265
+00:08:56,640 --> 00:09:00,320
+the white cross i think it's just like
+
+266
+00:08:58,320 --> 00:09:02,080
+the normal thing everyone does but if
+
+267
+00:09:00,320 --> 00:09:04,000
+you want you can of course start with
+
+268
+00:09:02,080 --> 00:09:06,080
+any color because there's nothing better
+
+269
+00:09:04,000 --> 00:09:08,160
+about starting with white so if there's
+
+270
+00:09:06,080 --> 00:09:09,760
+an easier cross on a different color of
+
+271
+00:09:08,160 --> 00:09:11,680
+course you can do that but if you are
+
+272
+00:09:09,760 --> 00:09:13,440
+not used to it it is not going to make
+
+273
+00:09:11,680 --> 00:09:14,800
+you any faster in the moment because
+
+274
+00:09:13,440 --> 00:09:16,480
+you're going to have to start filtering
+
+275
+00:09:14,800 --> 00:09:18,320
+for that color and not the color that
+
+276
+00:09:16,480 --> 00:09:20,240
+you are used to if you want to become
+
+277
+00:09:18,320 --> 00:09:22,240
+color neutral no matter what level you
+
+278
+00:09:20,240 --> 00:09:24,000
+are it's going to take a lot of practice
+
+279
+00:09:22,240 --> 00:09:26,560
+getting used to the new cross colors and
+
+280
+00:09:24,000 --> 00:09:28,480
+being able to filter for this color as
+
+281
+00:09:26,560 --> 00:09:30,800
+well during the rest of the solve of
+
+282
+00:09:28,480 --> 00:09:32,720
+course in theory being color neutral is
+
+283
+00:09:30,800 --> 00:09:34,560
+just better but it depends on what your
+
+284
+00:09:32,720 --> 00:09:36,480
+goals are you can still reach
+
+285
+00:09:34,560 --> 00:09:38,320
+world-class level without being color
+
+286
+00:09:36,480 --> 00:09:40,399
+neutral and you can get most of the
+
+287
+00:09:38,320 --> 00:09:42,399
+benefits of color neutrality by just
+
+288
+00:09:40,399 --> 00:09:44,160
+learning two opposite side cross colors
+
+289
+00:09:42,399 --> 00:09:47,040
+and not worrying about the other four
+
+290
+00:09:44,160 --> 00:09:48,800
+number 10 know what your goal is if you
+
+291
+00:09:47,040 --> 00:09:50,160
+just want to be able to solve the cube
+
+292
+00:09:48,800 --> 00:09:52,640
+then you can stick with the beginner
+
+293
+00:09:50,160 --> 00:09:55,200
+method and maybe even some shortcuts and
+
+294
+00:09:52,640 --> 00:09:57,440
+that with a lot of practice will take
+
+295
+00:09:55,200 --> 00:09:59,519
+you to some time solving it in under one
+
+296
+00:09:57,440 --> 00:10:01,279
+minute since you clicked on this video
+
+297
+00:09:59,519 --> 00:10:03,440
+and made it this far i'm guessing you
+
+298
+00:10:01,279 --> 00:10:05,120
+want to be decently fast at least to the
+
+299
+00:10:03,440 --> 00:10:06,880
+point where you are very impressive at
+
+300
+00:10:05,120 --> 00:10:08,720
+parties and people do not get bored
+
+301
+00:10:06,880 --> 00:10:10,720
+waiting for you to finish solving then
+
+302
+00:10:08,720 --> 00:10:12,160
+you probably want to average under 30
+
+303
+00:10:10,720 --> 00:10:14,240
+seconds you should move past the
+
+304
+00:10:12,160 --> 00:10:16,000
+beginner method and i have tutorials on
+
+305
+00:10:14,240 --> 00:10:18,399
+my channel for how to learn the cfop
+
+306
+00:10:16,000 --> 00:10:20,240
+method you can get decently fast with
+
+307
+00:10:18,399 --> 00:10:22,320
+the beginner method but if you're going
+
+308
+00:10:20,240 --> 00:10:24,240
+to practice a lot to make this a good
+
+309
+00:10:22,320 --> 00:10:26,480
+skill of yours then there's really no
+
+310
+00:10:24,240 --> 00:10:28,320
+point in keeping that limit on yourself
+
+311
+00:10:26,480 --> 00:10:30,240
+but with that being said if you want to
+
+312
+00:10:28,320 --> 00:10:32,320
+watch a total beginner try to solve it
+
+313
+00:10:30,240 --> 00:10:34,240
+in under one minute in a week then check
+
+314
+00:10:32,320 --> 00:10:38,360
+out this video here thanks for watching
+
+315
+00:10:34,240 --> 00:10:38,360
+and i'll see you all next time
+
